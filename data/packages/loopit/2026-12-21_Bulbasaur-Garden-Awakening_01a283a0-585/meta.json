@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a283a0-585d-72e5-8e7b-2c883f9755e6",
+  "title": "Bulbasaur Garden Awakening",
+  "url": "https://loopit.me/play/game/bulbasaur-garden-awakening",
+  "rank": 9,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Bulbasaur-Garden-Awakening_01a283a0-585/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 768829
+  }
+}

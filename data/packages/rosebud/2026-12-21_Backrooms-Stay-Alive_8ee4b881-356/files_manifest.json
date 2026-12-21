@@ -1,0 +1,247 @@
+[
+  {
+    "path": "/docs/USERNAME_CUSTOMIZATION.md",
+    "id": "03dc67c0-cc37-48dc-8314-9e59b4accfcf",
+    "modified": "2026-06-24T05:17:58.637203Z"
+  },
+  {
+    "path": "/DRAG_CONTROLS.md",
+    "id": "0fdab872-098f-4c8e-9c03-2788b764bd6b",
+    "modified": "2026-06-24T05:17:58.636625Z"
+  },
+  {
+    "path": "/src/game/PlayerController.js",
+    "id": "130e51df-4823-4882-95b0-9ce6ac3469b5",
+    "modified": "2026-06-24T05:17:58.636510Z"
+  },
+  {
+    "path": "/src/game/TensionEffects.js",
+    "id": "1322c4d8-d4d8-477c-bf7c-3ae4ae8e0d65",
+    "modified": "2026-06-24T05:17:58.637558Z"
+  },
+  {
+    "path": "/src/game/BackroomsCreature.js",
+    "id": "15bdc5b4-bd43-43bf-b690-a161c7bbd020",
+    "modified": "2026-06-24T05:17:58.637270Z"
+  },
+  {
+    "path": "/src/core/constants.js",
+    "id": "17d697e6-2d08-48b0-95b5-1a7919ea6533",
+    "modified": "2026-06-24T05:17:58.637098Z"
+  },
+  {
+    "path": "/src/ui/coordinateDisplay.js",
+    "id": "2106cb4a-fbcd-4541-a14f-f336276fda6e",
+    "modified": "2026-06-24T05:17:58.637056Z"
+  },
+  {
+    "path": "/src/multiplayer/InstantDBManager.js",
+    "id": "28de60c6-1ede-4804-a8b1-750abb7245b3",
+    "modified": "2026-06-24T05:17:58.637035Z"
+  },
+  {
+    "path": "/instant_db.md",
+    "id": "2c329f6b-19ca-4499-96d5-b75b821af91f",
+    "modified": "2026-06-24T05:17:58.636669Z"
+  },
+  {
+    "path": "/src/core/performance.js",
+    "id": "376f3933-019b-4722-b1a3-ef595c6e8b83",
+    "modified": "2026-06-24T05:17:58.637472Z"
+  },
+  {
+    "path": "/PERFORMANCE.md",
+    "id": "39472455-bcee-4cb1-8db4-c16a72237e40",
+    "modified": "2026-06-24T05:17:58.636581Z"
+  },
+  {
+    "path": "/src/game/SoundManager.js",
+    "id": "397102e5-1ac5-4aec-bea6-382f71bd2f80",
+    "modified": "2026-06-24T05:17:58.636733Z"
+  },
+  {
+    "path": "/docs/AVATAR_SYSTEM_UPDATE.md",
+    "id": "48684219-e0c2-4f95-afee-40d637919e49",
+    "modified": "2026-06-24T05:17:58.636971Z"
+  },
+  {
+    "path": "/src/game/ScoreSystem.js",
+    "id": "4a8a4b3c-212c-47ea-828b-7c2f650b0809",
+    "modified": "2026-06-24T05:17:58.636754Z"
+  },
+  {
+    "path": "/src/core/engine.js",
+    "id": "508201c2-12bf-46a8-ba93-d6aa6949c2f4",
+    "modified": "2026-06-24T05:17:58.636558Z"
+  },
+  {
+    "path": "/src/game/AvatarManager.js",
+    "id": "51193807-a395-458b-a82f-612d7abd465b",
+    "modified": "2026-06-24T05:17:58.637077Z"
+  },
+  {
+    "path": "/src/main.js",
+    "id": "53a01da9-0d55-400f-ab15-41e3329185f4",
+    "modified": "2026-06-24T05:17:58.636535Z"
+  },
+  {
+    "path": "/src/ui/Leaderboard.js",
+    "id": "54f313fb-5674-483b-9f10-0fd2d11bd4ea",
+    "modified": "2026-06-24T05:17:58.636712Z"
+  },
+  {
+    "path": "/src/ui/UsernameSelector.js",
+    "id": "595671c8-d73b-4ebd-92df-c1ec44ede1e5",
+    "modified": "2026-06-24T05:17:58.636858Z"
+  },
+  {
+    "path": "/src/ui/audio.js",
+    "id": "5a946bd0-6171-4200-85ce-dadf178478dc",
+    "modified": "2026-06-24T05:17:58.637182Z"
+  },
+  {
+    "path": "/CHANGELOG.md",
+    "id": "5ba37bfd-ea64-468e-b7ce-e747f5d2b3ff",
+    "modified": "2026-06-24T05:17:58.636879Z"
+  },
+  {
+    "path": "/FEATURES.md",
+    "id": "5cbf87f4-5cd0-4c79-b5c5-cf936f7a73ed",
+    "modified": "2026-06-24T05:17:58.637515Z"
+  },
+  {
+    "path": "/src/ui/NotificationSystem.js",
+    "id": "65f3695f-a877-4891-9e2c-e3617672cb74",
+    "modified": "2026-06-24T05:17:58.637291Z"
+  },
+  {
+    "path": "/src/core/LoadingManager.js",
+    "id": "67ea112b-7b15-4546-81c5-30126cf1de80",
+    "modified": "2026-06-24T05:17:58.636795Z"
+  },
+  {
+    "path": "/docs/QUATERNIUS_ANIMATIONS.md",
+    "id": "69b64f18-664f-4859-bf33-b8f53e1125f5",
+    "modified": "2026-06-24T05:17:58.637247Z"
+  },
+  {
+    "path": "/src/physics/PhysicsWorld.js",
+    "id": "73681026-91c8-435c-81e1-db98e844e412",
+    "modified": "2026-06-24T05:17:58.636603Z"
+  },
+  {
+    "path": "/src/multiplayer/MultiplayerManager.js",
+    "id": "79307de1-7812-4731-b538-8e1c8b60f247",
+    "modified": "2026-06-24T05:17:58.636775Z"
+  },
+  {
+    "path": "/src/game/DeathEffects.js",
+    "id": "7d30aeac-f3c5-4225-8711-48d08471914d",
+    "modified": "2026-06-24T05:17:58.637537Z"
+  },
+  {
+    "path": "/src/ui/ambienceManager.js",
+    "id": "7dd8ff29-697d-4896-b409-c2e19d5c3cd6",
+    "modified": "2026-06-24T05:17:58.637139Z"
+  },
+  {
+    "path": "/README.md",
+    "id": "81fbb48b-4938-4eab-96af-923dea21f3ef",
+    "modified": "2026-06-24T05:17:58.636647Z"
+  },
+  {
+    "path": "/instant_db_config.js",
+    "id": "83cc6ffe-f626-4a21-995a-4efc9a5ca55b",
+    "modified": "2026-06-24T05:17:58.636941Z"
+  },
+  {
+    "path": "/src/core/gameConfig.js",
+    "id": "8516a270-b500-41cf-9946-7cc387e9b533",
+    "modified": "2026-06-24T05:17:58.636691Z"
+  },
+  {
+    "path": "/src/core/memoryManager.js",
+    "id": "8c6ac1c8-9280-4619-abbb-e23472e678b1",
+    "modified": "2026-06-24T05:17:58.637403Z"
+  },
+  {
+    "path": "/src/config/avatarConfig.js",
+    "id": "9a39bd4b-a6b6-4e58-87e5-dc7a1254c41c",
+    "modified": "2026-06-24T05:17:58.637449Z"
+  },
+  {
+    "path": "/index.html",
+    "id": "9c3b2060-3e7f-4a82-a7bc-a975b7b9c584",
+    "modified": "2026-06-24T05:17:58.637356Z"
+  },
+  {
+    "path": "/src/core/defaults.js",
+    "id": "a37ebde8-97ac-452c-bc57-6fa114c2901b",
+    "modified": "2026-06-24T05:17:58.636469Z"
+  },
+  {
+    "path": "/src/ui/compassDisplay.js",
+    "id": "a7ddae37-8f27-4b49-9d71-c40a1b20076e",
+    "modified": "2026-06-24T05:17:58.637160Z"
+  },
+  {
+    "path": "/src/ui/performanceDisplay.js",
+    "id": "a812d49b-90f1-4ddb-b805-5238e98180ee",
+    "modified": "2026-06-24T05:17:58.636921Z"
+  },
+  {
+    "path": "/src/ui/AvatarSelector.js",
+    "id": "b397bd03-f52f-4428-9d30-9f807d1b3b99",
+    "modified": "2026-06-24T05:17:58.637493Z"
+  },
+  {
+    "path": "/QUICKSTART.md",
+    "id": "b43f362f-83d5-4dbd-bb43-1e5e9792dcc1",
+    "modified": "2026-06-24T05:17:58.637313Z"
+  },
+  {
+    "path": "/src/ui/MobileControls.js",
+    "id": "b5fee907-8607-48b5-97e2-20fe08e38683",
+    "modified": "2026-06-24T05:17:58.636900Z"
+  },
+  {
+    "path": "/CHAT_GUIDE.md",
+    "id": "c0f5c7b0-93b7-43c1-8efd-e7d92cf5f39a",
+    "modified": "2026-06-24T05:17:58.637013Z"
+  },
+  {
+    "path": "/src/game/SimpleWorld.js",
+    "id": "d52d6d9a-9343-44b4-833e-2dbfa66a470c",
+    "modified": "2026-06-24T05:17:58.637426Z"
+  },
+  {
+    "path": "/CONTROLS.md",
+    "id": "d8ce7720-968d-4905-8cf6-e0a26aac4a09",
+    "modified": "2026-06-24T05:17:58.636816Z"
+  },
+  {
+    "path": "/src/core/DragLookControls.js",
+    "id": "e3da1594-2df6-4107-bd9c-b12b987d3f31",
+    "modified": "2026-06-24T05:17:58.637225Z"
+  },
+  {
+    "path": "/src/ui/ChatBox.js",
+    "id": "e405d394-0fb9-4d70-bab3-c44aee204f95",
+    "modified": "2026-06-24T05:17:58.637379Z"
+  },
+  {
+    "path": "/rosie_prompt.md",
+    "id": "ec7ef81a-086b-4b59-acf7-94f24048822c",
+    "modified": "2026-06-24T05:17:58.636992Z"
+  },
+  {
+    "path": "/MIGRATION_GUIDE_QUATERNIUS_AVATARS.md",
+    "id": "fa6a372b-a400-4ed9-88ba-5b683ddcea03",
+    "modified": "2026-06-24T05:17:58.636837Z"
+  },
+  {
+    "path": "/docs/WORLD_CUSTOMIZATION.md",
+    "id": "fead2dd5-f49b-4514-bf51-6bd2b0d037af",
+    "modified": "2026-06-24T05:17:58.637334Z"
+  }
+]

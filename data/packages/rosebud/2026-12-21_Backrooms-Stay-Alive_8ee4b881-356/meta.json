@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "8ee4b881-356f-4838-9b43-21947de4ad02",
+  "title": "Backrooms: Stay Alive",
+  "url": "https://rosebud.ai/play/backrooms-break-in",
+  "rank": 10,
+  "creator": "Jason",
+  "category": "Play Page, Horror, 3D, Rosebud Mobile App",
+  "description": "Observe the creatures, get close, but don't die!",
+  "metrics": {
+    "plays": 35823,
+    "likes": 348,
+    "clones": 323,
+    "is_remixable": true
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/8ee4b881-356f-4838-9b43-21947de4ad02.png?v=1782910361.166879",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

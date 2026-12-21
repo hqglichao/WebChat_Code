@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "5a1200ac-06b5-4ec0-aff0-891da85cd012",
+  "title": "The Last Free Man",
+  "url": "https://rosebud.ai/play/5a1200ac-06b5-4ec0-aff0-891da85cd012",
+  "rank": 9,
+  "creator": "ShawnBuilds",
+  "category": "Desktop Only, FPS, 3D, Horror, Action, Play Page",
+  "description": "You know the drill, move with WASD and shoot with your mouse!",
+  "metrics": {
+    "plays": 37885,
+    "likes": 117,
+    "clones": 372,
+    "is_remixable": false
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/5a1200ac-06b5-4ec0-aff0-891da85cd012.png?v=1778704915.25615",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

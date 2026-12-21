@@ -1,0 +1,112 @@
+[
+  {
+    "path": "/config.js",
+    "id": "8b236152-a8b4-4ff5-b13a-05a94d4b3837",
+    "modified": "2026-05-08T15:35:46.393785Z"
+  },
+  {
+    "path": "/entities/Paddle.js",
+    "id": "3382d82d-3a09-42a4-8b70-41fbadc31542",
+    "modified": "2026-05-08T15:35:46.393885Z"
+  },
+  {
+    "path": "/scenes/GameScene.js",
+    "id": "44febbf9-31f5-4ad7-becc-ef09eb797172",
+    "modified": "2026-05-08T15:35:46.394036Z"
+  },
+  {
+    "path": "/systems/AIPaddleController.js",
+    "id": "ff688639-1d83-4764-a4a7-dd05f1115528",
+    "modified": "2026-05-08T15:35:46.394060Z"
+  },
+  {
+    "path": "/styles.css",
+    "id": "79aaa837-79bb-4d88-b830-587fc58a5c91",
+    "modified": "2026-05-08T15:35:46.394084Z"
+  },
+  {
+    "path": "/ui/startScreen.js",
+    "id": "3dc1c8ef-7b93-4906-a035-8b53b73edb35",
+    "modified": "2026-05-08T15:35:46.394108Z"
+  },
+  {
+    "path": "/systems/platform.js",
+    "id": "142f7bbf-fd6e-478a-a355-b583d8ffa4c8",
+    "modified": "2026-05-08T15:35:46.393561Z"
+  },
+  {
+    "path": "/index.html",
+    "id": "1f09b292-a8ff-41cd-922e-e6d523ee4f4c",
+    "modified": "2026-05-08T15:35:46.393835Z"
+  },
+  {
+    "path": "/systems/GameManager.js",
+    "id": "284a65ac-3246-4bbe-bbe0-e24322196ed0",
+    "modified": "2026-05-08T15:35:46.393732Z"
+  },
+  {
+    "path": "/utils.js",
+    "id": "2d224f0e-755c-4a36-8211-89f751e57243",
+    "modified": "2026-05-08T15:35:46.393909Z"
+  },
+  {
+    "path": "/rosie/controls/phaserMobileControls.js",
+    "id": "48889d10-1275-40c5-9e63-4bf52c8149d9",
+    "modified": "2026-05-08T15:35:46.393987Z"
+  },
+  {
+    "path": "/systems/PlayerPaddleController.js",
+    "id": "6a61174a-dd21-42a0-a0e4-38dfb60ba2ec",
+    "modified": "2026-05-08T15:35:46.393682Z"
+  },
+  {
+    "path": "/ui/TuningPanel.js",
+    "id": "6acb2a01-9afc-4895-8c6c-96035bf1f6db",
+    "modified": "2026-05-08T15:35:46.394012Z"
+  },
+  {
+    "path": "/systems/BallTrail.js",
+    "id": "8193ab65-07f1-49e8-91e4-8de319876783",
+    "modified": "2026-05-08T15:35:46.393934Z"
+  },
+  {
+    "path": "/systems/BallPhysics.js",
+    "id": "8992dbba-a8bd-4a13-ac2f-f464f4ca92c6",
+    "modified": "2026-05-08T15:35:46.393657Z"
+  },
+  {
+    "path": "/rosie/README.md",
+    "id": "964129ed-d873-44c3-a38c-aa191423a97e",
+    "modified": "2026-05-08T15:35:46.393958Z"
+  },
+  {
+    "path": "/sounds/SoundManager.js",
+    "id": "b041035a-3041-4181-ba02-41e9e9b2e302",
+    "modified": "2026-05-08T15:35:46.394132Z"
+  },
+  {
+    "path": "/main.js",
+    "id": "b2dbfc34-8a0b-4e88-9d14-a0046de2f5fb",
+    "modified": "2026-05-08T15:35:46.393605Z"
+  },
+  {
+    "path": "/systems/InputSystem.js",
+    "id": "bdd6a995-8909-4127-91ce-f234948de577",
+    "modified": "2026-05-08T15:35:46.393707Z"
+  },
+  {
+    "path": "/systems/GameStateManager.js",
+    "id": "d4bedf25-3756-4282-8eff-17d28c0f8c8e",
+    "modified": "2026-05-08T15:35:46.393860Z"
+  },
+  {
+    "path": "/scenes/BootScene.js",
+    "id": "d6a805de-97f7-4aa7-8057-ad497f4a9a97",
+    "modified": "2026-05-08T15:35:46.393810Z"
+  },
+  {
+    "path": "/sounds/soundsConfig.js",
+    "id": "e7e29d76-c9fc-4654-8828-4d1e14e54511",
+    "modified": "2026-05-08T15:35:46.393631Z"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9B1T3MWWCTZ7SMSS6TD0YWG",
+  "title": "Sky Tower Climb 3D: Ultimate Obby",
+  "url": "https://www.astrocade.com/games/sky-tower-climb-3d-ultimate-obby/01M9B1T3MWWCTZ7SMSS6TD0YWG",
+  "rank": 4,
+  "creator": "aliiiiiiii",
+  "category": "trending",
+  "description": "Race nine computer climbers up a 1,000-meter ladder, then take the rainbow slide all the way back to Base Camp. Dodge sweepers, unlock gear, and save your progress as you climb.",
+  "metrics": {
+    "plays": 448976
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/73b9857241de4afbb08fad9f44728308.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Sky-Tower-Climb-3D-Ultimate-Obby_01M9B1T3MWWC/bundle",
+    "downloaded_assets": 8,
+    "failed_assets": 0,
+    "total_bytes": 1235370
+  }
+}

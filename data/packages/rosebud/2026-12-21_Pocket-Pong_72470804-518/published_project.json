@@ -1,0 +1,483 @@
+{
+  "id": "72470804-5188-46a1-8a49-8d544840d2c8",
+  "created": "2026-04-24T09:05:38.240949Z",
+  "name": "Pocket Pong",
+  "description": "Outplay the AI in this fast-paced pocket ping pong battle",
+  "claim_expires_at": null,
+  "mode": "Universal",
+  "asset_reference_mode": "path_v2",
+  "clones_count": 301,
+  "plays_count": 89215,
+  "likes_count": 171,
+  "comments_count": 21,
+  "source_project": null,
+  "preview_image": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/72470804-5188-46a1-8a49-8d544840d2c8.png?v=1780093156.690837",
+  "preview_video": null,
+  "creator_username": "ShawnBuilds",
+  "creator_id": "1091e4dd-9e65-46a1-a3ad-9335fa12ad02",
+  "tags": [
+    "Mobile-Friendly",
+    "Play Page",
+    "Mini Games",
+    "Mobile Only",
+    "Sports"
+  ],
+  "is_remixable": true,
+  "tips_enabled": true,
+  "can_receive_tips": true,
+  "published_revision": {
+    "id": "39d2c294-a486-41a0-a279-d4a174de2ab1",
+    "files": [
+      {
+        "id": "50a7b11e-071c-4ad8-b7e3-18d225e82851",
+        "name": "GameScene.js",
+        "path": "/scenes",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623111Z",
+        "modified": "2026-05-08T15:35:45.623116Z"
+      },
+      {
+        "id": "2045fd1e-0ed9-4d7c-88d1-a072237c04d3",
+        "name": "startScreen.js",
+        "path": "/ui",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623183Z",
+        "modified": "2026-05-08T15:35:45.623188Z"
+      },
+      {
+        "id": "0294690c-56f0-472e-87e6-9d3009ec35df",
+        "name": "Paddle.js",
+        "path": "/entities",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622965Z",
+        "modified": "2026-05-08T15:35:45.622971Z"
+      },
+      {
+        "id": "03a8d833-e51b-4428-bdce-37581238e5f3",
+        "name": "GameManager.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622846Z",
+        "modified": "2026-05-08T15:35:45.622852Z"
+      },
+      {
+        "id": "0f600990-e27b-406a-9ecf-5c5e22c64cde",
+        "name": "utils.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622990Z",
+        "modified": "2026-05-08T15:35:45.622995Z"
+      },
+      {
+        "id": "15fbae0a-9a37-43e5-9110-ef049dcf70df",
+        "name": "PlayerPaddleController.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622798Z",
+        "modified": "2026-05-08T15:35:45.622803Z"
+      },
+      {
+        "id": "2a2c78ed-4d93-4740-96e8-386b8bbbc61b",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622918Z",
+        "modified": "2026-05-08T15:35:45.622923Z"
+      },
+      {
+        "id": "2f58218b-4549-413f-b950-3154fda45f8a",
+        "name": "TuningPanel.js",
+        "path": "/ui",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623087Z",
+        "modified": "2026-05-08T15:35:45.623092Z"
+      },
+      {
+        "id": "3af1ef5f-48ea-40be-a586-03b4902cfdbf",
+        "name": "phaserMobileControls.js",
+        "path": "/rosie/controls",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623063Z",
+        "modified": "2026-05-08T15:35:45.623068Z"
+      },
+      {
+        "id": "5e4ba48f-afdd-419b-8b6b-9585bc738cb0",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622721Z",
+        "modified": "2026-05-08T15:35:45.622727Z"
+      },
+      {
+        "id": "6556688e-7d88-46b6-9183-b358c8fed815",
+        "name": "config.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622870Z",
+        "modified": "2026-05-08T15:35:45.622875Z"
+      },
+      {
+        "id": "6fc91b81-a321-497f-b36b-89d43f73743a",
+        "name": "BootScene.js",
+        "path": "/scenes",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622894Z",
+        "modified": "2026-05-08T15:35:45.622899Z"
+      },
+      {
+        "id": "7209ef90-0b45-47e1-9122-512172170856",
+        "name": "platform.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622675Z",
+        "modified": "2026-05-08T15:35:45.622687Z"
+      },
+      {
+        "id": "7af096d7-b3a5-4b07-8cfc-f4ae245c1356",
+        "name": "InputSystem.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622822Z",
+        "modified": "2026-05-08T15:35:45.622827Z"
+      },
+      {
+        "id": "8c94138e-3fd4-458f-b3e8-0b213eda3fcb",
+        "name": "styles.css",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623159Z",
+        "modified": "2026-05-08T15:35:45.623164Z"
+      },
+      {
+        "id": "a679de8c-41ae-4a31-9058-7d83ef52273e",
+        "name": "BallPhysics.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622773Z",
+        "modified": "2026-05-08T15:35:45.622779Z"
+      },
+      {
+        "id": "ad554eb6-3952-46b6-a444-b73839ec7fc6",
+        "name": "GameStateManager.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622941Z",
+        "modified": "2026-05-08T15:35:45.622946Z"
+      },
+      {
+        "id": "b6a01d08-a8b1-4991-bc26-c4b458d18d3b",
+        "name": "soundsConfig.js",
+        "path": "/sounds",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.622748Z",
+        "modified": "2026-05-08T15:35:45.622754Z"
+      },
+      {
+        "id": "da61d23d-0491-4be9-b3b8-c8c3347802eb",
+        "name": "AIPaddleController.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623135Z",
+        "modified": "2026-05-08T15:35:45.623140Z"
+      },
+      {
+        "id": "db353295-5222-4948-9c82-ff15746d49e1",
+        "name": "README.md",
+        "path": "/rosie",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623038Z",
+        "modified": "2026-05-08T15:35:45.623043Z"
+      },
+      {
+        "id": "e5451e62-3cb7-4ed5-a533-151a6374f4f3",
+        "name": "BallTrail.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623014Z",
+        "modified": "2026-05-08T15:35:45.623020Z"
+      },
+      {
+        "id": "eeba7c20-1591-4aed-bb61-1610de443f5f",
+        "name": "SoundManager.js",
+        "path": "/sounds",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-05-08T15:35:45.623207Z",
+        "modified": "2026-05-08T15:35:45.623212Z"
+      }
+    ]
+  },
+  "deployed_revision": {
+    "id": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+    "label": "Deployed",
+    "revision_type": "DEPLOYED",
+    "files": [
+      {
+        "id": "8b236152-a8b4-4ff5-b13a-05a94d4b3837",
+        "name": "config.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393779Z",
+        "modified": "2026-05-08T15:35:46.393785Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "3382d82d-3a09-42a4-8b70-41fbadc31542",
+        "name": "Paddle.js",
+        "path": "/entities",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393879Z",
+        "modified": "2026-05-08T15:35:46.393885Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "44febbf9-31f5-4ad7-becc-ef09eb797172",
+        "name": "GameScene.js",
+        "path": "/scenes",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.394031Z",
+        "modified": "2026-05-08T15:35:46.394036Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "ff688639-1d83-4764-a4a7-dd05f1115528",
+        "name": "AIPaddleController.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.394056Z",
+        "modified": "2026-05-08T15:35:46.394060Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "79aaa837-79bb-4d88-b830-587fc58a5c91",
+        "name": "styles.css",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.394079Z",
+        "modified": "2026-05-08T15:35:46.394084Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "3dc1c8ef-7b93-4906-a035-8b53b73edb35",
+        "name": "startScreen.js",
+        "path": "/ui",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.394103Z",
+        "modified": "2026-05-08T15:35:46.394108Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "142f7bbf-fd6e-478a-a355-b583d8ffa4c8",
+        "name": "platform.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393546Z",
+        "modified": "2026-05-08T15:35:46.393561Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "1f09b292-a8ff-41cd-922e-e6d523ee4f4c",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393830Z",
+        "modified": "2026-05-08T15:35:46.393835Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "284a65ac-3246-4bbe-bbe0-e24322196ed0",
+        "name": "GameManager.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393727Z",
+        "modified": "2026-05-08T15:35:46.393732Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "2d224f0e-755c-4a36-8211-89f751e57243",
+        "name": "utils.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393904Z",
+        "modified": "2026-05-08T15:35:46.393909Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "48889d10-1275-40c5-9e63-4bf52c8149d9",
+        "name": "phaserMobileControls.js",
+        "path": "/rosie/controls",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393982Z",
+        "modified": "2026-05-08T15:35:46.393987Z",
+        "in_llm_context": false
+      },
+      {
+        "id": "6a61174a-dd21-42a0-a0e4-38dfb60ba2ec",
+        "name": "PlayerPaddleController.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393677Z",
+        "modified": "2026-05-08T15:35:46.393682Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "6acb2a01-9afc-4895-8c6c-96035bf1f6db",
+        "name": "TuningPanel.js",
+        "path": "/ui",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.394007Z",
+        "modified": "2026-05-08T15:35:46.394012Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "8193ab65-07f1-49e8-91e4-8de319876783",
+        "name": "BallTrail.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393929Z",
+        "modified": "2026-05-08T15:35:46.393934Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "8992dbba-a8bd-4a13-ac2f-f464f4ca92c6",
+        "name": "BallPhysics.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393652Z",
+        "modified": "2026-05-08T15:35:46.393657Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "964129ed-d873-44c3-a38c-aa191423a97e",
+        "name": "README.md",
+        "path": "/rosie",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393953Z",
+        "modified": "2026-05-08T15:35:46.393958Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "b041035a-3041-4181-ba02-41e9e9b2e302",
+        "name": "SoundManager.js",
+        "path": "/sounds",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.394127Z",
+        "modified": "2026-05-08T15:35:46.394132Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "b2dbfc34-8a0b-4e88-9d14-a0046de2f5fb",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393598Z",
+        "modified": "2026-05-08T15:35:46.393605Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "bdd6a995-8909-4127-91ce-f234948de577",
+        "name": "InputSystem.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393702Z",
+        "modified": "2026-05-08T15:35:46.393707Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "d4bedf25-3756-4282-8eff-17d28c0f8c8e",
+        "name": "GameStateManager.js",
+        "path": "/systems",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393854Z",
+        "modified": "2026-05-08T15:35:46.393860Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "d6a805de-97f7-4aa7-8057-ad497f4a9a97",
+        "name": "BootScene.js",
+        "path": "/scenes",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393805Z",
+        "modified": "2026-05-08T15:35:46.393810Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "e7e29d76-c9fc-4654-8828-4d1e14e54511",
+        "name": "soundsConfig.js",
+        "path": "/sounds",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "60e7b9d9-868c-4196-9271-5f526786e1c7",
+        "created": "2026-05-08T15:35:46.393626Z",
+        "modified": "2026-05-08T15:35:46.393631Z",
+        "in_llm_context": true
+      }
+    ],
+    "created": "2026-05-08T15:35:46.379438Z",
+    "modified": "2026-05-08T15:35:46.379454Z"
+  },
+  "published_name": "ping-pong"
+}

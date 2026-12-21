@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "b449a55a-fa61-46d9-ad93-57fc1b2a5239",
+  "title": "Too Hot To Handle Romance Game",
+  "url": "https://rosebud.ai/play/too-hot-to-handle-romance-game",
+  "rank": 3,
+  "creator": "Rosebud_Studio",
+  "category": "Romance, Play Page",
+  "description": "Will you give into temptation or go home winning all the money in this reality show-inspired romantic novel?",
+  "metrics": {
+    "plays": 73461,
+    "likes": 420,
+    "clones": 1,
+    "is_remixable": false
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/b449a55a-fa61-46d9-ad93-57fc1b2a5239.png?v=1784306614.183779",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

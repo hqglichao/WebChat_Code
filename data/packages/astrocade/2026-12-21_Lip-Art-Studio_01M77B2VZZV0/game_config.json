@@ -1,0 +1,11 @@
+{
+  "skinTone": "#f6c8a8",
+  "naturalLip": "#d98a86",
+  "backgroundAccent": "#ffb6d9",
+  "lipScale": 1.1,
+  "lipY": 440,
+  "showTeeth": true,
+  "twinkles": true,
+  "music": true,
+  "sounds": true
+}

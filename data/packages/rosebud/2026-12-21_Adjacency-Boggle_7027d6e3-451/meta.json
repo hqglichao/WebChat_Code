@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "7027d6e3-4516-4311-9da6-a964e5c9524b",
+  "title": "Adjacency Boggle",
+  "url": "https://rosebud.ai/play/adjacency-boggle",
+  "rank": 4,
+  "creator": "Erika",
+  "category": "Casual, Mini Games, Play Page, Mobile-Friendly, Puzzle",
+  "description": "2D Boggle-style Word Find game where the player forms words by connecting adjacent letters on a letter grid (8-direction adjacency). The game runs in short timed rounds; the player drags/taps to trace a path of neighboring letters to spell a word. When a completed word is in the dictionary, it’s accepted and scored based on word length; already-found words can’t be re-scored. Each round ends when the timer hits zero, and the player sees their score and can start another round.",
+  "metrics": {
+    "plays": 52179,
+    "likes": 17,
+    "clones": 14,
+    "is_remixable": true
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/7027d6e3-4516-4311-9da6-a964e5c9524b-thumbnail.png?v=1783693478.30543",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2839f-d66f-7dec-a8a4-bd97c6830067",
+  "title": "Lift DEAd",
+  "url": "https://loopit.me/play/game/lift-dead",
+  "rank": 2,
+  "creator": "",
+  "category": "action-arcade",
+  "description": "",
+  "metrics": {
+    "weight": 1269,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/0d9fd2a0-fb6a-493f-8cb5-2d26390c55a7/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Lift-DEAd_01a2839f-d66/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 62386
+  }
+}

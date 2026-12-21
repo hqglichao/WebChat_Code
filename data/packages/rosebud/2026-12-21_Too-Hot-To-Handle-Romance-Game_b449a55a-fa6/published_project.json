@@ -1,0 +1,120 @@
+{
+  "id": "b449a55a-fa61-46d9-ad93-57fc1b2a5239",
+  "created": "2026-07-17T14:55:31.364260Z",
+  "name": "Too Hot To Handle Romance Game",
+  "description": "Will you give into temptation or go home winning all the money in this reality show-inspired romantic novel?",
+  "claim_expires_at": null,
+  "mode": "Universal",
+  "asset_reference_mode": "path_v2",
+  "clones_count": 1,
+  "plays_count": 73462,
+  "likes_count": 420,
+  "comments_count": 36,
+  "source_project": null,
+  "preview_image": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/b449a55a-fa61-46d9-ad93-57fc1b2a5239.png?v=1784306614.183779",
+  "preview_video": null,
+  "creator_username": "Rosebud_Studio",
+  "creator_id": "5b214b44-8bc5-45a0-b32b-44db232f8ba7",
+  "tags": [
+    "Play Page",
+    "Romance"
+  ],
+  "is_remixable": false,
+  "tips_enabled": true,
+  "can_receive_tips": true,
+  "published_revision": {
+    "id": "ed26c4ae-d46e-409f-9184-42ea00b261c4",
+    "files": [
+      {
+        "id": "606627a6-9525-42e7-9aa9-017dbb22afb2",
+        "name": "styles.css",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-17T16:28:05.119966Z",
+        "modified": "2026-07-17T16:28:05.119972Z"
+      },
+      {
+        "id": "c5f24eaa-0b9e-43ee-896f-0c4718f93dba",
+        "name": "script.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-17T16:28:05.119994Z",
+        "modified": "2026-07-17T16:28:05.119999Z"
+      },
+      {
+        "id": "e5295049-f6e3-4c71-b9f5-b2224062ed7e",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-17T16:28:05.120020Z",
+        "modified": "2026-07-17T16:28:05.120025Z"
+      },
+      {
+        "id": "12f79666-69dc-42ce-8c01-fbb830b85202",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-17T16:28:05.119911Z",
+        "modified": "2026-07-17T16:28:05.119927Z"
+      }
+    ]
+  },
+  "deployed_revision": {
+    "id": "dae85493-8798-45a3-a12a-2c30d1b72c2a",
+    "label": "Deployed",
+    "revision_type": "DEPLOYED",
+    "files": [
+      {
+        "id": "1963e40f-318d-4c98-883b-2e345ad93901",
+        "name": "script.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "dae85493-8798-45a3-a12a-2c30d1b72c2a",
+        "created": "2026-07-17T16:28:05.257099Z",
+        "modified": "2026-07-17T16:28:05.257104Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "35997ecc-68fe-4f09-8373-51fc3a2c5b11",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "dae85493-8798-45a3-a12a-2c30d1b72c2a",
+        "created": "2026-07-17T16:28:05.257123Z",
+        "modified": "2026-07-17T16:28:05.257128Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "cea7faf2-5ada-45bf-af31-3f9899ec4bdc",
+        "name": "styles.css",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "dae85493-8798-45a3-a12a-2c30d1b72c2a",
+        "created": "2026-07-17T16:28:05.257070Z",
+        "modified": "2026-07-17T16:28:05.257077Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "d4d71ec2-b037-473b-a985-13dedce3e311",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "dae85493-8798-45a3-a12a-2c30d1b72c2a",
+        "created": "2026-07-17T16:28:05.257016Z",
+        "modified": "2026-07-17T16:28:05.257032Z",
+        "in_llm_context": true
+      }
+    ],
+    "created": "2026-07-17T16:28:05.249516Z",
+    "modified": "2026-07-17T16:28:05.249533Z"
+  },
+  "published_name": "too-hot-to-handle-romance-game"
+}

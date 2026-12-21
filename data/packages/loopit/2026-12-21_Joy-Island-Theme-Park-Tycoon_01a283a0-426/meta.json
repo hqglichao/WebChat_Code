@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a283a0-4265-7132-935c-79a5c00f688e",
+  "title": "Joy Island: Theme Park Tycoon",
+  "url": "https://loopit.me/play/game/joy-island-theme-park-tycoon",
+  "rank": 6,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1265,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/14d8a13e-627c-43f4-ade8-d4905b1b8d4f/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Joy-Island-Theme-Park-Tycoon_01a283a0-426/bundle",
+    "downloaded_assets": 20,
+    "failed_assets": 1,
+    "total_bytes": 761511
+  }
+}

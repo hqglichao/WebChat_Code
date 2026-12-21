@@ -1,0 +1,20 @@
+{
+  "player": {
+    "moveSpeed": 3.2,
+    "lookSensitivity": 1,
+    "reach": 6
+  },
+  "dig": {
+    "rockChance": 0.2,
+    "repeatDelay": 0.32
+  },
+  "audio": {
+    "music": 0.6
+  },
+  "debug": {
+    "startPhase": "saved"
+  },
+  "life": {
+    "dayMinutes": 6
+  }
+}

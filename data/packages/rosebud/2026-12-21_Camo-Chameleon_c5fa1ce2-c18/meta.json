@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d",
+  "title": "Camo Chameleon",
+  "url": "https://rosebud.ai/play/camo-chameleon-1",
+  "rank": 8,
+  "creator": "Jason",
+  "category": "Play Page, Multiplayer, Horror",
+  "description": "Find a hiding spot and paint yourself to blend in. Hide from the hunter!",
+  "metrics": {
+    "plays": 44172,
+    "likes": 310,
+    "clones": 0,
+    "is_remixable": false
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d.png?v=1783501952.376438",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

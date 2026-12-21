@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M97FBDAY61EBPMQ4HD0RT8QZ",
+  "title": "Underground Bunker Builder",
+  "url": "https://www.astrocade.com/games/underground-bunker-builder/01M97FBDAY61EBPMQ4HD0RT8QZ",
+  "rank": 9,
+  "creator": "amanda.lee",
+  "category": "top_picks",
+  "description": "Dig beneath a peaceful meadow and build your own luxurious secret underground home — excavate, construct, decorate, and live beneath the earth.",
+  "metrics": {
+    "plays": 219820
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e17f9e81d3934f7f9643bf12c1d7cd1d.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Underground-Bunker-Builder_01M97FBDAY61/bundle",
+    "downloaded_assets": 38,
+    "failed_assets": 0,
+    "total_bytes": 3807572
+  }
+}

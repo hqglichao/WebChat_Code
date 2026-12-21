@@ -1,0 +1,11 @@
+{
+  "physics": {
+    "gravity": 1500
+  },
+  "colors": {
+    "water": "#2f6bff",
+    "lava": "#ff3b3b",
+    "background": "#36d6f2"
+  },
+  "previewLevel": 1
+}

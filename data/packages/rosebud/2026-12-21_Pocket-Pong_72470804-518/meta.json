@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "72470804-5188-46a1-8a49-8d544840d2c8",
+  "title": "Pocket Pong",
+  "url": "https://rosebud.ai/play/ping-pong",
+  "rank": 2,
+  "creator": "ShawnBuilds",
+  "category": "Mobile Only, Sports, Play Page, Mobile-Friendly, Mini Games",
+  "description": "Outplay the AI in this fast-paced pocket ping pong battle",
+  "metrics": {
+    "plays": 89215,
+    "likes": 171,
+    "clones": 301,
+    "is_remixable": true
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/72470804-5188-46a1-8a49-8d544840d2c8.png?v=1780093156.690837",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

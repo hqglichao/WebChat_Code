@@ -1,0 +1,41 @@
+{
+  "id": 10779029179,
+  "rootPlaceId": 87138572800156,
+  "name": "Be a Cheater [FPS]",
+  "description": "Be a Cheater is a first-person shooter where you fight bots and the cheats are your upgrades.\n\nYour first match is a short duel against another cheater: first to 3 kills wins. Every match pays credits, and credits unlock cheats on a big upgrade tree: aimbot, chams that show enemies through walls, no recoil, infinite ammo, bullets that pierce, speedhack, double jump, fly hack and more.\n\nPlay Deathmatch and climb from Unranked to Master. Higher ranks pay more and put you on bigger maps against more bots. Keep a kill streak alive for bonus credits, and chase down the rainbow bots before they get away.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 1026301506,
+    "name": "Kaboom Studios.",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 5912,
+  "visits": 3557702,
+  "maxPlayers": 4,
+  "created": "2026-11-25T17:14:52.797Z",
+  "updated": "2026-12-21T02:28:14.287Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR6",
+  "genre": "All",
+  "genre_l1": "Shooter",
+  "genre_l2": "PvE Shooter",
+  "untranslated_genre_l1": "shooter",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 193435,
+  "canonicalUrlPath": "/games/87138572800156/Be-a-Cheater",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

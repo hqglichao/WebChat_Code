@@ -1,0 +1,163 @@
+{
+  "id": "7027d6e3-4516-4311-9da6-a964e5c9524b",
+  "created": "2026-07-05T16:02:13.158432Z",
+  "name": "Adjacency Boggle",
+  "description": "2D Boggle-style Word Find game where the player forms words by connecting adjacent letters on a letter grid (8-direction adjacency). The game runs in short timed rounds; the player drags/taps to trace a path of neighboring letters to spell a word. When a completed word is in the dictionary, it’s accepted and scored based on word length; already-found words can’t be re-scored. Each round ends when the timer hits zero, and the player sees their score and can start another round.",
+  "claim_expires_at": null,
+  "mode": "Universal",
+  "asset_reference_mode": "path_v2",
+  "clones_count": 14,
+  "plays_count": 52179,
+  "likes_count": 17,
+  "comments_count": 7,
+  "source_project": null,
+  "preview_image": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/7027d6e3-4516-4311-9da6-a964e5c9524b-thumbnail.png?v=1783693478.30543",
+  "preview_video": null,
+  "creator_username": "Erika",
+  "creator_id": "666cbf7e-fce6-4d0e-abb8-48f4059975c5",
+  "tags": [
+    "Mobile-Friendly",
+    "Casual",
+    "Play Page",
+    "Mini Games",
+    "Puzzle"
+  ],
+  "is_remixable": true,
+  "tips_enabled": true,
+  "can_receive_tips": true,
+  "published_revision": {
+    "id": "cfdacfff-e881-4736-8005-62ad56bff547",
+    "files": [
+      {
+        "id": "1e52ae2d-1bf6-4961-9179-0ab06f15a7ae",
+        "name": "AGENTS.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-10T14:24:38.093278Z",
+        "modified": "2026-07-10T14:24:38.093292Z"
+      },
+      {
+        "id": "86ab6d0f-a229-4e9f-bddd-a9d054e9c8aa",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-10T14:24:38.093417Z",
+        "modified": "2026-07-10T14:24:38.093421Z"
+      },
+      {
+        "id": "b2c9c13d-e3dd-4dc2-ab4f-c4122d3aaf30",
+        "name": "sound_direction.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-10T14:24:38.093394Z",
+        "modified": "2026-07-10T14:24:38.093399Z"
+      },
+      {
+        "id": "b788ee39-cad7-470a-8655-51e2f06dab0f",
+        "name": "art_direction.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-10T14:24:38.093372Z",
+        "modified": "2026-07-10T14:24:38.093377Z"
+      },
+      {
+        "id": "cf709feb-9c74-4c6f-9c7e-3290c9efab00",
+        "name": "words.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-10T14:24:38.093325Z",
+        "modified": "2026-07-10T14:24:38.093331Z"
+      },
+      {
+        "id": "d7452ada-c13b-4196-8790-1ba6b46309fc",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-07-10T14:24:38.093349Z",
+        "modified": "2026-07-10T14:24:38.093354Z"
+      }
+    ]
+  },
+  "deployed_revision": {
+    "id": "87d39296-ac24-4872-a392-648a4d695f3b",
+    "label": "Deployed",
+    "revision_type": "DEPLOYED",
+    "files": [
+      {
+        "id": "28b17992-ee8d-4447-9bc8-04a2ba63fc12",
+        "name": "words.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "87d39296-ac24-4872-a392-648a4d695f3b",
+        "created": "2026-07-10T14:24:38.251710Z",
+        "modified": "2026-07-10T14:24:38.251716Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "b1776b2f-11c2-4283-9112-081d7c0d711d",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "87d39296-ac24-4872-a392-648a4d695f3b",
+        "created": "2026-07-10T14:24:38.251734Z",
+        "modified": "2026-07-10T14:24:38.251738Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "4771f840-991b-47fd-a0ce-ff220735d234",
+        "name": "AGENTS.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "87d39296-ac24-4872-a392-648a4d695f3b",
+        "created": "2026-07-10T14:24:38.251661Z",
+        "modified": "2026-07-10T14:24:38.251676Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "5b694abb-da54-4928-be74-f382d85d5395",
+        "name": "sound_direction.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "87d39296-ac24-4872-a392-648a4d695f3b",
+        "created": "2026-07-10T14:24:38.251775Z",
+        "modified": "2026-07-10T14:24:38.251779Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "93acaf7f-179a-4d4c-98d9-85bd14d23057",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "87d39296-ac24-4872-a392-648a4d695f3b",
+        "created": "2026-07-10T14:24:38.251795Z",
+        "modified": "2026-07-10T14:24:38.251799Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "b15049f7-1d19-4353-840a-1522bfbba758",
+        "name": "art_direction.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "87d39296-ac24-4872-a392-648a4d695f3b",
+        "created": "2026-07-10T14:24:38.251755Z",
+        "modified": "2026-07-10T14:24:38.251759Z",
+        "in_llm_context": true
+      }
+    ],
+    "created": "2026-07-10T14:24:38.246825Z",
+    "modified": "2026-07-10T14:24:38.246844Z"
+  },
+  "published_name": "adjacency-boggle"
+}

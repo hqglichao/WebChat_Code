@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9VR58R9XR1HTNH2MJ37E54A",
+  "title": "+1 JUMP",
+  "url": "https://www.astrocade.com/games/1-jump/01M9VR58R9XR1HTNH2MJ37E54A",
+  "rank": 7,
+  "creator": "wcs",
+  "category": "trending",
+  "description": "Every jump makes you stronger! Race up rainbow steps, hatch pets and unlock faster trails. Can you clear all 60 stages across five worlds?",
+  "metrics": {
+    "plays": 300984
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_f68fb778-8575-41e9-8d9f-870945fccb00.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_1-JUMP_01M9VR58R9XR/bundle",
+    "downloaded_assets": 15,
+    "failed_assets": 0,
+    "total_bytes": 6362576
+  }
+}

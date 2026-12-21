@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M76GN2ZBK3DJKMHCT65WZR9K",
+  "title": "Mega Fun Obby",
+  "url": "https://www.astrocade.com/games/mega-fun-obby/01M76GN2ZBK3DJKMHCT65WZR9K",
+  "rank": 5,
+  "creator": "Voxels",
+  "category": "top_picks",
+  "description": "500 easy, colourful obby stages in the sky! Run, jump and climb through 10 themed zones with other players, earn coins and unlock Speed Coil, Gravity Coil, Double Jump, VIP and the Magic Carpet.",
+  "metrics": {
+    "plays": 365649
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_a5db264e-1021-4c90-b401-a8369f8dedb0.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Mega-Fun-Obby_01M76GN2ZBK3/bundle",
+    "downloaded_assets": 14,
+    "failed_assets": 0,
+    "total_bytes": 811714
+  }
+}

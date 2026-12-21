@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "1a37a20e-bafd-465d-b822-8dcee16fb3da",
+  "title": "Six Midnight Shifts - Skinwalker Horror!",
+  "url": "https://rosebud.ai/play/six-midnight-shifts-skinwalker-horror",
+  "rank": 1,
+  "creator": "Jason",
+  "category": "Desktop Only, Play Page, Horror",
+  "description": "A single-player convenience-store horror game that combines survival simulation, identity verification, and anomaly spotting. Serve impatient customers, maintain the store, compare faces and answers with county records, and use your sidearm only when you are certain a skinwalker is not human. Inspired by Shift at Midnight.",
+  "metrics": {
+    "plays": 101680,
+    "likes": 324,
+    "clones": 236,
+    "is_remixable": true
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/1a37a20e-bafd-465d-b822-8dcee16fb3da.png?v=1786633506.990978",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

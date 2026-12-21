@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-21",
+  "scanned_at": "2026-12-21 17:29:39",
+  "platforms": {
+    "roblox": {
+      "status": "ok",
+      "note": "",
+      "top_ids": [
+        "10776505075",
+        "10779029179",
+        "10781159079",
+        "10780237328",
+        "10780203862",
+        "10778312932",
+        "3317771874",
+        "10780320827",
+        "10787667405",
+        "10774649708"
+      ],
+      "new_ids": [
+        "10776505075",
+        "10779029179",
+        "10781159079",
+        "10780237328",
+        "10780203862",
+        "10778312932",
+        "3317771874",
+        "10780320827",
+        "10787667405",
+        "10774649708"
+      ]
+    },
+    "google_playground": {
+      "status": "restricted",
+      "note": "公开页需要登录 Google 账号后才能加载 Explore 榜单（不绕过登录限制）；如当日无公开新增来源则留白。",
+      "top_ids": [],
+      "new_ids": []
+    },
+    "taptap_maker": {
+      "status": "restricted",
+      "note": "maker.taptap.cn 列表接口需登录 (HTTP 401)，taptap.cn 主站开启 WAF 拦截 (HTTP 405)（不绕过鉴权与反爬）；如当日无公开新增来源则留白。",
+      "top_ids": [],
+      "new_ids": []
+    },
+    "rosebud": {
+      "status": "ok",
+      "note": "",
+      "top_ids": [
+        "1a37a20e-bafd-465d-b822-8dcee16fb3da",
+        "72470804-5188-46a1-8a49-8d544840d2c8",
+        "b449a55a-fa61-46d9-ad93-57fc1b2a5239",
+        "7027d6e3-4516-4311-9da6-a964e5c9524b",
+        "dc521012-68a8-4675-92e4-b69c0543023a",
+        "1554f896-7302-4a50-89e9-dae8f244cadf",
+        "111aeb10-c1bb-45fe-9030-97695b321089",
+        "c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d",
+        "5a1200ac-06b5-4ec0-aff0-891da85cd012",
+        "8ee4b881-356f-4838-9b43-21947de4ad02"
+      ],
+      "new_ids": [
+        "1a37a20e-bafd-465d-b822-8dcee16fb3da",
+        "72470804-5188-46a1-8a49-8d544840d2c8",
+        "b449a55a-fa61-46d9-ad93-57fc1b2a5239",
+        "7027d6e3-4516-4311-9da6-a964e5c9524b",
+        "dc521012-68a8-4675-92e4-b69c0543023a",
+        "1554f896-7302-4a50-89e9-dae8f244cadf",
+        "111aeb10-c1bb-45fe-9030-97695b321089",
+        "c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d",
+        "5a1200ac-06b5-4ec0-aff0-891da85cd012",
+        "8ee4b881-356f-4838-9b43-21947de4ad02"
+      ]
+    },
+    "loopit": {
+      "status": "ok",
+      "note": "",
+      "top_ids": [
+        "01a283aa-fed4-7734-a52f-4ad295d6265a",
+        "01a2839f-d66f-7dec-a8a4-bd97c6830067",
+        "01a2839a-22f1-7e6f-bca0-8fdf20ddd98c",
+        "01a27fbc-6bc9-7f03-bae5-aa24c8f03547",
+        "01a283a0-34ad-7eef-bc1c-1649a0764e3a",
+        "01a283a0-4265-7132-935c-79a5c00f688e",
+        "01a283ab-33b4-7cc8-887f-7129e8c4bd52",
+        "01a283a0-5275-7362-97cc-785fc50a67cf",
+        "01a283a0-585d-72e5-8e7b-2c883f9755e6",
+        "01a283ab-3e06-75b3-9bc8-1a89ecb4782d"
+      ],
+      "new_ids": [
+        "01a283aa-fed4-7734-a52f-4ad295d6265a",
+        "01a2839f-d66f-7dec-a8a4-bd97c6830067",
+        "01a2839a-22f1-7e6f-bca0-8fdf20ddd98c",
+        "01a27fbc-6bc9-7f03-bae5-aa24c8f03547",
+        "01a283a0-34ad-7eef-bc1c-1649a0764e3a",
+        "01a283a0-4265-7132-935c-79a5c00f688e",
+        "01a283ab-33b4-7cc8-887f-7129e8c4bd52",
+        "01a283a0-5275-7362-97cc-785fc50a67cf",
+        "01a283a0-585d-72e5-8e7b-2c883f9755e6",
+        "01a283ab-3e06-75b3-9bc8-1a89ecb4782d"
+      ]
+    },
+    "astrocade": {
+      "status": "ok",
+      "note": "source_sections=trending+top_picks",
+      "top_ids": [
+        "01M77B2VZZV0689J261NXEDXJS",
+        "01M4E1K84GBJAQ8FDZJ0Z3F4J2",
+        "01M9RW4CAQ9VK00QAHSW3GDA5K",
+        "01M9B1T3MWWCTZ7SMSS6TD0YWG",
+        "01M76GN2ZBK3DJKMHCT65WZR9K",
+        "01M9Q721K3N3KB91HWWKGJKJSG",
+        "01M9VR58R9XR1HTNH2MJ37E54A",
+        "01M778X10HPA0GP6PGZ3ZG8TR9",
+        "01M97FBDAY61EBPMQ4HD0RT8QZ",
+        "01M7HJZPCEKT2KFSVGP4A8QRKZ"
+      ],
+      "new_ids": [
+        "01M77B2VZZV0689J261NXEDXJS",
+        "01M4E1K84GBJAQ8FDZJ0Z3F4J2",
+        "01M9RW4CAQ9VK00QAHSW3GDA5K",
+        "01M9B1T3MWWCTZ7SMSS6TD0YWG",
+        "01M76GN2ZBK3DJKMHCT65WZR9K",
+        "01M9Q721K3N3KB91HWWKGJKJSG",
+        "01M9VR58R9XR1HTNH2MJ37E54A",
+        "01M778X10HPA0GP6PGZ3ZG8TR9",
+        "01M97FBDAY61EBPMQ4HD0RT8QZ",
+        "01M7HJZPCEKT2KFSVGP4A8QRKZ"
+      ]
+    }
+  }
+}

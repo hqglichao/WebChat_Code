@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "111aeb10-c1bb-45fe-9030-97695b321089",
+  "title": "Love Island 2026",
+  "url": "https://rosebud.ai/play/love-island-2026",
+  "rank": 7,
+  "creator": "Rosebud_Studio",
+  "category": "Romance, Play Page",
+  "description": "One villa. Two hearts. Fifty grand. Couple up, survive Casa Amor, and face the split-or-steal finale in this steamy reality-show romance visual novel.",
+  "metrics": {
+    "plays": 44527,
+    "likes": 238,
+    "clones": 0,
+    "is_remixable": false
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/111aeb10-c1bb-45fe-9030-97695b321089.png?v=1784742793.394192",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

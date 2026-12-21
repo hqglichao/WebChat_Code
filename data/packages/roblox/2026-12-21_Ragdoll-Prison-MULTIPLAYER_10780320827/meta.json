@@ -1,0 +1,24 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10780320827",
+  "title": "Ragdoll Prison (MULTIPLAYER)",
+  "url": "https://www.roblox.com/games/92528719214375",
+  "rank": 8,
+  "creator": "Ragdoll Prison Game",
+  "category": "All",
+  "description": "Ragdoll Prison is a single-player, physics-driven prison sandbox. Every punch lands on a wobbly ragdoll that reacts to where it was hit: inmates stagger, see stars, nurse a sore arm and hobble off to the infirmary.\n\nLive the daily routine on Irongate Island: roll call, meals, yard time, work shifts and lights-out. Make friends, hold grudges, join a gang and trade at the commissary. Step out of line and the guards come for you. The alarm rises, solitary waits, and the judge can add days to your sentence.\n\nServe your time... or find a way over the wall.\n\n- Ragdoll brawls with knockouts, bruises and slings\n- Inmates and guards who remember what you did\n- Court, solitary, riots and escape routes\n- Cartoon purple blood (adjustable or off in Settings)\n- PC and mobile controls",
+  "metrics": {
+    "playing": 26713,
+    "visits": 20514841,
+    "favorites": 72133,
+    "up_votes": 16912,
+    "down_votes": 10399,
+    "like_ratio_pct": 61.9
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "errors": []
+}

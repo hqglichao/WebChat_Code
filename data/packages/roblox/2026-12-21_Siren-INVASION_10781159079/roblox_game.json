@@ -1,0 +1,41 @@
+{
+  "id": 10781159079,
+  "rootPlaceId": 100439867534934,
+  "name": "Siren: INVASION",
+  "description": "SIREN: INVASION\n\nThree nights ago, something fell from the sky over the hills outside Ashford County.\n\nIt is taller than the buildings, it imitates what it hears, and it is listening for you. Survival depends on staying out of its sight.\n\nChoose your role:\n\nSurvivor: No weapons. Hide and move carefully.\n\nMilitary: Rifles, armoured vehicles and air support. Kill it.\n\nSiren: Take control of the thing everyone is running from.\n\nFeatures:\nEarn weapons from supply crates\nDeploy in the Humvee, JLTV, Hawkei and Terradyne Gurkha\nAdvance through ranks in every class\nIncreased XP during the night\nTrigger tornadoes, missile strikes and earthquakes\nDaily rewards and missions\nDeploy alongside your squad\n\nSiren: INVASION is not connected to, or endorsed by, the creators of any other game, story or character.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 126535656,
+    "name": "Dark x Clofe",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 29739,
+  "visits": 13927694,
+  "maxPlayers": 80,
+  "created": "2026-12-04T21:02:06.462Z",
+  "updated": "2026-12-20T23:52:19.72Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Action",
+  "genre_l2": "Open World Action",
+  "untranslated_genre_l1": "action",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 727318,
+  "canonicalUrlPath": "/games/100439867534934/Siren-INVASION",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

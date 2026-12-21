@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M4E1K84GBJAQ8FDZJ0Z3F4J2",
+  "title": "Camp Rush",
+  "url": "https://www.astrocade.com/games/camp-rush/01M4E1K84GBJAQ8FDZJ0Z3F4J2",
+  "rank": 2,
+  "creator": "CrazyHaribo",
+  "category": "top_picks",
+  "description": "Navigate a 3D commander using a virtual joystick to gather gold, strategically placing archers, watchtowers, and walls to fend off waves of raptors and a massive boss. Your survival depends on balancing loot collection with tactical building placement before your defenses are overrun.\n\n\n• Stackable gold mechanic that requires careful pathing under pressure.\n• Intense boss encounters requiring rapid fortification management.",
+  "metrics": {
+    "plays": 973147
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_71f780e7-5fe2-4a6c-b5ed-5c40f02a209c.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Camp-Rush_01M4E1K84GBJ/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 95856
+  }
+}

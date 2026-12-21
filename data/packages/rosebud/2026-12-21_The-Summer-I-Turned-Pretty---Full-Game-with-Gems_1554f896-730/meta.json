@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "1554f896-7302-4a50-89e9-dae8f244cadf",
+  "title": "The Summer I Turned Pretty - Full Game with Gems",
+  "url": "https://rosebud.ai/play/1554f896-7302-4a50-89e9-dae8f244cadf",
+  "rank": 6,
+  "creator": "Rosebud_Studio",
+  "category": "Mobile-Friendly, Romance, Story-Rich, Play Page",
+  "description": "Play the TSITP Game on Rosebud. Pay with gems and use them in other games!",
+  "metrics": {
+    "plays": 44533,
+    "likes": 87,
+    "clones": 1,
+    "is_remixable": false
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/1554f896-7302-4a50-89e9-dae8f244cadf.png?v=1774056520.186392",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

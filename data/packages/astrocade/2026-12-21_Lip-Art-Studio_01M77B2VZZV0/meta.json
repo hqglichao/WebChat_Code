@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M77B2VZZV0689J261NXEDXJS",
+  "title": "Lip Art Studio",
+  "url": "https://www.astrocade.com/games/lip-art-studio/01M77B2VZZV0689J261NXEDXJS",
+  "rank": 1,
+  "creator": "mianahmads",
+  "category": "trending",
+  "description": "Glam up a giant pair of lips with 12 tools — lipsticks, glitter, rainbow sticks, gloss, gems, stamps and patterns — then snap your masterpiece! 💄✨",
+  "metrics": {
+    "plays": 1089722
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/46b511af3ed148018016063d94f7b588.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Lip-Art-Studio_01M77B2VZZV0/bundle",
+    "downloaded_assets": 5,
+    "failed_assets": 0,
+    "total_bytes": 267398
+  }
+}

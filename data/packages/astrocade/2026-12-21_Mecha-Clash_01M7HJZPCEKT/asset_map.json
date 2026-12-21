@@ -1,0 +1,98 @@
+{
+  "blade_swing": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794476977967_01M77JKBSFY7SEVZZ39QRKC2ZG.mp3",
+    "type": "audio"
+  },
+  "lance_swing": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794476980262_01M77JKE162Z728HVWRX81DETB.mp3",
+    "type": "audio"
+  },
+  "melee_hit": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794476981216_01M77JKEZ04PRF2SJSZKERAP2R.mp3",
+    "type": "audio"
+  },
+  "melee_crack": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794550351498_01M79RJHMAVPRXRGQ76G9TVC1H.mp3",
+    "type": "audio"
+  },
+  "gatling_spinup": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794476982053_01M77JKFS52QVKKKM9GST1TE1M.mp3",
+    "type": "audio"
+  },
+  "gatling_loop": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794476982800_01M77JKGGGZMHR2KY2JBBRSF26.mp3",
+    "type": "audio"
+  },
+  "gatling_shot": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794550352851_01M79RJJYKT3W25BNB0VK37PGA.mp3",
+    "type": "audio"
+  },
+  "gatling_stop": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794476983496_01M77JKH68NZXXKQS3Z4XS2PNJ.mp3",
+    "type": "audio"
+  },
+  "bullet_hit": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477023070_01M77JMQTYVSTM8ZE03A6GKJBC.mp3",
+    "type": "audio"
+  },
+  "charge_loop": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477024606_01M77JMSAYHD7EDMGSN7FPF5P0.mp3",
+    "type": "audio"
+  },
+  "charge_level": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477026106_01M77JMTSTH1Q12MT5MKKBWZNQ.mp3",
+    "type": "audio"
+  },
+  "lance_dash": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477027566_01M77JMW7EVD9WXQNX1W9R8SP1.mp3",
+    "type": "audio"
+  },
+  "ground_slam": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477073927_01M77JP9G7H5CM9N7A8P4VZDHP.mp3",
+    "type": "audio"
+  },
+  "jet_loop": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477075567_01M77JPB3FNRFPSJYHSEZZENBP.mp3",
+    "type": "audio"
+  },
+  "jet_ignite": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477077470_01M77JPCYY14PN2B9Z2MGT23GV.mp3",
+    "type": "audio"
+  },
+  "minion_laser": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477079049_01M77JPEG992SFHMCNEWZ1XZ7A.mp3",
+    "type": "audio"
+  },
+  "mech_explode": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477080525_01M77JPFYD3PQF8RBSPDC5TWR7.mp3",
+    "type": "audio"
+  },
+  "minion_explode": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477081930_01M77JPHAA4N18SJTYFT5W0P5F.mp3",
+    "type": "audio"
+  },
+  "tower_destroyed": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477124802_01M77JQV62ZG1VYF1T4QFAVA96.mp3",
+    "type": "audio"
+  },
+  "footstep": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477125551_01M77JQVXFKTR7ER9KXKEMQ5GR.mp3",
+    "type": "audio"
+  },
+  "kill_score": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477126218_01M77JQWJATX3ZGTYXVTAQM3J8.mp3",
+    "type": "audio"
+  },
+  "player_down": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477126924_01M77JQX8CCWMAFP44A7S21AHW.mp3",
+    "type": "audio"
+  },
+  "ui_click": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477127583_01M77JQXWZQB673N0QRN3M74E3.mp3",
+    "type": "audio"
+  },
+  "bgm": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794477128276_01M77JQYJM7F9M6GSSASSCK0S9.mp3",
+    "type": "audio"
+  }
+}

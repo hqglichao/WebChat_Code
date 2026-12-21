@@ -1,0 +1,41 @@
+{
+  "id": 10780203862,
+  "rootPlaceId": 92392444713742,
+  "name": "Funny Bunny[1-4]",
+  "description": "🐰 Возьмите друга и поднимитесь вместе!\n\nПерепрыгивайте через опасные разрывы, перелетайте над шипами и помогайте друг другу в диком горном приключении. Идеальный прыжок может превратиться в смешное падение за считанные секунды!\n\n🥕 Найдите спрятанные морковки по пути\n🎒 Настройте своего кролика с помощью цветов и аксессуаров\n🗺️ Исследуйте новые миры по мере развития вашего путешествия\n👥 Играйте в одиночку или объединяйтесь с друзьями\n🎩 Присоединяйтесь к нашей группе и получите бесплатную шапку кролика!\n👍 Хотите больше обновлений и интересных событий? Поставьте лайк!\n\nСможете ли вы добраться до вершины?",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 1033420601,
+    "name": "LuckyDayStudio",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 5313,
+  "visits": 1707858,
+  "maxPlayers": 20,
+  "created": "2026-12-01T14:12:38.222Z",
+  "updated": "2026-12-21T09:25:26.973Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Adventure",
+  "genre_l2": "",
+  "untranslated_genre_l1": "adventure",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 22577,
+  "canonicalUrlPath": "/games/92392444713742/Funny-Bunny",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

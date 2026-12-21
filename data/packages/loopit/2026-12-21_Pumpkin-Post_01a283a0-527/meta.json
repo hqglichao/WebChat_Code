@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a283a0-5275-7362-97cc-785fc50a67cf",
+  "title": "Pumpkin Post",
+  "url": "https://loopit.me/play/game/pumpkin-post",
+  "rank": 8,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Pumpkin-Post_01a283a0-527/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 768829
+  }
+}

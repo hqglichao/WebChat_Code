@@ -1,0 +1,41 @@
+{
+  "id": 10776505075,
+  "rootPlaceId": 125668991074299,
+  "name": "Build an AI",
+  "description": "Build a computer by hand in your garage, plug it in and train your very own AI. Then grow it into a whole data center!\n\n📦 Carry the boxes in and fit every part yourself: cards, chips, fans and power\n🔌 Plug in every cable, but don't trip the breaker or let the room overheat\n🤖 Watch your AI learn on screen, generation after generation, and earn cash from it\n🏆 Ace its tests for an S grade and climb the Top models board\n🏙️ Move from your garage to a city loft, then a brick warehouse full of server racks\n🏜️ NEW: buy land out in the desert, hire an architect and a crew builds your biggest data center yet!\n",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 462910444,
+    "name": "dog go brrrrr",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 50196,
+  "visits": 39267767,
+  "maxPlayers": 6,
+  "created": "2026-11-14T03:20:32.835Z",
+  "updated": "2026-12-21T09:28:21.719Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Simulation",
+  "genre_l2": "",
+  "untranslated_genre_l1": "simulation",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 161465,
+  "canonicalUrlPath": "/games/125668991074299/Build-an-AI",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

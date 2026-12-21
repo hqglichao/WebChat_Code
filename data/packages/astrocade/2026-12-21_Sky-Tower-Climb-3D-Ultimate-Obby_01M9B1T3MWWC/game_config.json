@@ -1,0 +1,17 @@
+{
+  "course": {
+    "climbSpeed": 9,
+    "autoSpeed": 14,
+    "rewardSeconds": 533,
+    "hazards": true,
+    "rimColor": "#ffce16"
+  },
+  "objects": {
+    "spawnX": -0.58,
+    "spawnZ": 5.5,
+    "chestX": -2.92,
+    "chestZ": 1.3,
+    "boxX": -1.66,
+    "boxZ": -2.35
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a283a0-34ad-7eef-bc1c-1649a0764e3a",
+  "title": "Holly Lane",
+  "url": "https://loopit.me/play/game/holly-lane",
+  "rank": 5,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1266,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/0f873a43-a927-4fb4-9374-ee641520f6d3/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Holly-Lane_01a283a0-34a/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 326061
+  }
+}

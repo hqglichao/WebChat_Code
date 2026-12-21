@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9RW4CAQ9VK00QAHSW3GDA5K",
+  "title": "Save the Fish",
+  "url": "https://www.astrocade.com/games/save-the-fish/01M9RW4CAQ9VK00QAHSW3GDA5K",
+  "rank": 3,
+  "creator": "Ingenium_Dv",
+  "category": "trending",
+  "description": "Pull the pins in the right order! Guide water to a thirsty goldfish, dodge the lava, and burn the hungry shark before it strikes.",
+  "metrics": {
+    "plays": 861391
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/17f836b6972c4c80819fd2f4581b3cf9.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Save-the-Fish_01M9RW4CAQ9V/bundle",
+    "downloaded_assets": 13,
+    "failed_assets": 0,
+    "total_bytes": 704105
+  }
+}

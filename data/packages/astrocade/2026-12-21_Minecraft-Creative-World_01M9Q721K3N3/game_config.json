@@ -1,0 +1,21 @@
+{
+  "player": {
+    "speed": 4.6,
+    "flySpeed": 10,
+    "jump": 9
+  },
+  "world": {
+    "seed": 2024,
+    "bots": 5,
+    "animals": 14,
+    "dayLength": 300,
+    "nightMobs": 10
+  },
+  "bots": {
+    "buildSpeed": 1,
+    "chatty": 1
+  },
+  "graphics": {
+    "quality": "auto"
+  }
+}

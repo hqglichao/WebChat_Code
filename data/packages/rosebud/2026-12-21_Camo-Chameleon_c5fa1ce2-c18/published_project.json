@@ -1,0 +1,69 @@
+{
+  "id": "c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d",
+  "created": "2026-06-27T05:05:19.031011Z",
+  "name": "Camo Chameleon",
+  "description": "Find a hiding spot and paint yourself to blend in. Hide from the hunter!",
+  "claim_expires_at": null,
+  "mode": "Universal",
+  "asset_reference_mode": "path_v2",
+  "clones_count": 0,
+  "plays_count": 44172,
+  "likes_count": 310,
+  "comments_count": 51,
+  "source_project": null,
+  "preview_image": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d.png?v=1783501952.376438",
+  "preview_video": null,
+  "creator_username": "Jason",
+  "creator_id": "6a20c763-e8d2-43ba-9d9e-b162fbac37ec",
+  "tags": [
+    "Horror",
+    "Multiplayer",
+    "Play Page"
+  ],
+  "is_remixable": false,
+  "tips_enabled": true,
+  "can_receive_tips": false,
+  "published_revision": {
+    "id": "5c99964a-83de-4224-8d24-be871ebec1c5",
+    "files": [
+      {
+        "id": "27414983-1aa2-4fbf-a345-29dcf92f0346",
+        "name": "README.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-06-27T05:06:49.632414Z",
+        "modified": "2026-06-27T05:06:49.632419Z"
+      },
+      {
+        "id": "448cfbec-7146-45ec-9e0e-4e86589b2ff2",
+        "name": "ATTRIBUTION.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-06-27T05:06:49.632360Z",
+        "modified": "2026-06-27T05:06:49.632366Z"
+      },
+      {
+        "id": "de53a21f-8027-4007-8e0c-f11a68faddcb",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-06-27T05:06:49.632311Z",
+        "modified": "2026-06-27T05:06:49.632326Z"
+      },
+      {
+        "id": "b27979d9-79f9-48c7-a78b-2748fb7359a9",
+        "name": "index-CsLpd9cd.js",
+        "path": "/runtime",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-06-27T05:06:49.632388Z",
+        "modified": "2026-06-27T05:06:49.632393Z"
+      }
+    ]
+  },
+  "deployed_revision": null,
+  "published_name": "camo-chameleon-1"
+}

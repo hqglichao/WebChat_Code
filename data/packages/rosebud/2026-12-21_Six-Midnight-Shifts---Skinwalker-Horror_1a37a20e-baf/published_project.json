@@ -1,0 +1,141 @@
+{
+  "id": "1a37a20e-bafd-465d-b822-8dcee16fb3da",
+  "created": "2026-08-13T09:37:53.268815Z",
+  "name": "Six Midnight Shifts - Skinwalker Horror!",
+  "description": "A single-player convenience-store horror game that combines survival simulation, identity verification, and anomaly spotting. Serve impatient customers, maintain the store, compare faces and answers with county records, and use your sidearm only when you are certain a skinwalker is not human. Inspired by Shift at Midnight.",
+  "claim_expires_at": null,
+  "mode": "Universal",
+  "asset_reference_mode": "path_v2",
+  "clones_count": 236,
+  "plays_count": 101680,
+  "likes_count": 324,
+  "comments_count": 32,
+  "source_project": null,
+  "preview_image": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/1a37a20e-bafd-465d-b822-8dcee16fb3da.png?v=1786633506.990978",
+  "preview_video": null,
+  "creator_username": "Jason",
+  "creator_id": "6a20c763-e8d2-43ba-9d9e-b162fbac37ec",
+  "tags": [
+    "Horror",
+    "Play Page",
+    "Desktop Only"
+  ],
+  "is_remixable": true,
+  "tips_enabled": true,
+  "can_receive_tips": false,
+  "published_revision": {
+    "id": "babc3bb9-a92a-4a5d-bfe2-795d64a49837",
+    "files": [
+      {
+        "id": "0b4e8a02-6916-43c2-bbca-79380d508146",
+        "name": "index-B7i9qIje.js",
+        "path": "/runtime",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-08-13T09:45:28.368712Z",
+        "modified": "2026-08-13T09:45:28.368716Z"
+      },
+      {
+        "id": "341d771d-b811-439d-b45d-0a67abcd2e76",
+        "name": "ATTRIBUTION.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-08-13T09:45:28.368666Z",
+        "modified": "2026-08-13T09:45:28.368671Z"
+      },
+      {
+        "id": "3affbd57-7ae8-4f76-ad2a-0affc4a53ac2",
+        "name": "README.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-08-13T09:45:28.368733Z",
+        "modified": "2026-08-13T09:45:28.368738Z"
+      },
+      {
+        "id": "8e912efe-c277-4eec-be2f-db478e86c676",
+        "name": "index-C3Eo9h9c.css",
+        "path": "/runtime",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-08-13T09:45:28.368690Z",
+        "modified": "2026-08-13T09:45:28.368694Z"
+      },
+      {
+        "id": "eebfbc0b-fd91-4fb1-b5b6-1c2e22e751e4",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-08-13T09:45:28.368612Z",
+        "modified": "2026-08-13T09:45:28.368629Z"
+      }
+    ]
+  },
+  "deployed_revision": {
+    "id": "fd1e64db-7681-4439-92ca-99e7ecdff417",
+    "label": "Deployed",
+    "revision_type": "DEPLOYED",
+    "files": [
+      {
+        "id": "8745fcd7-3d5e-4536-9267-e7317562bb95",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "fd1e64db-7681-4439-92ca-99e7ecdff417",
+        "created": "2026-08-13T09:45:28.524923Z",
+        "modified": "2026-08-13T09:45:28.524942Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "854f9583-be37-4467-b52b-e02200317458",
+        "name": "ATTRIBUTION.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "fd1e64db-7681-4439-92ca-99e7ecdff417",
+        "created": "2026-08-13T09:45:28.524981Z",
+        "modified": "2026-08-13T09:45:28.524987Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "f3fcb27c-2447-4fd7-bd88-850a2b1e559b",
+        "name": "index-C3Eo9h9c.css",
+        "path": "/runtime",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "fd1e64db-7681-4439-92ca-99e7ecdff417",
+        "created": "2026-08-13T09:45:28.525005Z",
+        "modified": "2026-08-13T09:45:28.525010Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "00abade2-af40-41fc-8868-b146cf088266",
+        "name": "index-B7i9qIje.js",
+        "path": "/runtime",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "fd1e64db-7681-4439-92ca-99e7ecdff417",
+        "created": "2026-08-13T09:45:28.525027Z",
+        "modified": "2026-08-13T09:45:28.525031Z",
+        "in_llm_context": true
+      },
+      {
+        "id": "4ca23608-46a9-4943-9c17-b9d0e5d77dde",
+        "name": "README.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "revision": "fd1e64db-7681-4439-92ca-99e7ecdff417",
+        "created": "2026-08-13T09:45:28.525048Z",
+        "modified": "2026-08-13T09:45:28.525052Z",
+        "in_llm_context": true
+      }
+    ],
+    "created": "2026-08-13T09:45:28.511577Z",
+    "modified": "2026-08-13T09:45:28.511594Z"
+  },
+  "published_name": "six-midnight-shifts-skinwalker-horror"
+}

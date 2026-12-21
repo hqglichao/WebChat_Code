@@ -1,0 +1,67 @@
+{
+  "bgm_studio": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e844daf6c31b429aace3bec3cb2cd23a.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e844daf6c31b429aace3bec3cb2cd23a.ogg",
+    "animation": null
+  },
+  "sfx_shutter": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e9aed46e1f054bdf82cf4e8eae116c26.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e9aed46e1f054bdf82cf4e8eae116c26.ogg",
+    "animation": null
+  },
+  "sfx_pop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f037d4cc38094a5893d2647f5fbf8470.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f037d4cc38094a5893d2647f5fbf8470.ogg",
+    "animation": null
+  },
+  "sfx_sparkle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/60dc73d99db3456aae1d303a839ab4fb.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/60dc73d99db3456aae1d303a839ab4fb.ogg",
+    "animation": null
+  },
+  "sfx_splash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/85557590e55d4edd841dc4fcb7ad7781.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/85557590e55d4edd841dc4fcb7ad7781.ogg",
+    "animation": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9Q721K3N3KB91HWWKGJKJSG",
+  "title": "Minecraft Creative World",
+  "url": "https://www.astrocade.com/games/minecraft-creative-world/01M9Q721K3N3KB91HWWKGJKJSG",
+  "rank": 6,
+  "creator": "luffy_og",
+  "category": "trending",
+  "description": "Build with bot players who visit each other's houses, fight back if you grief them, and hide indoors when night brings zombies and creepers! ⛏️🌙",
+  "metrics": {
+    "plays": 304568
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7df99b27148b4449bb05670b39a407b2.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Minecraft-Creative-World_01M9Q721K3N3/bundle",
+    "downloaded_assets": 10,
+    "failed_assets": 0,
+    "total_bytes": 519382
+  }
+}

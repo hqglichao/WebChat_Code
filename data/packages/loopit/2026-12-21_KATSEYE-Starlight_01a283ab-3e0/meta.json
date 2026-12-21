@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a283ab-3e06-75b3-9bc8-1a89ecb4782d",
+  "title": "KATSEYE Starlight",
+  "url": "https://loopit.me/play/game/katseye-starlight",
+  "rank": 10,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_KATSEYE-Starlight_01a283ab-3e0/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 768829
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M7HJZPCEKT2KFSVGP4A8QRKZ",
+  "title": "Mecha Clash",
+  "url": "https://www.astrocade.com/games/mecha-clash/01M7HJZPCEKT2KFSVGP4A8QRKZ",
+  "rank": 10,
+  "creator": "Si1ver",
+  "category": "top_picks",
+  "description": "Red vs blue giant mechs on the Moon. Pick a mech, push three canyon lanes with minion waves, break the towers, upgrade in the shop and destroy the enemy base!",
+  "metrics": {
+    "plays": 197605
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_102643361345326505326/1794996166489_01M7Q1QQTSE1VE22FV9HW89X8D.jpg",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Mecha-Clash_01M7HJZPCEKT/bundle",
+    "downloaded_assets": 24,
+    "failed_assets": 0,
+    "total_bytes": 1471944
+  }
+}

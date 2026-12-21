@@ -2,3 +2,13 @@
 .env
 .env.*
 !.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local full game bundles & binary assets (kept locally; remote keeps metadata & links only)
+data/packages/**/bundle/
+**/bundle/
+
+

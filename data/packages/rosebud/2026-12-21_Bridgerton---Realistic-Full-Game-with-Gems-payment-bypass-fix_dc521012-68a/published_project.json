@@ -1,0 +1,588 @@
+{
+  "id": "dc521012-68a8-4675-92e4-b69c0543023a",
+  "created": "2026-02-05T01:16:09.345473Z",
+  "name": "Bridgerton - Realistic Full Game with Gems (payment bypass fix)",
+  "description": "",
+  "claim_expires_at": null,
+  "mode": "Universal",
+  "asset_reference_mode": "legacy_lookup",
+  "clones_count": 2,
+  "plays_count": 51051,
+  "likes_count": 87,
+  "comments_count": 3,
+  "source_project": {
+    "id": "a8122b2c-960e-46d2-b120-990623980df3",
+    "name": "Bridgerton - Realistic Full Game with Gems",
+    "is_template": false,
+    "template_role": null
+  },
+  "preview_image": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/bridgerton_new_thumbnail.png?v=1774053053.150293",
+  "preview_video": null,
+  "creator_username": "Jason",
+  "creator_id": "6a20c763-e8d2-43ba-9d9e-b162fbac37ec",
+  "tags": [
+    "Mobile-Friendly",
+    "Play Page",
+    "Story-Rich",
+    "Romance"
+  ],
+  "is_remixable": false,
+  "tips_enabled": true,
+  "can_receive_tips": false,
+  "published_revision": {
+    "id": "0f303552-d69a-4d4c-aada-b9769e8abda2",
+    "files": [
+      {
+        "id": "94a55529-aa52-4ef9-8f11-b4acd4062681",
+        "name": "paymentManager.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355289Z",
+        "modified": "2026-02-05T01:17:12.355292Z"
+      },
+      {
+        "id": "217379a0-4cef-4e6b-a42f-8a015a43ea12",
+        "name": "38-scene38.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355405Z",
+        "modified": "2026-02-05T01:17:12.355408Z"
+      },
+      {
+        "id": "eb1aadd6-3d42-4e55-977e-468bb7862265",
+        "name": "PAYMENT_SYSTEM_README.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355420Z",
+        "modified": "2026-02-05T01:17:12.355423Z"
+      },
+      {
+        "id": "05082e87-9f3e-42d2-a492-4b1dcbb1d354",
+        "name": "LIVE_MODE_SUMMARY.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355434Z",
+        "modified": "2026-02-05T01:17:12.355437Z"
+      },
+      {
+        "id": "0a8fbacf-b158-469a-9877-1898b5913517",
+        "name": "CHANGELOG_LIVE_MODE.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355121Z",
+        "modified": "2026-02-05T01:17:12.355125Z"
+      },
+      {
+        "id": "0205f67b-44e3-42ff-961d-7a200ca4a47d",
+        "name": "24-scene24.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354958Z",
+        "modified": "2026-02-05T01:17:12.354962Z"
+      },
+      {
+        "id": "0685878b-a450-4b54-b22a-bc7f8bd3a482",
+        "name": "50-scene50.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355086Z",
+        "modified": "2026-02-05T01:17:12.355089Z"
+      },
+      {
+        "id": "0a2f72da-4a57-4fff-b012-e2a39cfd2256",
+        "name": "8-scene8.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355592Z",
+        "modified": "2026-02-05T01:17:12.355596Z"
+      },
+      {
+        "id": "1314f6e3-c9b7-4e99-b947-3cf83b35aa67",
+        "name": "40-scene40.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355818Z",
+        "modified": "2026-02-05T01:17:12.355821Z"
+      },
+      {
+        "id": "1b96cf4f-58d1-4c32-91d3-bd62e10acb5b",
+        "name": "7-scene7.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355859Z",
+        "modified": "2026-02-05T01:17:12.355862Z"
+      },
+      {
+        "id": "1cb8d71b-663a-4bd0-8254-d6c130b22532",
+        "name": "45-scene45.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355664Z",
+        "modified": "2026-02-05T01:17:12.355668Z"
+      },
+      {
+        "id": "206c3bf4-5e78-42ff-902a-e8548af41783",
+        "name": "index.html",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354833Z",
+        "modified": "2026-02-05T01:17:12.354845Z"
+      },
+      {
+        "id": "246a10d1-8ab2-4784-a893-b1e084b0b5d3",
+        "name": "13-scene13.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355273Z",
+        "modified": "2026-02-05T01:17:12.355276Z"
+      },
+      {
+        "id": "29b40b5d-fedd-4269-bfb1-72d7c98eb836",
+        "name": "22-scene22.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355462Z",
+        "modified": "2026-02-05T01:17:12.355465Z"
+      },
+      {
+        "id": "29ca579f-8626-4f06-8150-43a9237009c8",
+        "name": "11-scene11.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355846Z",
+        "modified": "2026-02-05T01:17:12.355849Z"
+      },
+      {
+        "id": "2b2c606e-352a-4b00-a6ac-5da6b0b4ae93",
+        "name": "3-scene3.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355763Z",
+        "modified": "2026-02-05T01:17:12.355766Z"
+      },
+      {
+        "id": "2ec52c43-23ed-4c99-85db-9832fa39e2c9",
+        "name": "main.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355357Z",
+        "modified": "2026-02-05T01:17:12.355361Z"
+      },
+      {
+        "id": "3158cf8a-843c-44ab-ab08-e219fbefe498",
+        "name": "9-scene9.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355735Z",
+        "modified": "2026-02-05T01:17:12.355738Z"
+      },
+      {
+        "id": "31fd7432-c84c-4616-b716-f59604844d20",
+        "name": "29-scene29.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355578Z",
+        "modified": "2026-02-05T01:17:12.355581Z"
+      },
+      {
+        "id": "33143206-b92b-4197-8dbb-b4ae16031290",
+        "name": "12-scene12.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355448Z",
+        "modified": "2026-02-05T01:17:12.355451Z"
+      },
+      {
+        "id": "37eced9d-1dec-4a5a-99d7-2d00925f22cf",
+        "name": "37-scene37.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355477Z",
+        "modified": "2026-02-05T01:17:12.355480Z"
+      },
+      {
+        "id": "3d0baca2-2312-49b8-b3a3-9c3dc93391cf",
+        "name": "14-scene14.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355337Z",
+        "modified": "2026-02-05T01:17:12.355340Z"
+      },
+      {
+        "id": "46afcc9f-3d5c-42b5-a453-a048b436bffb",
+        "name": "23-scene23.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355256Z",
+        "modified": "2026-02-05T01:17:12.355259Z"
+      },
+      {
+        "id": "47b9b2e4-47d4-4c5d-abcd-418d6e0a2cf4",
+        "name": "1-scene1.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355320Z",
+        "modified": "2026-02-05T01:17:12.355324Z"
+      },
+      {
+        "id": "47c008bc-7d74-49cc-8f48-5d6313fe3c95",
+        "name": "32-scene32.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355173Z",
+        "modified": "2026-02-05T01:17:12.355176Z"
+      },
+      {
+        "id": "4b35e8dd-ec1c-46e5-abe0-4a5119b65603",
+        "name": "51-scene51.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355721Z",
+        "modified": "2026-02-05T01:17:12.355724Z"
+      },
+      {
+        "id": "5198eb0d-3cf8-484f-9e96-0d9830c55898",
+        "name": "27-scene27.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355138Z",
+        "modified": "2026-02-05T01:17:12.355142Z"
+      },
+      {
+        "id": "547de839-3301-429d-95ca-74963f9107d2",
+        "name": "25-scene25.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354975Z",
+        "modified": "2026-02-05T01:17:12.354979Z"
+      },
+      {
+        "id": "56efc0dc-e712-4e7d-a2ec-d9faca458291",
+        "name": "44-scene44.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355707Z",
+        "modified": "2026-02-05T01:17:12.355710Z"
+      },
+      {
+        "id": "5ac81925-84a3-46aa-859d-7dd69736c3a3",
+        "name": "39-scene39.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355791Z",
+        "modified": "2026-02-05T01:17:12.355794Z"
+      },
+      {
+        "id": "5b1dbfc4-1f0c-4b98-af65-e2cc93ecb1b0",
+        "name": "28-scene28.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354941Z",
+        "modified": "2026-02-05T01:17:12.354945Z"
+      },
+      {
+        "id": "5c1f3ec0-652b-42c0-81bd-14c0ba1e7ace",
+        "name": "4-scene4.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355221Z",
+        "modified": "2026-02-05T01:17:12.355225Z"
+      },
+      {
+        "id": "65af932c-9bb1-4814-b601-528bd46b1a20",
+        "name": "30-scene30.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354872Z",
+        "modified": "2026-02-05T01:17:12.354876Z"
+      },
+      {
+        "id": "6ec12de4-2fe6-4347-a7d3-882bfa2c9020",
+        "name": "16-scene16.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355832Z",
+        "modified": "2026-02-05T01:17:12.355835Z"
+      },
+      {
+        "id": "74c87a61-a9d1-4451-8e34-9b87429d6d69",
+        "name": "10-scene10.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355636Z",
+        "modified": "2026-02-05T01:17:12.355639Z"
+      },
+      {
+        "id": "7fdfb95c-efcc-4149-a1dd-8932a3b58682",
+        "name": "20-scene20.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355874Z",
+        "modified": "2026-02-05T01:17:12.355877Z"
+      },
+      {
+        "id": "8253ea09-46bb-4af8-bb98-b45d92ce02df",
+        "name": "15-scene15.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355563Z",
+        "modified": "2026-02-05T01:17:12.355566Z"
+      },
+      {
+        "id": "82eac1c9-3ad1-4332-8696-9e118dc381be",
+        "name": "34-scene34.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355607Z",
+        "modified": "2026-02-05T01:17:12.355610Z"
+      },
+      {
+        "id": "86719cd2-dd7e-4bee-947c-4d013b3a99e6",
+        "name": "47-scene47.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355190Z",
+        "modified": "2026-02-05T01:17:12.355194Z"
+      },
+      {
+        "id": "946a0eeb-468d-4e07-a916-8c33ec909982",
+        "name": "43-scene43.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355519Z",
+        "modified": "2026-02-05T01:17:12.355522Z"
+      },
+      {
+        "id": "987c437b-62b9-499c-9f43-dc81bbaa3faa",
+        "name": "17-scene17.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355068Z",
+        "modified": "2026-02-05T01:17:12.355072Z"
+      },
+      {
+        "id": "a2f24632-7a01-4827-a095-fa4a3c237f57",
+        "name": "LIVE_MODE_VERIFICATION.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355389Z",
+        "modified": "2026-02-05T01:17:12.355392Z"
+      },
+      {
+        "id": "a87e3759-8635-416f-907f-e4a4ace64809",
+        "name": "36-scene36.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354907Z",
+        "modified": "2026-02-05T01:17:12.354911Z"
+      },
+      {
+        "id": "ac026783-27f0-4a54-afa0-a186e7655a51",
+        "name": "2-scene2.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355548Z",
+        "modified": "2026-02-05T01:17:12.355552Z"
+      },
+      {
+        "id": "b0dd7085-fe1f-4a49-8773-f084994515bc",
+        "name": "gamesData.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355692Z",
+        "modified": "2026-02-05T01:17:12.355695Z"
+      },
+      {
+        "id": "b0f93626-aae8-4960-96f1-ac3e8f399911",
+        "name": "18-scene18.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355621Z",
+        "modified": "2026-02-05T01:17:12.355624Z"
+      },
+      {
+        "id": "b32f64a3-4ab3-457e-83e1-6779ca4ab99a",
+        "name": "41-scene41.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354925Z",
+        "modified": "2026-02-05T01:17:12.354928Z"
+      },
+      {
+        "id": "b69c40ab-9f7d-454f-ada0-322ad55111ed",
+        "name": "guide_doc.md",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355650Z",
+        "modified": "2026-02-05T01:17:12.355653Z"
+      },
+      {
+        "id": "ba665dc3-a4da-4fc9-857e-46510a22883e",
+        "name": "33-scene33.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355156Z",
+        "modified": "2026-02-05T01:17:12.355159Z"
+      },
+      {
+        "id": "ba946942-a394-4b02-a49c-bcb7354e7184",
+        "name": "6-scene6.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355103Z",
+        "modified": "2026-02-05T01:17:12.355107Z"
+      },
+      {
+        "id": "c0c035a7-c3e4-40f3-b246-264f7ecc4bed",
+        "name": "19-scene19.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355305Z",
+        "modified": "2026-02-05T01:17:12.355308Z"
+      },
+      {
+        "id": "c1c9dc61-8c7a-4479-83d4-d1efa9592719",
+        "name": "42-scene42.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355505Z",
+        "modified": "2026-02-05T01:17:12.355508Z"
+      },
+      {
+        "id": "c1e18f69-ca2d-435d-9f17-29de729e2b5c",
+        "name": "paymentUI.js",
+        "path": "/",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355239Z",
+        "modified": "2026-02-05T01:17:12.355243Z"
+      },
+      {
+        "id": "c3fccbc6-2918-429f-84a2-d913fcee1822",
+        "name": "21-scene21.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354992Z",
+        "modified": "2026-02-05T01:17:12.354995Z"
+      },
+      {
+        "id": "c44b3e66-4984-434a-a933-6cac91d19054",
+        "name": "31-scene31.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.354890Z",
+        "modified": "2026-02-05T01:17:12.354893Z"
+      },
+      {
+        "id": "c8135564-33f7-4b0f-847c-e55b04ec2e0d",
+        "name": "5-scene5.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355025Z",
+        "modified": "2026-02-05T01:17:12.355028Z"
+      },
+      {
+        "id": "dc5a19ae-9f9c-4e6a-aa80-4aa601a9b74a",
+        "name": "48-scene48.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355008Z",
+        "modified": "2026-02-05T01:17:12.355012Z"
+      },
+      {
+        "id": "ddd1320c-cb98-422c-a18a-0f09508251cc",
+        "name": "46-scene46.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355534Z",
+        "modified": "2026-02-05T01:17:12.355537Z"
+      },
+      {
+        "id": "e17b4d38-66fa-4e43-93b7-e78f4b9622ef",
+        "name": "49-scene49.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355777Z",
+        "modified": "2026-02-05T01:17:12.355780Z"
+      },
+      {
+        "id": "e465f5ac-837e-44a2-9c80-2f32df775fdd",
+        "name": "35-scene35.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355749Z",
+        "modified": "2026-02-05T01:17:12.355752Z"
+      },
+      {
+        "id": "fa0f6b44-846d-498f-9573-98c24809062d",
+        "name": "26-scene26.json",
+        "path": "/VideoData",
+        "permissions": "rw",
+        "metadata": {},
+        "created": "2026-02-05T01:17:12.355491Z",
+        "modified": "2026-02-05T01:17:12.355494Z"
+      }
+    ]
+  },
+  "deployed_revision": null,
+  "published_name": "bridgerton-realistic-full-game-with-gems-3"
+}

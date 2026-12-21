@@ -1,0 +1,24 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10781159079",
+  "title": "Siren: INVASION",
+  "url": "https://www.roblox.com/games/100439867534934",
+  "rank": 3,
+  "creator": "Dark x Clofe",
+  "category": "All",
+  "description": "SIREN: INVASION\n\nThree nights ago, something fell from the sky over the hills outside Ashford County.\n\nIt is taller than the buildings, it imitates what it hears, and it is listening for you. Survival depends on staying out of its sight.\n\nChoose your role:\n\nSurvivor: No weapons. Hide and move carefully.\n\nMilitary: Rifles, armoured vehicles and air support. Kill it.\n\nSiren: Take control of the thing everyone is running from.\n\nFeatures:\nEarn weapons from supply crates\nDeploy in the Humvee, JLTV, Hawkei and Terradyne Gurkha\nAdvance through ranks in every class\nIncreased XP during the night\nTrigger tornadoes, missile strikes and earthquakes\nDaily rewards and missions\nDeploy alongside your squad\n\nSiren: INVASION is not connected to, or endorsed by, the creators of any other game, story or character.",
+  "metrics": {
+    "playing": 29646,
+    "visits": 13927694,
+    "favorites": 727318,
+    "up_votes": 10400,
+    "down_votes": 2016,
+    "like_ratio_pct": 83.8
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "errors": []
+}

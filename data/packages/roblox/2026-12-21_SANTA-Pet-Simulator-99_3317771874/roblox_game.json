@@ -1,0 +1,41 @@
+{
+  "id": 3317771874,
+  "rootPlaceId": 8737899170,
+  "name": "🎅 [SANTA] Pet Simulator 99! 🎁",
+  "description": "Create an army of the coolest pets! They will help you get RICH!\n\n✨ Currently 3,000+ pets to collect! 🐾\n\n🧡 Thanks for playing!",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 3959677,
+    "name": "BIG Games Pets",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": true
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 69814,
+  "visits": 2816608825,
+  "maxPlayers": 10,
+  "created": "2022-02-05T13:30:02.357Z",
+  "updated": "2026-12-20T20:52:38.515Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Simulation",
+  "genre_l2": "Incremental Simulator",
+  "untranslated_genre_l1": "simulation",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 2267407,
+  "canonicalUrlPath": "/games/8737899170/Pet-Simulator-99",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

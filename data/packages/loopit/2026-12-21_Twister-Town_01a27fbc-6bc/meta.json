@@ -1,0 +1,30 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a27fbc-6bc9-7f03-bae5-aa24c8f03547",
+  "title": "Twister Town",
+  "url": "https://loopit.me/play/game/twister-town",
+  "rank": 4,
+  "creator": "",
+  "category": "action-arcade",
+  "description": "",
+  "metrics": {
+    "weight": 1267,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/5d3cb4e5-b516-45a2-b612-91c545a09d6d/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Twister-Town_01a27fbc-6bc/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 135975
+  }
+}

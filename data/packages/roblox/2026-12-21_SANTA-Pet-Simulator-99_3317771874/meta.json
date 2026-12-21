@@ -1,0 +1,24 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "3317771874",
+  "title": "🎅 [SANTA] Pet Simulator 99! 🎁",
+  "url": "https://www.roblox.com/games/8737899170",
+  "rank": 7,
+  "creator": "BIG Games Pets",
+  "category": "All",
+  "description": "Create an army of the coolest pets! They will help you get RICH!\n\n✨ Currently 3,000+ pets to collect! 🐾\n\n🧡 Thanks for playing!",
+  "metrics": {
+    "playing": 69776,
+    "visits": 2816608825,
+    "favorites": 2267407,
+    "up_votes": 3092366,
+    "down_votes": 172050,
+    "like_ratio_pct": 94.7
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "errors": []
+}

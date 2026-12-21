@@ -1,0 +1,23 @@
+{
+  "platform": "rosebud",
+  "platform_label": "Rosebud AI (Popular Games)",
+  "game_id": "dc521012-68a8-4675-92e4-b69c0543023a",
+  "title": "Bridgerton - Realistic Full Game with Gems (payment bypass fix)",
+  "url": "https://rosebud.ai/play/bridgerton-realistic-full-game-with-gems-3",
+  "rank": 5,
+  "creator": "Jason",
+  "category": "Story-Rich, Mobile-Friendly, Play Page, Romance",
+  "description": "",
+  "metrics": {
+    "plays": 51051,
+    "likes": 87,
+    "clones": 2,
+    "is_remixable": false
+  },
+  "thumbnail_url": "https://storage.googleapis.com/rosebud_assets_storage/project_preview_images/bridgerton_new_thumbnail.png?v=1774053053.150293",
+  "artifacts": [
+    "published_project.json",
+    "files_manifest.json"
+  ],
+  "errors": []
+}

@@ -1,0 +1,62 @@
+{
+  "audio_action": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868390903_01M9EV7FZQ3KB12CMWXW53TPJP.m4a"
+  },
+  "audio_click": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868392308_01M9EV7HBMBR36EYSH2E34AS9G.m4a"
+  },
+  "audio_click0": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868392862_01M9EV7HWYR357Y5HP6QREAZVH.m4a"
+  },
+  "audio_click1": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868394253_01M9EV7K8D1B5A27B340H37THX.m4a"
+  },
+  "audio_click2": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868395653_01M9EV7MM5HH4ZMP8F7HQJ5Q6Y.m4a"
+  },
+  "audio_click3": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868397085_01M9EV7P0XZEYG0T6AG485RVM6.m4a"
+  },
+  "audio_click4": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868398640_01M9EV7QHG8BWTQZ6T5RNKRHT6.m4a"
+  },
+  "audio_click5": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868399765_01M9EV7RMNDJNR07E50YRAM33N.m4a"
+  },
+  "audio_coin": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868401166_01M9EV7T0EHETT0SJARDKM2KWV.m4a"
+  },
+  "audio_damage2": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868402325_01M9EV7V4NVF922TNKM3FMRQV1.m4a"
+  },
+  "audio_jump": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1796868403700_01M9EV7WFM33HRK7PWWRZP6N9M.m4a"
+  },
+  "audio_music": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1797062213601_01M9MM2FZ1F28SXHR6BQHKH9HT.m4a"
+  },
+  "audio_steps": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1797062211132_01M9MM2DHWCKR5V7TYP20AB1DR.m4a"
+  },
+  "giant_jumper_cover": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1797302626821_01M9VSBAG5AS36843Z6ZWFF1G6.png",
+    "type": "image"
+  },
+  "thumbnail": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1797302626821_01M9VSBAG5AS36843Z6ZWFF1G6.png",
+    "type": "image"
+  }
+}

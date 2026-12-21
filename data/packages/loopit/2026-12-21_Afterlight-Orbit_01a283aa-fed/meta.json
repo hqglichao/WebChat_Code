@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a283aa-fed4-7734-a52f-4ad295d6265a",
+  "title": "Afterlight Orbit",
+  "url": "https://loopit.me/play/game/afterlight-orbit",
+  "rank": 1,
+  "creator": "",
+  "category": "action-arcade",
+  "description": "",
+  "metrics": {
+    "weight": 1270,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/c7115955-70e6-4f7e-b9c3-6c4f5abef396/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Afterlight-Orbit_01a283aa-fed/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 768829
+  }
+}

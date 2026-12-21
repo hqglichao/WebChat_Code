@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2839a-22f1-7e6f-bca0-8fdf20ddd98c",
+  "title": "Hitchhiking Frog",
+  "url": "https://loopit.me/play/game/hitchhiking-frog",
+  "rank": 3,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1268,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/2cd1d6b1-c5a9-4875-b6dc-94d30dbbec4e/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-21_Hitchhiking-Frog_01a2839a-22f/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 761909
+  }
+}

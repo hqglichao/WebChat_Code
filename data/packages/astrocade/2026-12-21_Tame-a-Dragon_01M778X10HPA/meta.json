@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M778X10HPA0GP6PGZ3ZG8TR9",
+  "title": "Tame a Dragon",
+  "url": "https://www.astrocade.com/games/tame-a-dragon/01M778X10HPA0GP6PGZ3ZG8TR9",
+  "rank": 8,
+  "creator": "Laxci",
+  "category": "top_picks",
+  "description": "Sneak up on sleeping dragons, hold to tame them, ride them home to your roost and fly over a giant valley with a World Tree, caves and sky islands.",
+  "metrics": {
+    "plays": 300059
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/819fe05f29d7403e88bcae4742ff1d26.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "errors": [],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-21_Tame-a-Dragon_01M778X10HPA/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 2309814
+  }
+}
