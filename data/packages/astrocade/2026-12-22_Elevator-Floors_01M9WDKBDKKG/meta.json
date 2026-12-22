@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9WDKBDKKG7KV2BQPFK8PBT1",
+  "title": "Elevator Floors!",
+  "url": "https://www.astrocade.com/games/elevator-floors/01M9WDKBDKKG7KV2BQPFK8PBT1",
+  "rank": 4,
+  "creator": "Voxels",
+  "category": "trending",
+  "description": "Ride the elevator with everyone! The doors open on a random crazy floor: a giant puppy, the floor is lava, a monster hallway, a quiz show and 30 more. Survive, get back in and keep your streak!",
+  "metrics": {
+    "plays": 303954
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1797331393910_01M9WMS7BP2KZWFMGQMX7M82QV.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-22_Elevator-Floors_01M9WDKBDKKG/bundle",
+    "downloaded_assets": 14,
+    "failed_assets": 0,
+    "total_bytes": 1319566
+  },
+  "errors": []
+}

@@ -1,0 +1,208 @@
+{
+  "rescueReward": 100,
+  "brushSize": 42,
+  "cleanThreshold": 0.8,
+  "fit": {
+    "acc_glasses": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2
+    },
+    "acc_glasses_star": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.1
+    },
+    "acc_glasses_round": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.2
+    },
+    "acc_necklace": {
+      "dx": 0,
+      "dy": 0.35,
+      "s": 1
+    },
+    "acc_wand": {
+      "dx": -1.15,
+      "dy": 1.25,
+      "s": 0.55
+    },
+    "acc_bouquet": {
+      "dx": -1.05,
+      "dy": 1.4,
+      "s": 0.8
+    },
+    "acc_lollipop": {
+      "dx": -0.95,
+      "dy": 1.35,
+      "s": 0.6
+    },
+    "acc_bag": {
+      "dx": 1.1,
+      "dy": 1.6,
+      "s": 0.85
+    },
+    "acc_teddy": {
+      "dx": 1.1,
+      "dy": 1.5,
+      "s": 0.95
+    },
+    "acc_wings": {
+      "dx": 0,
+      "dy": 0.9,
+      "s": 4.2
+    },
+    "acc_wings_angel": {
+      "dx": 0,
+      "dy": 0.8,
+      "s": 4.2
+    },
+    "acc_glasses_butterfly": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.3
+    },
+    "acc_balloon": {
+      "dx": -1.15,
+      "dy": 0.45,
+      "s": 0.9
+    },
+    "acc_parasol": {
+      "dx": 1.25,
+      "dy": 0.35,
+      "s": 2.0
+    },
+    "acc_wings_blue": {
+      "dx": 0,
+      "dy": 0.75,
+      "s": 4.2
+    },
+    "acc_wings_rainbow": {
+      "dx": 0,
+      "dy": 0.8,
+      "s": 4.2
+    },
+    "acc_wings_gold": {
+      "dx": 0,
+      "dy": 0.8,
+      "s": 4.3
+    },
+    "acc_wings_heart": {
+      "dx": 0,
+      "dy": 0.6,
+      "s": 4.0
+    },
+    "acc_wings_crystal": {
+      "dx": 0,
+      "dy": 0.6,
+      "s": 4.5
+    },
+    "acc_glasses_heart": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.25
+    },
+    "acc_glasses_star_blue": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.2
+    },
+    "acc_glasses_round_gold": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.2
+    },
+    "acc_glasses_butterfly_turquoise": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.3
+    },
+    "acc_glasses_cateye": {
+      "dx": 0,
+      "dy": 0.02,
+      "s": 2.1
+    },
+    "acc_necklace_starblue": {
+      "dx": 0,
+      "dy": 0.34,
+      "s": 1.15
+    },
+    "acc_necklace_moonrose": {
+      "dx": 0,
+      "dy": 0.34,
+      "s": 1.15
+    },
+    "acc_necklace_pearlflower": {
+      "dx": 0,
+      "dy": 0.34,
+      "s": 1.15
+    },
+    "acc_necklace_teardrop": {
+      "dx": 0,
+      "dy": 0.34,
+      "s": 1.15
+    },
+    "acc_necklace_rubycrown": {
+      "dx": 0,
+      "dy": 0.34,
+      "s": 1.15
+    },
+    "acc_wand_crystal": {
+      "dx": -1.15,
+      "dy": 1.25,
+      "s": 0.55
+    },
+    "acc_bouquet_lavender": {
+      "dx": -1.05,
+      "dy": 1.4,
+      "s": 0.8
+    },
+    "acc_bag_mint": {
+      "dx": 1.1,
+      "dy": 1.6,
+      "s": 0.85
+    },
+    "acc_cupcake": {
+      "dx": -1.1,
+      "dy": 1.4,
+      "s": 0.75
+    },
+    "acc_fan_royal": {
+      "dx": 1.05,
+      "dy": 1.25,
+      "s": 0.9
+    },
+    "acc_wings_rose_gold": {
+      "dx": 0,
+      "dy": 0.75,
+      "s": 4.0
+    },
+    "acc_wings_dragonfly": {
+      "dx": 0,
+      "dy": 0.8,
+      "s": 4.0
+    },
+    "acc_wings_lavender": {
+      "dx": 0,
+      "dy": 0.78,
+      "s": 4.0
+    },
+    "acc_wings_silver": {
+      "dx": 0,
+      "dy": 0.77,
+      "s": 4.05
+    },
+    "acc_wings_bat_amethyst": {
+      "dx": 0,
+      "dy": 0.8,
+      "s": 4.0
+    }
+  },
+  "makeup": {
+    "lipSize": 0.34,
+    "blushSize": 0.3,
+    "blushX": 0.62,
+    "blushY": 0.42
+  }
+}

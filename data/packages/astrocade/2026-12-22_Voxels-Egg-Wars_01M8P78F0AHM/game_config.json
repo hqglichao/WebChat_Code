@@ -1,0 +1,9 @@
+{
+  "renderDistance": 6,
+  "renderDistanceMobile": 4,
+  "hungerRate": 1,
+  "walkSpeed": 4.3,
+  "mineSpeed": 1.25,
+  "autosaveSeconds": 10,
+  "saveCapKB": 480
+}

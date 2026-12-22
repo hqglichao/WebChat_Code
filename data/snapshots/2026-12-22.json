@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-22",
+  "scanned_at": "2026-12-22 10:00:07",
+  "platforms": {
+    "roblox": {
+      "status": "ok",
+      "note": "",
+      "top_ids": [
+        "10780203862",
+        "10779029179",
+        "10783202440",
+        "10781159079",
+        "5254920366",
+        "10780237328",
+        "10774649708",
+        "3317771874",
+        "10778312932",
+        "10787667405"
+      ],
+      "new_ids": [
+        "10783202440",
+        "5254920366"
+      ]
+    },
+    "google_playground": {
+      "status": "restricted",
+      "note": "公开页需要登录 Google 账号后才能加载 Explore 榜单（不绕过登录限制）；如当日无公开新增来源则留白。",
+      "top_ids": [],
+      "new_ids": []
+    },
+    "taptap_maker": {
+      "status": "restricted",
+      "note": "maker.taptap.cn 列表接口需登录 (HTTP 401)，taptap.cn 主站开启 WAF 拦截 (HTTP 405)（不绕过鉴权与反爬）；如当日无公开新增来源则留白。",
+      "top_ids": [],
+      "new_ids": []
+    },
+    "rosebud": {
+      "status": "ok",
+      "note": "",
+      "top_ids": [
+        "1a37a20e-bafd-465d-b822-8dcee16fb3da",
+        "72470804-5188-46a1-8a49-8d544840d2c8",
+        "b449a55a-fa61-46d9-ad93-57fc1b2a5239",
+        "7027d6e3-4516-4311-9da6-a964e5c9524b",
+        "dc521012-68a8-4675-92e4-b69c0543023a",
+        "111aeb10-c1bb-45fe-9030-97695b321089",
+        "1554f896-7302-4a50-89e9-dae8f244cadf",
+        "c5fa1ce2-c188-4ca1-9cb5-6fff46c19e1d",
+        "5a1200ac-06b5-4ec0-aff0-891da85cd012",
+        "8ee4b881-356f-4838-9b43-21947de4ad02"
+      ],
+      "new_ids": []
+    },
+    "loopit": {
+      "status": "ok",
+      "note": "",
+      "top_ids": [
+        "01a283aa-fed4-7734-a52f-4ad295d6265a",
+        "01a2839f-d66f-7dec-a8a4-bd97c6830067",
+        "01a2839a-22f1-7e6f-bca0-8fdf20ddd98c",
+        "01a27fbc-6bc9-7f03-bae5-aa24c8f03547",
+        "01a283a0-34ad-7eef-bc1c-1649a0764e3a",
+        "01a283a0-4265-7132-935c-79a5c00f688e",
+        "01a283ab-33b4-7cc8-887f-7129e8c4bd52",
+        "01a283a0-5275-7362-97cc-785fc50a67cf",
+        "01a283a0-585d-72e5-8e7b-2c883f9755e6",
+        "01a283ab-3e06-75b3-9bc8-1a89ecb4782d"
+      ],
+      "new_ids": []
+    },
+    "astrocade": {
+      "status": "ok",
+      "note": "source_sections=trending+top_picks",
+      "top_ids": [
+        "01KTPEAC926G5Q2A3HMXAFW7WN",
+        "01M89SSZ37XWBK6QNBQRSENAW6",
+        "01M6GN0D7EBENAF39KEJYHYP74",
+        "01M9WDKBDKKG7KV2BQPFK8PBT1",
+        "01MA4MDMGR167T3K60WJH78XKG",
+        "01M7VTD7AR2K5N2J6VZZN68DBT",
+        "01M7TV0KAZHTM4X9DCYECCCPHP",
+        "01M8P78F0AHM8DQ2Z0GC334114",
+        "01M9X7P453GRACMYJT8E8HW9NQ",
+        "01M9PE549FX8GCEDT4KC57VSNP"
+      ],
+      "new_ids": [
+        "01KTPEAC926G5Q2A3HMXAFW7WN",
+        "01M89SSZ37XWBK6QNBQRSENAW6",
+        "01M6GN0D7EBENAF39KEJYHYP74",
+        "01M9WDKBDKKG7KV2BQPFK8PBT1",
+        "01MA4MDMGR167T3K60WJH78XKG",
+        "01M7VTD7AR2K5N2J6VZZN68DBT",
+        "01M7TV0KAZHTM4X9DCYECCCPHP",
+        "01M8P78F0AHM8DQ2Z0GC334114",
+        "01M9X7P453GRACMYJT8E8HW9NQ",
+        "01M9PE549FX8GCEDT4KC57VSNP"
+      ]
+    }
+  }
+}

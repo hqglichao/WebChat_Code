@@ -1,0 +1,317 @@
+{
+  "icon_skull": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_skull_99983d9b-f523-4457-87da-b9c42ba234f1.webp",
+    "type": "image",
+    "prompt": "Generate a high-quality UI icon of a cartoon-style skull for a game HUD. The skull should be white/cream colored with simple, fun, and non-scary features. Use thick clean outlines and a polished, professional game-ready aesthetic. Front-facing view, centered composition, transparent background.",
+    "description": "A cartoon-style skull icon for the HUD kill counter.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      725,
+      817
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "icon_coin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_coin_5b3c5fd8-9d11-47c7-bab2-b6aceea43f1b.webp",
+    "type": "image",
+    "prompt": "Generate a game-ready cartoon-style gold coin icon. The coin should be shiny and vibrant gold with a simple star embossed on the center. Use thick outlines and a fun, polished aesthetic. Front-facing view, centered composition, high resolution with professional game asset quality. Style must match the existing 'icon_skull' with its clean, stylized look. Transparent background.",
+    "description": "A cartoon-style gold coin icon for the game HUD currency counter.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      980,
+      993
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "thumbnail_main": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_116089529532852572437/1781212964741_01KTW91SW558Q8GFEYTX31K6R2.IMG_4514.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Game thumbnail featuring Paper.io-style gameplay with colorful blocks claiming territory on a grid",
+    "subtype": null,
+    "aspect_ratio": [
+      560,
+      840
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "logo_papercut": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/logo_papercut_b0f920ef-09f3-40c4-ac9c-8ac78c3a66b3.webp",
+    "type": "image",
+    "prompt": "Generate a bold, playful game logo with the text 'Papercut.io' in large chunky 3D-style lettering. The word 'PAPER' is bright orange with a thick white outline and dark drop shadow; 'CUT' is in vivid red/coral with a thick white outline and dark drop shadow; '.io' is in clean white with a subtle grey shadow. The letters should have a 3D bevel effect like thick cut cardboard. Style should match a clean, energetic mobile .io game. Wide aspect ratio, 3:1 width to height. No background, no decorative elements, transparent background, high resolution, professional quality.",
+    "description": "Bold, playful 3D-style game logo for 'Papercut.io' with chunky colorful lettering.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1004,
+      299
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "skin_donut_preview": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/skin_donut_preview_8ec50fb4-8075-448f-8786-59f77b257fb4.webp",
+    "type": "image",
+    "prompt": "Transform the donut in image 1 into a cube-shaped character matching the structure of image 2. The character is a golden-tan dough cube with a circular hole in the top center. Pink frosting covers the top and drips down all four sides with wavy edges. Add scattered rainbow sprinkles in red, orange, yellow, green, blue, purple, white, and cyan on the top and side drips. On the front face, add a cute kawaii face with happy curved closed eyes, pink blush circles, and a small open mouth. Clean, polished 3D rendered game asset style with vibrant colors on a transparent background.",
+    "description": "A 3D cube-shaped donut character skin with pink frosting, sprinkles, and a kawaii face.",
+    "subtype": "character",
+    "aspect_ratio": [
+      501,
+      572
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "donut_reference": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_116089529532852572437/1781218723390_01KTWEHHHY2X8SVZ5K2RG8GJBT.IMG_4517.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded reference image showing a cube-shaped donut character with pink frosting dripping down the sides, a center hole on top, rainbow sprinkles, and a cute kawaii face.",
+    "subtype": null,
+    "aspect_ratio": [
+      687,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "duck_reference": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_116089529532852572437/1781229764629_01KTWS2G0N3JS623HDAJARJQP5.image.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded reference image of a rubber duck with a cuboid body shape - yellow with orange beak and black eyes. Used as style reference for the rubber duck skin.",
+    "subtype": null,
+    "aspect_ratio": [
+      687,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "skin_duck_preview": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/skin_duck_preview_683e4d27-7b5a-43ab-9db4-b7f5b11691f4.webp",
+    "type": "image",
+    "prompt": "Generate a 3D cube-shaped rubber duck character skin preview. The character has a chunky cuboid yellow body with rounded edges, a round yellow head, an orange beak, and small black eyes. Style should match the color and toy-like texture of duck_reference but follow the blocky, kawaii cuboid form factor of skin_donut_preview. Rendered at a 3/4 perspective angle to show depth, high-quality 3D render with soft studio lighting, clean edges, colorful and polished game-ready icon, transparent background.",
+    "description": "A cute, cuboid 3D rubber duck character skin preview for the selection menu.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      659,
+      799
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "icon_lock": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_lock_4cc9e150-da5e-4c24-bbc3-f4cb2869b54b.webp",
+    "type": "image",
+    "prompt": "Generate a clean, chunky cartoon-style padlock icon for a game UI. The lock has a rounded rectangular golden-yellow body with a dark charcoal U-shaped shackle on top. Features a small dark keyhole in the center. Use a flat-shaded vector style with thick black outlines and bright saturated colors, ensuring the same visual weight and artistic style as image 1. High contrast, simple shapes for clarity at small sizes, transparent background.",
+    "description": "A bold, cartoon-style golden padlock icon for UI locking mechanisms, matching the HUD icon style.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      682,
+      894
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_play": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_play_a1c81517-bc8f-4677-afaf-1e603a4a3fa5.webp",
+    "type": "image",
+    "prompt": "Generate a 3D-styled 'PLAY' word-button with vertical, upright bubble letters and zero slant. Use the exact visual style of image 1: chunky rounded sans-serif font, thick dark navy outlines, and a vibrant warm orange-to-red gradient fill. The letters should be bold, perfectly straight with no italic lean, and have a slight drop shadow for depth. Horizontal layout, clean polished game asset, transparent background, high resolution.",
+    "description": "A redesigned 3D-style 'PLAY' button with vertical bubble letters matching the game logo's visual style.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      641,
+      275
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_skins": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_skins_34b9f59a-9087-4081-ab9e-77c20223ba8d.webp",
+    "type": "image",
+    "prompt": "Generate the word 'SKINS' as bold 3D bubble text. The style must exactly match the 'PLAY' text in image 1, featuring chunky rounded bubble font, a vibrant orange-to-red vertical gradient fill, and a thick navy blue outline. Include subtle 3D depth extrusion and bright white highlights/shines at the top of each letter. The text must be perfectly horizontal with no slant or perspective skew. High-resolution game UI element on a transparent background, no background shapes, just the floating text.",
+    "description": "A 3D bubble-style 'SKINS' text label matching the game's UI aesthetic.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1025,
+      334
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_shop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_shop_ecf269fb-388d-4574-8fb3-60df07f2a5c5.webp",
+    "type": "image",
+    "prompt": "Generate a 3D bubble-style 'SHOP' text label. The word 'SHOP' in chunky, bold, rounded 3D bubble letters, perfectly horizontal and upright with no tilt. Use an orange-red gradient fill with a thick dark navy blue outline and a slight 3D depth shadow for volume. Match the exact artistic style, font weight, and color treatment of btn_play and btn_skins. High resolution, clean edges, transparent background, game-ready UI asset.",
+    "description": "A 3D bubble-style 'SHOP' text label for the UI menu.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      976,
+      355
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "icon_chest": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_chest_0c358cd4-d4b2-46bb-a72d-a2b85dd020db.webp",
+    "type": "image",
+    "prompt": "Generate a flat vector treasure chest icon for a game UI. The chest must match the exact art style of the dresser in icon_hanger: use bold dark outlines (4-5px stroke), rounded corners, and a warm sandy/tan color palette. Show the chest from a 3/4 perspective with the front face and a darker brown left side panel visible, identical to the perspective in image 1. The chest should have a rounded domed lid slightly open, a gold metal latch on the front, and small stubby feet. High-quality clean vector art, transparent background, no gradients, matching the thickness and weight of icon_hanger.",
+    "description": "A flat vector treasure chest icon designed to match the style and perspective of the dresser icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      866,
+      773
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "icon_hanger": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_hanger_8a5c8ce2-41d3-4cb2-ad88-c4ab8b465b6d.webp",
+    "type": "image",
+    "prompt": "Generate a simple, bold, flat vector icon of a chest of drawers on a transparent background. The style must be clean-lined with no gradients or shadows, matching a 2D game UI. The dresser is a chunky rounded rectangle in a warm light brown wood tone. There are exactly two drawers stacked vertically. The top drawer is fully closed with a small centered circular knob. The bottom drawer is partially open, slid out to the side to show depth with a small dark gap. Dark, clean outlines. Professional game UI icon quality.",
+    "description": "A flat vector-style dresser icon with one drawer open, matching the UI set.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      704,
+      592
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "icon_play": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_play_be721b6e-8529-4858-a565-3119427d954e.webp",
+    "type": "image",
+    "prompt": "Generate a single, bold, 3D cartoon-style play button icon. The shape is a classic sideways right-pointing triangle (▶). Use a vivid red-to-orange gradient fill with a thick black outline. Add a subtle white inner highlight/shine on the upper-left face for a glossy effect. Clean, simple, high-quality game UI asset, no text, no circle border, centered with padding, transparent background. Match the chunky bubble aesthetic of icon_chest and icon_coin.",
+    "description": "A chunky, cartoon-style 3D red play button icon for the main menu.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      535,
+      575
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_back": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_back_6b648129-540f-420b-853a-500657d106e8.webp",
+    "type": "image",
+    "prompt": "Generate a 3D-style 'BACK' button with chunky vertical bubble letters. Use the exact visual style of image 1, featuring thick rounded letterforms, a bold cartoon 3D look, and a strong dark outline. Change the color scheme to a bright sky-blue gradient. The text should have a slight drop shadow and a raised, pressable feel. Wide landscape format, letters filling the frame, transparent background, high resolution.",
+    "description": "A 3D-style 'BACK' button with chunky bubble letters in a blue color scheme, matching the play button's aesthetic.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1026,
+      404
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_play_large": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_play_large_04344091-ee3b-4dd8-9653-77f7dfd7edb7.webp",
+    "type": "image",
+    "prompt": "Modify the asset btn_play_large: Change the red play triangle to have a vibrant yellow-to-orange gradient matching the colors and style of btn_skins. The top of the triangle should be bright golden yellow and the bottom a warm orange-red. Add a glossy 3D highlight/sheen on the upper portion of the triangle. Keep all other elements identical to the original image: the white rounded-rectangle base, dark navy border, and white 'PLAY' bubble letters with dark outlines. Maintain the exact same composition and professional 3D cartoon UI style.",
+    "description": "Large mobile-style play button with a yellow-to-orange gradient triangle and 3D bubble text.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1244,
+      696
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "overlay_defeated": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/overlay_defeated_7e698c78-0218-49ff-811c-ca9849d98edd.webp",
+    "type": "image",
+    "prompt": "Generate a 3D bubble-letter text image that reads 'Defeated!' in chunky, inflated letters. Style: vibrant red-to-orange gradient fill, thick black cartoon outline, and subtle white specular highlights on the top-left of each letter for a glossy 3D look. The letters should be bold, saturated, and clean. Match the visual style of the logo_papercut and btn_play assets. Transparent background, high resolution, professional game UI quality, horizontal composition, no external drop shadows.",
+    "description": "Bold 3D bubble-letter 'Defeated!' text with red-to-orange gradient for the game over screen.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1064,
+      301
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_play_again": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_play_again_e28d58e9-218d-49af-b32d-cdc8a9d37139.webp",
+    "type": "image",
+    "prompt": "Generate a wide horizontal UI button label with the text 'Play Again' on a single line. Use bold, chunky 3D bubble letters with a vibrant yellow-to-orange vertical gradient (bright golden yellow on top, deep orange at the bottom). The text should have a thick dark outline, glossy highlights on the upper surfaces, and a subtle drop shadow for depth. The style must be playful and consistent with the 'SKINS' and 'PLAY' buttons in image btn_play_large. Ensure the text does not wrap or split. Transparent background, high resolution, game-ready UI asset.",
+    "description": "A wide 3D bubble-style 'Play Again' button label on a single horizontal line with a yellow-to-orange gradient.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1020,
+      248
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "btn_title_screen": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/btn_title_screen_933abdae-9443-4fed-bc5d-d23c62a9f44a.webp",
+    "type": "image",
+    "prompt": "Generate a UI text asset that says 'Title Screen' in large, chunky 3D bubble letters. The letters must be puffy and inflated. Use a bright golden yellow to deep orange-red gradient from top to bottom. Include a thick dark navy blue outer stroke and white glossy highlights along the top edges for a 3D raised effect. Match the exact artistic style, font weight, and lighting of the 'SKINS' text in image 1. High resolution, game-ready, transparent background.",
+    "description": "A 3D bubble-style 'Title Screen' button label matching the SKINS button aesthetic.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1175,
+      199
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "icon_trophy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_trophy_447be6f9-dbdb-4894-a024-7e3c757b366b.webp",
+    "type": "image",
+    "prompt": "Generate a bold, cartoon-style golden trophy icon. Classic cup shape with two large handles and a pedestal base. Shimmering bright yellow-gold color with simple highlights. Clean flat vector style with thick outlines, matching the visual weight of image 1 and image 2. Professional game UI asset, high contrast, chunky and readable, transparent background.",
+    "description": "A chunky, golden cartoon trophy icon for the leaderboard or victory UI.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      954,
+      938
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  }
+}

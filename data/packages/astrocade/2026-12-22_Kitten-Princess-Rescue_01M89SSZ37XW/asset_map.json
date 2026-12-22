@@ -1,0 +1,2599 @@
+{
+  "bg_dump": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8cc5c8503e6b49ce93309901862fde8c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bg_salon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bfe9505508794e15b185e09e0c598fbf.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bg_palace": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a3e1c007a88a46d19750efd641e84bfc.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/13aa1e6c7e4049f0be3e595e4cd2d461.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      802,
+      1409
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/63a093f37c654b34ab22da70d37b26d1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      782,
+      1270
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cb2cc361f2fc428ca49f765477d14f54.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      844,
+      1341
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/55ea0a39e6b9468e9e4ef9311aa8299c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      841,
+      1276
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2ffbbe8c95ef4252a59352f8300528f0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      777,
+      1276
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/37c411035ce04e0eaf7a3f56af6086c1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      801,
+      1340
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "torn_dress": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8ea5a7e340a34b208f1a514d9d6947f0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      789,
+      893
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/752d564e0a7646a3be4cd9a3670dfcb5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      942,
+      859
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1735562600bc46198f9b5009b74dd24e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      867,
+      739
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5db179f2b28d46b28a4d12f744a3d2e7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      870,
+      928
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fdfee08be94949178095db609ae4ecff.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      966,
+      889
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_tiara": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e152cde3905c4a76a1da14b79890b5a0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      889,
+      842
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_bow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0b6d613fc0e746caa8ffdf6410b8e8ba.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      875,
+      781
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_necklace": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/843410df951748419bffdec0f7f9076b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      843,
+      850
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_sponge": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2a3e8d06355d4e62a3cb36846acd3004.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      811,
+      865
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_shower": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/76d23d269e3145b89730f2338b6d0e2c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      721,
+      811
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_dryer": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3797f7500908454fa10797a3075614dd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      762,
+      874
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_brush": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a78594dffe244a73b3fac71d017b94b2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      800,
+      924
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "trash_bag": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/82133ab445dd4058bf100af2d8fa924f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      863,
+      897
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "trash_box": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ab00d58637994714ba5a9a7d8b36df65.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      987,
+      839
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "title": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8abcf18765514edab87eca7e348bfc0a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1359,
+      888
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sfx_scrub": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f275bcb070dc4634877dfbc3db9eb92b.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f275bcb070dc4634877dfbc3db9eb92b.ogg",
+    "animation": null
+  },
+  "sfx_sparkle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/255ed0543f364284977e1e4399bb602b.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/255ed0543f364284977e1e4399bb602b.ogg",
+    "animation": null
+  },
+  "sfx_meow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9f9d004dcb9d480da7e926a608449c59.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9f9d004dcb9d480da7e926a608449c59.ogg",
+    "animation": null
+  },
+  "sfx_rustle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/754768d5891a480a891d74d45b6c534e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/754768d5891a480a891d74d45b6c534e.ogg",
+    "animation": null
+  },
+  "sfx_fanfare": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/80579c3849b34f61a395af0f37eb3656.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/80579c3849b34f61a395af0f37eb3656.ogg",
+    "animation": null
+  },
+  "acc_bag": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c39ec5ee013c48799e2cbfb62e7dbd14.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      709,
+      894
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_bouquet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7889c50d2b0d42d0ac7e0196a911080b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      733,
+      1259
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_flowers": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cc5f59a2dd034f8f8385eacdb4498b72.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      820,
+      818
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d7979075f66b45979309d76962cc7366.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1248,
+      527
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wand": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c3f3dd3dc7a34977ae6b99f9298a7c5f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      553,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d34871fc0a4b49468a2c1b4c9c12de64.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1251,
+      902
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4ce876ec64ee466fb51b9c1dddbe4fb6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      792,
+      1218
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8eb7c528e1cf4aa9a11b1048a04ce534.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      842,
+      1142
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/596046918872445ca12fa5973488dceb.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      831,
+      1181
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/123f3aa276514f0e8835cad97ae9a8e7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      714,
+      1214
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1b17f311822240c4bd960b0480d2f77a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      810,
+      1241
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e3214f1b6c5f4290b435cb3d93c08d44.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      815,
+      1248
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/08caae00f4174ab885c65333800d6851.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      826,
+      1186
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/afe3350becb64a6da5f27479d9db07f7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      826,
+      1233
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2c0ac279b1714c98b60fc6e19487b942.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      757,
+      1218
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/69568317773640acb68b2e8ef8d1d039.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      803,
+      1145
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1fe035ed15ab4af8a6bb86d10b253f05.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      842,
+      1198
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ef6a18e5a7434b3eb10b0d7bcc75737b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      780,
+      1250
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/715f590a62e044a7b362d6be0ab0818f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      896,
+      845
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c9dde0d87fdc494689466eeac7529175.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      841,
+      901
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_star": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2dc1ae4d2ada4caa9e1eeabc2aed53ac.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1368,
+      650
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_round": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/16def43da84541edb80f23792774de88.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1295,
+      504
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_headband": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ef531242700b4ce7946705d8c2349315.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      857,
+      829
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_clip": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3cdc01d655e6499fbcefc85f7b82d299.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      881,
+      706
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_teddy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/17cd038dd5b14db7b77f9e4378e6fd81.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      741,
+      912
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_lollipop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0553faddec084401a7e29ebacac3803c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1409
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_angel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f4b1b3587d3e46f4bd95c43508007a1c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1328,
+      807
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9d4a1d04a196410aa74e119a455aae77.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      786,
+      1235
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_pink_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ec484310846b4ea5ac0d006e4b3e4344.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      760,
+      1247
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/19be860629034f66aeb024d19ddd1ea1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      740,
+      1133
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_white_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/07aac756098848f3968012d9312250f2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      781,
+      1207
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fce49ac7ef93458796424125de19d4ea.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      733,
+      1230
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_black_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b3a78b1c8d4d498e96b9ee3f9589405c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      816,
+      1209
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_lipstick": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/56f9b9d31096404fa3128c283fd5c259.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      673,
+      909
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_blush": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/21a82e953efb4dfabe23f06c331382e4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      881,
+      902
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tool_lens": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1dab9abfbfd44a7bbfef14718ecf9349.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      973,
+      687
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0f3d63b369064ee4a101d4b57ef257a0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      705,
+      1224
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a02a4eebb88f4ad8a701ceda65d6bb1a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      788,
+      1318
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/746067d1207d4b72a2590416c311212c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      697,
+      1146
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6d5c71717e4444618be85ec180c2f7d9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      732,
+      1185
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/710cd0292a374e88a4d8b45a435ff80c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      696,
+      1305
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/abdcf8d726a74328ac638ce4d7acb384.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      757,
+      1347
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7f2a0bc470f64cba897efd4a98eb48d8.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      747,
+      1355
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cd1e5ce355c048a1bb68e4d578cfbd7c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      804,
+      1206
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c76c76f9cf8c4d0ba38737e8d7647dd4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      705,
+      1295
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/af43c1b8ed2d4d6da276d825a88281fd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      777,
+      1393
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/55c136f7e16c46e088168ceb554a0c17.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      834,
+      1140
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/48d0329ba0b1404e8971f2fb2664f683.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      844,
+      1195
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1202f9daac9d43ffafbdf514de74bbfd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      790,
+      1222
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e28f248fea1f441cb53726f9b0c7fd9d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      812,
+      1169
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d13c8c5b2bce4375b2334a139643b4ba.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      772,
+      1236
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_ginger_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ed294c098ee54c079eb62e2eb4494960.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      789,
+      1246
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b6c03d7031044bf49be321476f67d64d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      844,
+      1241
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7787e5ed48b349809b92228010d7600f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      847,
+      1241
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5d20134cca8e4f81aff7f168bcf26d69.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      794,
+      1241
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1cc7cf83405d4219a2e3ea8bbaa7ade1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      824,
+      1178
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/13cca3fb9ae94a86820653e947175e56.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      808,
+      1252
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_peach_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/72687f9f107540dc9a6d9acbccee5d3d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      772,
+      1238
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fdf136127cd4b62b4a55cf336ef1739.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      838,
+      1168
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1428bf865eae477c97e8fa5395a75d72.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      778,
+      1204
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/143041134d734c2387580c41361f39ea.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      752,
+      1235
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9d35e0ca3c814a5ebc8e90aee23d26c9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      809,
+      1172
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2a07592659f746359098ea1be920411c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      814,
+      1254
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_grey_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6f07fd952f2547fa9fd67a9622450d2e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      761,
+      1254
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7c75d49c19a0445d9c76c259bc0e0c5c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      840,
+      1191
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/59947f80c04d419e9ece384f389473fa.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      808,
+      1187
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5b275de56ee34dda8345fce5501e6a1d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      742,
+      1193
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8dcaa62a2dfc41b9b86605017b593037.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      802,
+      1163
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/452bfec8265e417abef31c8acddd60e9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      784,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_calico_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d991ef0450834280be7c0bd78563d45d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      745,
+      1231
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_gown_pink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a89a8af4e35741288355c3534983ff4a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      810,
+      1185
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_gown_purple": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/776d702ee0464112ad502d0dd72ebe65.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      819,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_gown_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/37992e88bcb04f96863965a94e00a81c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      776,
+      1250
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_gown_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9a298119d6e142398a456b061bdcf581.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      807,
+      1189
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_gown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b254dd54e9794f26be3c70eb86f59a6b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      777,
+      1246
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_siamese_gown_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/57c1ec8765e64c34bc841ad6ef7ac7b4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      801,
+      1254
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/42038ec5bda841c7956e1b4fc19a69f3.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1278,
+      873
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_rainbow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/620a97fafd9f4369b3bf2985d878ceda.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1240,
+      935
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9f3e8600229a451aae6ba4aa0fba9348.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1351,
+      887
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_heart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9b311faf258a4fe5bfcb8fcf945f72c0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1288,
+      613
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_crystal": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e1e016c42b724a318906eafc77e78860.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1342,
+      773
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_balloon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/16e4da9f67df446487e3fef14fbbe632.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      726,
+      1175
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_parasol": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a3916933431c430990ec160604e63b49.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      965,
+      1021
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_bunny": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8a0f1e8d690b47e59512e11a03cdf5f9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      678,
+      866
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_butterfly": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bd3481325c2d456ba0e920e3461830d2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1295,
+      642
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_bow_rose": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e5a636fbe40e4f6486a48f75d780ae87.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      783,
+      630
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_flowercrown_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/69d7f9e569d44caebd729fd53a0db720.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      853,
+      836
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_comb_snow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/30186644f6f540a78f5414ebf8743c59.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      555,
+      871
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_clip_amethyst": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6435aac66464459c90e3adc27cdd9975.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      744,
+      588
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_heart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/769ff893ec734bfe94fe3ee27be3a826.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      929,
+      402
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_star_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/18c04a429fd04ae0859d5a61771c8a0a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      982,
+      472
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_round_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/16bf735942214bbab7ea80caf7acc57e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1018,
+      440
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_butterfly_turquoise": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b133ada1d2ff4634b07760dac20b382b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1018,
+      465
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_glasses_cateye": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c7eee298cbc140bd87357b090db8c0a4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1018,
+      372
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_necklace_starblue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0b11fb7aa088413c98ddf7b909c7ee47.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      711,
+      843
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_necklace_moonrose": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/92a00c2f47964caaa6d14ce335268a78.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      584,
+      912
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_necklace_pearlflower": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b5fb3fe4de3841de86c23ef0757c95bd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      745,
+      833
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_necklace_teardrop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a99ea74984224dc1aa157df6e751f1db.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      751,
+      1002
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_necklace_rubycrown": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/816957c3cded4cf79ea9f49e8c252c33.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      737,
+      940
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wand_crystal": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dcd899d6f1f14931b748bc0060af84af.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      322,
+      914
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_bouquet_lavender": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/52a76f23178746c7a34997232bd717be.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      690,
+      891
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_bag_mint": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8810e626237745959914ae8952d581dd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      793,
+      870
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_cupcake": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4154dac6d36b4f9c98b6f017e2a1ee49.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      611,
+      857
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_fan_royal": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5ab55e58adb649889ab268e2bad12a5c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1018,
+      643
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_rose_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7ceb607d52424b748343dcba15a310c2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      928,
+      675
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_dragonfly": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/34208c4c5ef4491db5eef59f22ffd368.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      973,
+      816
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_lavender": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f8804a930d5842528b1f52c52f023e53.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      827
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_silver": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a12c9ccc35ee4196ac9cbea897c0d901.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      824,
+      585
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_wings_bat_amethyst": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/05cfef87b9a7416b9b52daac17231bb2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      948,
+      522
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_overlay_emerald": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3b73e32bd2cf445fbcebdd77e06dfab7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      784,
+      959
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_overlay_iceblue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/07f3ff855b3f44129bb3a4bd21b9c608.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      799,
+      944
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_overlay_violet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e07db4b482be4c118b690a0845e67fa0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      774,
+      930
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_overlay_rose": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f1e4f6b978c94996805f0b2c2913fe2a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      788,
+      1005
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gown_overlay_sunshine": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/85de4370135a4a81a00b9cc8e531786a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      696,
+      885
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_silver": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e8ef1d23a1f8424381e862622fc0c247.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      766,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_silver_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c13df950aa7242c791a69bd4c1bb7c19.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      767,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_tuxedo": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/55fb02415c1b435aa23977ba649f0a01.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      772,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_tuxedo_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/aff237542c654618b4ad93ff84c759f3.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      774,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_golden": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/307a66acc8a541729c8298720b326979.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      771,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_golden_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/347bb1fdf7394573bc90ba2183136eaf.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      771,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_cream": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fa5b4b31cd71459bb0bd8c9f5367452d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      774,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_cream_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bd3a3dfb3a5e48d4bb9f0a1cc7ae4249.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      774,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_chocolate": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5c1c4577b1d1486cbb9d784cf651413d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      770,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kit_chocolate_sad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/65f00bb9f97b4878a207f0ee6b356612.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      771,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "intro_rosie_sob": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/56b5523c6a9b4416898d3e4e7b8ec070.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      716,
+      1251
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "intro_white_laugh": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bf74b345b15946bf81fbc71138dc9017.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      804,
+      1191
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "intro_black_laugh": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7be64b2c3d1346649c4b6496df59c86c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      785,
+      1107
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "intro_rosie_sit": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2ea56239271348839068981396bc1aac.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      691,
+      906
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sfx_cry": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/59ef5b794b464c99b1237dcbf9640a6f.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/59ef5b794b464c99b1237dcbf9640a6f.ogg",
+    "animation": null
+  },
+  "sfx_laugh_a": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2fa80b37ed6b4979854a14eb1b230ab6.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2fa80b37ed6b4979854a14eb1b230ab6.ogg",
+    "animation": null
+  },
+  "sfx_laugh_b": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/189b708146a14679a3a8a46cf62d46c6.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/189b708146a14679a3a8a46cf62d46c6.ogg",
+    "animation": null
+  },
+  "sfx_mock": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/cf52eee41ae144e0a2b9d7aafa7e95d5.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/cf52eee41ae144e0a2b9d7aafa7e95d5.ogg",
+    "animation": null
+  },
+  "acc_crown_heart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0b414d1ba2014d64ad6e065b7c273377.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      983,
+      842
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_tiara_star": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bf285d5bd72944e9a995a8ebb893833e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      966,
+      784
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acc_tiara_pearl": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6a05fab4962e4a7f9f42dd3ba8384310.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      945,
+      427
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

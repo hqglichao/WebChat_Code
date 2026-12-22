@@ -1,0 +1,1179 @@
+{
+  "settings": {
+    "mapSize": 72,
+    "skyColor": "#8fd3ff",
+    "grassColor": "#6cc04a",
+    "wallColor": "#c4733a",
+    "moveSpeed": 14,
+    "showSigns": true,
+    "showClouds": true,
+    "shadows": true,
+    "showNpcs": true
+  },
+  "player": {
+    "top": "#ff3b5c",
+    "shirt": "#ffffff",
+    "bottom": "#1d1f2b",
+    "shoes": "#ffffff",
+    "band": "#ffd84a",
+    "skin": "#f5cfaa",
+    "glasses": true
+  },
+  "npcs": [
+    {
+      "name": "IronMike",
+      "top": "#2f6fdb",
+      "shirt": "#e8f0ff",
+      "bottom": "#22252e",
+      "shoes": "#ff5a3c",
+      "band": "#ffffff",
+      "skin": "#f1c27d",
+      "glasses": false
+    },
+    {
+      "name": "FlexQueen",
+      "top": "#ff5fb0",
+      "shirt": "#ffe3f2",
+      "bottom": "#5a2a82",
+      "shoes": "#ffffff",
+      "band": "#ff5fb0",
+      "skin": "#c68642",
+      "glasses": true
+    },
+    {
+      "name": "GymBro99",
+      "top": "#21c7a8",
+      "shirt": "#14313a",
+      "bottom": "#333a44",
+      "shoes": "#ffd84a",
+      "band": "#21c7a8",
+      "skin": "#8d5524",
+      "glasses": true
+    },
+    {
+      "name": "PumpKing",
+      "top": "#ff8a1a",
+      "shirt": "#2b2d33",
+      "bottom": "#1f3a5c",
+      "shoes": "#ffffff",
+      "band": "#ffd84a",
+      "skin": "#e0ac69",
+      "glasses": false
+    }
+  ],
+  "objects": [
+    {
+      "id": "o1",
+      "type": "zone",
+      "x": 0,
+      "z": 6,
+      "rot": 0,
+      "w": 26,
+      "d": 22,
+      "h": 0.3,
+      "color": "#f2c94c",
+      "rim": "#b5652b"
+    },
+    {
+      "id": "o2",
+      "type": "zone",
+      "x": 0,
+      "z": -11,
+      "rot": 0,
+      "w": 6,
+      "d": 12,
+      "h": 0.3,
+      "color": "#f2c94c",
+      "rim": "#b5652b"
+    },
+    {
+      "id": "o3",
+      "type": "zone",
+      "x": -20,
+      "z": -16,
+      "rot": 0,
+      "w": 20,
+      "d": 18,
+      "h": 0.5,
+      "color": "#4aa8f0",
+      "rim": "#2d6fb8"
+    },
+    {
+      "id": "o4",
+      "type": "zone",
+      "x": 20,
+      "z": -16,
+      "rot": 0,
+      "w": 20,
+      "d": 18,
+      "h": 1.2,
+      "color": "#ef7cc4",
+      "rim": "#9b4fd0"
+    },
+    {
+      "id": "o5",
+      "type": "zone",
+      "x": 22,
+      "z": -19.5,
+      "rot": 0,
+      "w": 10,
+      "d": 7,
+      "h": 1.7,
+      "color": "#a866e8",
+      "rim": "#7a3fc0"
+    },
+    {
+      "id": "o6",
+      "type": "zone",
+      "x": -21,
+      "z": 16,
+      "rot": 0,
+      "w": 18,
+      "d": 16,
+      "h": 0.3,
+      "color": "#ef5b4c",
+      "rim": "#a83228"
+    },
+    {
+      "id": "o7",
+      "type": "zone",
+      "x": 21,
+      "z": 16,
+      "rot": 0,
+      "w": 18,
+      "d": 16,
+      "h": 0.3,
+      "color": "#3fd0c0",
+      "rim": "#1f8f86"
+    },
+    {
+      "id": "o8",
+      "type": "zone",
+      "x": 0,
+      "z": -22,
+      "rot": 0,
+      "w": 9,
+      "d": 8,
+      "h": 0.9,
+      "color": "#ffd84a",
+      "rim": "#b5652b"
+    },
+    {
+      "id": "o131",
+      "type": "zone",
+      "x": 0,
+      "z": -31.5,
+      "w": 10,
+      "d": 9,
+      "h": 0.3,
+      "rot": 0,
+      "color": "#f2c94c",
+      "rim": "#b5652b"
+    },
+    {
+      "id": "o9",
+      "type": "stairs",
+      "x": 20,
+      "z": -5.8,
+      "rot": 0,
+      "w": 6,
+      "h": 1.2,
+      "color": "#ef7cc4"
+    },
+    {
+      "id": "o10",
+      "type": "arch",
+      "x": -20,
+      "z": -6.5,
+      "rot": 0,
+      "w": 6,
+      "color": "#2d6fb8"
+    },
+    {
+      "id": "o11",
+      "type": "arch",
+      "x": 20,
+      "z": -3.8,
+      "rot": 0,
+      "w": 6,
+      "color": "#9b4fd0"
+    },
+    {
+      "id": "o12",
+      "type": "arch",
+      "x": -21,
+      "z": 8.3,
+      "rot": 0,
+      "w": 6,
+      "color": "#a83228"
+    },
+    {
+      "id": "o13",
+      "type": "arch",
+      "x": 21,
+      "z": 8.3,
+      "rot": 0,
+      "w": 6,
+      "color": "#1f8f86"
+    },
+    {
+      "id": "o14",
+      "type": "sign",
+      "x": -20,
+      "z": -16,
+      "rot": 0,
+      "text": "MAT ZONE",
+      "color": "#5cc1ff"
+    },
+    {
+      "id": "o15",
+      "type": "sign",
+      "x": 20,
+      "z": -16,
+      "rot": 0,
+      "text": "POWER STAGE",
+      "color": "#ff8ad8"
+    },
+    {
+      "id": "o16",
+      "type": "sign",
+      "x": -21,
+      "z": 16,
+      "rot": 0,
+      "text": "IRON PIT",
+      "color": "#ff6a5c"
+    },
+    {
+      "id": "o17",
+      "type": "sign",
+      "x": 21,
+      "z": 16,
+      "rot": 0,
+      "text": "CARDIO",
+      "color": "#4ff0dc"
+    },
+    {
+      "id": "o18",
+      "type": "sign",
+      "x": 0,
+      "z": -22,
+      "rot": 0,
+      "text": "+1 SIZE PER STEP",
+      "color": "#ffd84a"
+    },
+    {
+      "id": "o19",
+      "type": "spawn",
+      "x": 0,
+      "z": 12,
+      "rot": 0,
+      "color": "#5cf2ff"
+    },
+    {
+      "id": "o20",
+      "type": "dumbbell",
+      "x": 0,
+      "z": -22,
+      "rot": 0,
+      "scale": 3,
+      "color": "#ffc531"
+    },
+    {
+      "id": "o21",
+      "type": "mat",
+      "x": -2,
+      "z": 3,
+      "rot": 0,
+      "color": "#1e90ff"
+    },
+    {
+      "id": "o22",
+      "type": "mat",
+      "x": 2,
+      "z": 3,
+      "rot": 0,
+      "color": "#e8473d"
+    },
+    {
+      "id": "o23",
+      "type": "dumbbell",
+      "x": -6,
+      "z": 4,
+      "rot": 20,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o24",
+      "type": "dumbbell",
+      "x": -5.5,
+      "z": 5.5,
+      "rot": -10,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o25",
+      "type": "dumbbell",
+      "x": 6,
+      "z": 3,
+      "rot": 70,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o26",
+      "type": "dumbbell",
+      "x": 7,
+      "z": 4.5,
+      "rot": 100,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o27",
+      "type": "dumbbell",
+      "x": -3,
+      "z": -0.5,
+      "rot": 45,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o28",
+      "type": "dumbbell",
+      "x": 4,
+      "z": -1,
+      "rot": 0,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o29",
+      "type": "dumbbell",
+      "x": -9,
+      "z": 12,
+      "rot": 30,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o30",
+      "type": "dumbbell",
+      "x": 9,
+      "z": 13,
+      "rot": 80,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o31",
+      "type": "dumbbell",
+      "x": -11,
+      "z": 7,
+      "rot": 0,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o32",
+      "type": "dumbbell",
+      "x": 11,
+      "z": 8,
+      "rot": 90,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o33",
+      "type": "kettlebell",
+      "x": -9,
+      "z": 0,
+      "rot": 0,
+      "color": "#ff7a1a"
+    },
+    {
+      "id": "o34",
+      "type": "kettlebell",
+      "x": 9.5,
+      "z": 0,
+      "rot": 0,
+      "color": "#ff7a1a"
+    },
+    {
+      "id": "o35",
+      "type": "plates",
+      "x": -10,
+      "z": 15,
+      "rot": 0,
+      "color": "#2b2d33"
+    },
+    {
+      "id": "o36",
+      "type": "plates",
+      "x": 10,
+      "z": -2,
+      "rot": 0,
+      "color": "#2b2d33"
+    },
+    {
+      "id": "o37",
+      "type": "mat",
+      "x": -26,
+      "z": -20,
+      "rot": 0,
+      "color": "#e8473d"
+    },
+    {
+      "id": "o38",
+      "type": "mat",
+      "x": -22,
+      "z": -20,
+      "rot": 0,
+      "color": "#1e90ff"
+    },
+    {
+      "id": "o39",
+      "type": "mat",
+      "x": -18,
+      "z": -20,
+      "rot": 0,
+      "color": "#e8473d"
+    },
+    {
+      "id": "o40",
+      "type": "mat",
+      "x": -14,
+      "z": -20,
+      "rot": 0,
+      "color": "#1e90ff"
+    },
+    {
+      "id": "o41",
+      "type": "bench",
+      "x": -25,
+      "z": -11,
+      "rot": 0,
+      "color": "#e8473d"
+    },
+    {
+      "id": "o42",
+      "type": "bench",
+      "x": -19,
+      "z": -11,
+      "rot": 0,
+      "color": "#2f6fdb"
+    },
+    {
+      "id": "o43",
+      "type": "bench",
+      "x": -13,
+      "z": -11,
+      "rot": 0,
+      "color": "#e8473d"
+    },
+    {
+      "id": "o44",
+      "type": "dumbbellRack",
+      "x": -20,
+      "z": -24,
+      "rot": 0,
+      "color": "#ff5fb0"
+    },
+    {
+      "id": "o45",
+      "type": "dumbbell",
+      "x": -27,
+      "z": -12,
+      "rot": 90,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o46",
+      "type": "dumbbell",
+      "x": -23,
+      "z": -12.5,
+      "rot": 90,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o47",
+      "type": "dumbbell",
+      "x": -16,
+      "z": -12,
+      "rot": 90,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o48",
+      "type": "dumbbell",
+      "x": -12,
+      "z": -14,
+      "rot": 90,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o49",
+      "type": "dumbbell",
+      "x": 22,
+      "z": -19.5,
+      "rot": 0,
+      "scale": 2,
+      "color": "#ff5fb0"
+    },
+    {
+      "id": "o50",
+      "type": "squatRack",
+      "x": 13.5,
+      "z": -19,
+      "rot": 90,
+      "color": "#d63a3a"
+    },
+    {
+      "id": "o51",
+      "type": "squatRack",
+      "x": 14,
+      "z": -11,
+      "rot": 0,
+      "color": "#d63a3a"
+    },
+    {
+      "id": "o52",
+      "type": "benchPress",
+      "x": 26,
+      "z": -11,
+      "rot": 0,
+      "color": "#2f6fdb"
+    },
+    {
+      "id": "o53",
+      "type": "plates",
+      "x": 28,
+      "z": -14,
+      "rot": 0,
+      "color": "#2b2d33"
+    },
+    {
+      "id": "o54",
+      "type": "plates",
+      "x": 12,
+      "z": -14.5,
+      "rot": 0,
+      "color": "#2b2d33"
+    },
+    {
+      "id": "o55",
+      "type": "kettlebell",
+      "x": 28,
+      "z": -22,
+      "rot": 0,
+      "color": "#ffc531"
+    },
+    {
+      "id": "o56",
+      "type": "kettlebell",
+      "x": 28,
+      "z": -24,
+      "rot": 0,
+      "color": "#ffc531"
+    },
+    {
+      "id": "o57",
+      "type": "dumbbellRack",
+      "x": -25,
+      "z": 11,
+      "rot": 0,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o58",
+      "type": "dumbbellRack",
+      "x": -17,
+      "z": 11,
+      "rot": 0,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o59",
+      "type": "benchPress",
+      "x": -21,
+      "z": 18,
+      "rot": 0,
+      "color": "#d63a3a"
+    },
+    {
+      "id": "o60",
+      "type": "kettlebell",
+      "x": -27,
+      "z": 22,
+      "rot": 0,
+      "color": "#ff7a1a"
+    },
+    {
+      "id": "o61",
+      "type": "kettlebell",
+      "x": -25,
+      "z": 22,
+      "rot": 0,
+      "color": "#3fd0c0"
+    },
+    {
+      "id": "o62",
+      "type": "kettlebell",
+      "x": -23,
+      "z": 22,
+      "rot": 0,
+      "color": "#ff5fb0"
+    },
+    {
+      "id": "o63",
+      "type": "kettlebell",
+      "x": -21,
+      "z": 22,
+      "rot": 0,
+      "color": "#ffd84a"
+    },
+    {
+      "id": "o64",
+      "type": "kettlebell",
+      "x": -19,
+      "z": 22,
+      "rot": 0,
+      "color": "#7a5cff"
+    },
+    {
+      "id": "o65",
+      "type": "plates",
+      "x": -14.5,
+      "z": 15,
+      "rot": 0,
+      "color": "#2b2d33"
+    },
+    {
+      "id": "o66",
+      "type": "plates",
+      "x": -27.5,
+      "z": 16,
+      "rot": 0,
+      "color": "#2b2d33"
+    },
+    {
+      "id": "o67",
+      "type": "dumbbell",
+      "x": -16,
+      "z": 20,
+      "rot": 40,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o68",
+      "type": "dumbbell",
+      "x": -25.5,
+      "z": 17.5,
+      "rot": 110,
+      "scale": 1,
+      "color": "#3a3d44"
+    },
+    {
+      "id": "o69",
+      "type": "treadmill",
+      "x": 15.5,
+      "z": 13,
+      "rot": 0,
+      "color": "#2e3138"
+    },
+    {
+      "id": "o70",
+      "type": "treadmill",
+      "x": 21,
+      "z": 13,
+      "rot": 0,
+      "color": "#2e3138"
+    },
+    {
+      "id": "o71",
+      "type": "treadmill",
+      "x": 26.5,
+      "z": 13,
+      "rot": 0,
+      "color": "#2e3138"
+    },
+    {
+      "id": "o72",
+      "type": "punchingBag",
+      "x": 16,
+      "z": 20.5,
+      "rot": 0,
+      "color": "#e0302a"
+    },
+    {
+      "id": "o73",
+      "type": "punchingBag",
+      "x": 21,
+      "z": 20.5,
+      "rot": 0,
+      "color": "#e0302a"
+    },
+    {
+      "id": "o74",
+      "type": "punchingBag",
+      "x": 26,
+      "z": 20.5,
+      "rot": 0,
+      "color": "#e0302a"
+    },
+    {
+      "id": "o75",
+      "type": "tree",
+      "x": -32,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o76",
+      "type": "bush",
+      "x": -30,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o77",
+      "type": "tree",
+      "x": -24,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o78",
+      "type": "bush",
+      "x": -22,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o79",
+      "type": "tree",
+      "x": -16,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o80",
+      "type": "bush",
+      "x": -14,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o81",
+      "type": "tree",
+      "x": -8,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o82",
+      "type": "bush",
+      "x": -6,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o83",
+      "type": "tree",
+      "x": -12,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o84",
+      "type": "bush",
+      "x": 2,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o85",
+      "type": "tree",
+      "x": 8,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o86",
+      "type": "bush",
+      "x": 10,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o87",
+      "type": "tree",
+      "x": 16,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o88",
+      "type": "bush",
+      "x": 18,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o89",
+      "type": "tree",
+      "x": 24,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o90",
+      "type": "bush",
+      "x": 26,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o91",
+      "type": "tree",
+      "x": 32,
+      "z": -32,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o92",
+      "type": "bush",
+      "x": 34,
+      "z": 32.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o93",
+      "type": "tree",
+      "x": -32.5,
+      "z": -24,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o94",
+      "type": "tree",
+      "x": 32.5,
+      "z": -24,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o95",
+      "type": "tree",
+      "x": -32.5,
+      "z": -16,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o96",
+      "type": "tree",
+      "x": 32.5,
+      "z": -16,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o97",
+      "type": "tree",
+      "x": -32.5,
+      "z": -8,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o98",
+      "type": "tree",
+      "x": 32.5,
+      "z": -8,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o99",
+      "type": "tree",
+      "x": -32.5,
+      "z": 0,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o100",
+      "type": "tree",
+      "x": 32.5,
+      "z": 0,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o101",
+      "type": "tree",
+      "x": -32.5,
+      "z": 8,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o102",
+      "type": "tree",
+      "x": 32.5,
+      "z": 8,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o103",
+      "type": "tree",
+      "x": -32.5,
+      "z": 16,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o104",
+      "type": "tree",
+      "x": 32.5,
+      "z": 16,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o105",
+      "type": "tree",
+      "x": -32.5,
+      "z": 24,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o106",
+      "type": "tree",
+      "x": 32.5,
+      "z": 24,
+      "rot": 0,
+      "color": "#3fae3a"
+    },
+    {
+      "id": "o107",
+      "type": "bush",
+      "x": -28,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o108",
+      "type": "bush",
+      "x": -28,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o109",
+      "type": "bush",
+      "x": -20,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o110",
+      "type": "bush",
+      "x": -20,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o111",
+      "type": "bush",
+      "x": -12,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o112",
+      "type": "bush",
+      "x": -12,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o113",
+      "type": "bush",
+      "x": -12,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o114",
+      "type": "bush",
+      "x": -4,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o115",
+      "type": "bush",
+      "x": 12,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o116",
+      "type": "bush",
+      "x": 4,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o117",
+      "type": "bush",
+      "x": 12,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o118",
+      "type": "bush",
+      "x": 12,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o119",
+      "type": "bush",
+      "x": 20,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o120",
+      "type": "bush",
+      "x": 20,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o121",
+      "type": "bush",
+      "x": 28,
+      "z": -29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o122",
+      "type": "bush",
+      "x": 28,
+      "z": 29.5,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o123",
+      "type": "bush",
+      "x": -7,
+      "z": -16,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o124",
+      "type": "bush",
+      "x": 7,
+      "z": -16,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o125",
+      "type": "bush",
+      "x": -6,
+      "z": -26,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o126",
+      "type": "bush",
+      "x": 6,
+      "z": -26,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o127",
+      "type": "bush",
+      "x": -30,
+      "z": 1,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o128",
+      "type": "bush",
+      "x": 30,
+      "z": 1,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o129",
+      "type": "bush",
+      "x": -15,
+      "z": 2,
+      "rot": 0,
+      "color": "#4cc444"
+    },
+    {
+      "id": "o130",
+      "type": "bush",
+      "x": 15,
+      "z": 2,
+      "rot": 0,
+      "color": "#4cc444"
+    }
+  ]
+}

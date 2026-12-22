@@ -1,0 +1,10 @@
+{
+  "timeOfDay": "day",
+  "trafficDensity": 36,
+  "pedestrianCount": 60,
+  "coinCount": 45,
+  "playerSpeed": 1.0,
+  "cameraMode": 0,
+  "spawnX": 29,
+  "spawnZ": -18
+}

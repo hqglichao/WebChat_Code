@@ -1,0 +1,122 @@
+{
+  "playerColor": "#2196F3",
+  "botCount": 6,
+  "botColors": [
+    "#F44336",
+    "#4CAF50",
+    "#FFEB3B",
+    "#9C27B0",
+    "#FF9800",
+    "#00BCD4",
+    "#E91E63",
+    "#8BC34A",
+    "#3F51B5",
+    "#FF5722"
+  ],
+  "moveSpeed": 0.85,
+  "arenaSize": "70",
+  "cameraAngle": 45,
+  "selectedSkin": "default",
+  "skins": [
+    {
+      "id": "default",
+      "name": "Cube",
+      "owned": true
+    },
+    {
+      "id": "donut",
+      "name": "Donut",
+      "owned": false
+    },
+    {
+      "id": "rubber_duck",
+      "name": "Rubber Duck",
+      "owned": false
+    },
+    {
+      "id": "hamburger",
+      "name": "Hamburger",
+      "owned": false
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja",
+      "owned": false
+    },
+    {
+      "id": "among_us",
+      "name": "Astronaut",
+      "owned": false
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "owned": false
+    },
+    {
+      "id": "car",
+      "name": "Race Car",
+      "owned": false
+    },
+    {
+      "id": "skull",
+      "name": "Skull",
+      "owned": false
+    },
+    {
+      "id": "teddy_bear",
+      "name": "Teddy Bear",
+      "owned": false
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorn",
+      "owned": false
+    },
+    {
+      "id": "steve",
+      "name": "Steve",
+      "owned": false
+    },
+    {
+      "id": "skibidi_toilet",
+      "name": "Toilet",
+      "owned": false
+    },
+    {
+      "id": "octopus",
+      "name": "Octopus",
+      "owned": false
+    },
+    {
+      "id": "toxic",
+      "name": "Toxic",
+      "owned": false
+    },
+    {
+      "id": "cat",
+      "name": "Cat",
+      "owned": false
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "owned": false
+    },
+    {
+      "id": "pikaa",
+      "name": "Pikaa",
+      "owned": false
+    },
+    {
+      "id": "princess",
+      "name": "Princess",
+      "owned": false
+    },
+    {
+      "id": "cake_queen",
+      "name": "Cake Queen",
+      "owned": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M7VTD7AR2K5N2J6VZZN68DBT",
+  "title": "+1 Size Per Step",
+  "url": "https://www.astrocade.com/games/1-size-per-step/01M7VTD7AR2K5N2J6VZZN68DBT",
+  "rank": 6,
+  "creator": "shadoww",
+  "category": "top_picks",
+  "description": "Every step makes you bigger! Lift, train and grow huge biceps, then punch out blocky zombie waves stage after stage. 💪🧟",
+  "metrics": {
+    "plays": 262702
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/10fc419f904e4a76972f930b0f561738.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-22_1-Size-Per-Step_01M7VTD7AR2K/bundle",
+    "downloaded_assets": 15,
+    "failed_assets": 0,
+    "total_bytes": 812807
+  },
+  "errors": []
+}

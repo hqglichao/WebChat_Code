@@ -1,0 +1,41 @@
+{
+  "id": 5254920366,
+  "rootPlaceId": 15240723287,
+  "name": "Secret Staycation",
+  "description": "While the landlord is away, the foods are having staycation.\nLet's try to find them hiding in the house!\n\n\nI'm currently focusing on the development of a new game, therefor I'm taking a break from updating Secret Staycation.\nI appreciate your understanding and thank you for your continued support. \n\n\nHow to Use the Private Server Functionality:\n１・Join the game from a private server.\n２・You can move to Hide and Seek or Small Farm maps while staying on the private server.\n３・Other users can join by entering the password displayed in the bottom left of the screen.\n４・You can access the password entry screen from the padlock icon in the top bar. \n\n\nMusic Composer: @Nicolas_AP7\n\nTags: food, find the foods, house, hiding, staycation, role play, hangout, cute, ragdoll, active ragdoll, physics, obby, hide and seek",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 33331483,
+    "name": "ひみつのおるすばん：Secret Staycation",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": true
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "Funny"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 10537,
+  "visits": 1202619280,
+  "maxPlayers": 30,
+  "created": "2023-11-02T07:18:38.753Z",
+  "updated": "2026-12-19T01:35:40.358Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "PlayerChoice",
+  "genre": "Comedy",
+  "genre_l1": "Adventure",
+  "genre_l2": "Scavenger Hunt",
+  "untranslated_genre_l1": "adventure",
+  "isAllGenre": false,
+  "isFavoritedByUser": false,
+  "favoritedCount": 1105312,
+  "canonicalUrlPath": "/games/15240723287/Secret-Staycation",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

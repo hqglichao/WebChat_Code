@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "5254920366",
+  "title": "Secret Staycation",
+  "url": "https://www.roblox.com/games/15240723287",
+  "rank": 5,
+  "creator": "ひみつのおるすばん：Secret Staycation",
+  "category": "Comedy",
+  "description": "While the landlord is away, the foods are having staycation.\nLet's try to find them hiding in the house!\n\n\nI'm currently focusing on the development of a new game, therefor I'm taking a break from updating Secret Staycation.\nI appreciate your understanding and thank you for your continued support. \n\n\nHow to Use the Private Server Functionality:\n１・Join the game from a private server.\n２・You can move to Hide and Seek or Small Farm maps while staying on the private server.\n３・Other users can join by entering the password displayed in the bottom left of the screen.\n４・You can access the password entry screen from the padlock icon in the top bar. \n\n\nMusic Composer: @Nicolas_AP7\n\nTags: food, find the foods, house, hiding, staycation, role play, hangout, cute, ragdoll, active ragdoll, physics, obby, hide and seek",
+  "metrics": {
+    "playing": 10488,
+    "visits": 1202619280,
+    "favorites": 1105312,
+    "up_votes": 308156,
+    "down_votes": 53213,
+    "like_ratio_pct": 85.3
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

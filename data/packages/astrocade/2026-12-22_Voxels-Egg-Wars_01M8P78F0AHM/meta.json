@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8P78F0AHM8DQ2Z0GC334114",
+  "title": "Voxels Egg Wars!",
+  "url": "https://www.astrocade.com/games/voxels-egg-wars/01M8P78F0AHM8DQ2Z0GC334114",
+  "rank": 8,
+  "creator": "Voxels",
+  "category": "top_picks",
+  "description": "Protect your giant egg! 4 teams on sky islands: collect iron and gold, shop for gear, wall in your egg, bridge over and crack the others. Last team wins!",
+  "metrics": {
+    "plays": 95377
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1796428392907_01M91QKTEBXJPW1WAE9CF909YM.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-22_Voxels-Egg-Wars_01M8P78F0AHM/bundle",
+    "downloaded_assets": 58,
+    "failed_assets": 0,
+    "total_bytes": 3810190
+  },
+  "errors": []
+}

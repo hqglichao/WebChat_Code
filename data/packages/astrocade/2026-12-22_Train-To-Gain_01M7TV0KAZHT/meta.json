@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M7TV0KAZHTM4X9DCYECCCPHP",
+  "title": "Train To Gain",
+  "url": "https://www.astrocade.com/games/train-to-gain/01M7TV0KAZHTM4X9DCYECCCPHP",
+  "rank": 7,
+  "creator": "FlameGames",
+  "category": "top_picks",
+  "description": "Go from skinny to LEGEND! 💪 Lift, run, swim, box bosses and flex on stage in a colourful 3D gym — hatch buddies, spin for prizes and climb the leaderboard!",
+  "metrics": {
+    "plays": 190110
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5872954e0afc4e2c93b41addfe196c3f.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-22_Train-To-Gain_01M7TV0KAZHT/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 1634713
+  },
+  "errors": []
+}

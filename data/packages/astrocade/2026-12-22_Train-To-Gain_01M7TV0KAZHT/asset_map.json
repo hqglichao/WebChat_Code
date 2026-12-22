@@ -1,0 +1,47 @@
+{
+  "loading_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/68a6b540971746cbb33ea078548e1f22.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Loading art supplied by the creator (same as the cover): 'Train To Gain' title with barbells at the top, Day 1 skinny frowning blocky character vs Day 100 muscular glowing one curling a dumbbell in a blue/gold gym. 1024x1536, shown full-width at the top of the loading screen.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bgm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6fe5b59169c44d7e8c87750d9ab17fb5.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Energetic 120 BPM hip-hop/electro gym workout background music loop (42 s, instrumental).",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "emoji_atlas": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3cb7088327ab498abf2c1bd1240f1a91.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sprite atlas of 65 glossy 3D-rendered emoji icons (8 columns x 9 rows of 128px cells, transparent). Cell order = E3D_LIST in index.html: muscle, coin, boxing glove, heart, lightning, lock, fire, star, recycle, gorilla, runner, dumbbell, money bag, prize wheel, swimmer, trophy, sparkles, egg, fist, shield, rocket, check, cart, t-shirt, calendar, shake, spin bike, swing, gift, paw, speaker, music, joystick, exclamation, crown, leg, sneaker, diamond, hourglass, stopwatch, ring, exhale face, medal, target, refresh, alarm, unlock, barrier, footprints, red ball, bean, bunny, dragon, dog, cat, question, dash, bronze medal, nut-bolt, swords, diving mask, clipboard, clover, bell, dizzy face.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1152
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

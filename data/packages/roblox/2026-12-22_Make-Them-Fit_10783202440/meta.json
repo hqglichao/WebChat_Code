@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10783202440",
+  "title": "Make Them Fit! ✂️",
+  "url": "https://www.roblox.com/games/138528152638785",
+  "rank": 3,
+  "creator": "KiziGames",
+  "category": "All",
+  "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+  "metrics": {
+    "playing": 13028,
+    "visits": 3849197,
+    "favorites": 18968,
+    "up_votes": 5281,
+    "down_votes": 2926,
+    "like_ratio_pct": 64.3
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

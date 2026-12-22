@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9PE549FX8GCEDT4KC57VSNP",
+  "title": "+1 Slinky Escape",
+  "url": "https://www.astrocade.com/games/1-slinky-escape/01M9PE549FX8GCEDT4KC57VSNP",
+  "rank": 10,
+  "creator": "Laxci",
+  "category": "top_picks",
+  "description": "Train your slinky, stretch across 70 giant gaps, dodge logs, boulders and geysers, and escape through 7 worlds!",
+  "metrics": {
+    "plays": 67422
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/677a654213c646228cfbb51c04bb0f55.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-22_1-Slinky-Escape_01M9PE549FX8/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 2630258
+  },
+  "errors": []
+}

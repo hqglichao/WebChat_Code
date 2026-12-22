@@ -1,0 +1,86 @@
+{
+  "sfx_jump": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M5YRBH9R122R0BHE0TTWQ052_7f8b1bce-c0b2-4521-a164-3395f29978de_8ecdd97a-9cff-4662-8d51-a26a67367732.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 1.55
+  },
+  "sfx_thud": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M5YREVV2VQNPJEWX1DAX717Q_66c8a0ea-a93d-4756-a336-eaeabcb78218_0523342c-81f6-4add-9a33-977f3030d4a0.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 0.57
+  },
+  "sfx_boing": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M5BMJNH9DTQ049X0VM52X6CX_ba373a37-d5c0-4584-b27a-67bcff98c839_b70e0864-6334-499e-9265-530af11f95d8.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 2
+  },
+  "sfx_check": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M5BMJPKKREQTKFB4XJ2ED811_b9b44c5c-6f47-4747-b4f6-8dda39e2a191_4c39ec09-3c38-46e1-b234-69373c177823.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 1.29
+  },
+  "sfx_oof": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M54SPVG5B1FQJ7BK63NF2DA5_f7ce4b88-8985-4975-b079-97a15aa177b9_94a6a317-bbf8-4d5c-ba5f-f50cc72077b3.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 0.89
+  },
+  "sfx_fall": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M5C8ZZZN1JB85Y6M9X1WEWAX_4613fbd2-3928-4ad0-bba9-4aa950e12f36_2fb3b698-80df-4037-8038-81de0793282f.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 2
+  },
+  "sfx_coin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M51STZJG1D2CX2HFJAV66ANC_469494e7-def0-4da0-932a-33d8e8b8933d_aa3dcde1-7336-4c91-8726-51a906883b1d.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 1.17
+  },
+  "sfx_cash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M4TAJHWF2BVR030MQ7XMXPTW_f04aa20e-3d42-40c9-a59c-41c1dd885586_af16cf59-f4a2-484b-b183-341aa68caa37.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 1.28
+  },
+  "sfx_fanfare": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M5C91X46BVX7QSPH03QRXB87_43229ee0-9ea7-42d8-a451-ac3dd156289a_9e6c92e8-70e1-4b40-8d0e-6d8338b84d00.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 2.95
+  },
+  "sfx_levelup": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M54SQ7B1EQ399Q0RVS48HH34_431fa3a8-e920-4830-b565-910438b7871f_babfd6e9-bb88-4e37-9130-8a9b17eb0fac.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 1.61
+  },
+  "sfx_whoosh": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M52H6KR4YKYXDX40AB9TWV93_7183836f-6cfc-4023-bbb7-19689f55b76c_f7b6607b-1e1c-4f2d-9efb-01c2c15dee16.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 1.72
+  },
+  "sfx_pop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M54SQ14CN50HQ8Z5ER8W097T_8d9ec7a9-df27-45e3-93da-ca41fecd99ca_5554b2f7-45fa-4423-adc8-fca94727cda4.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 2
+  },
+  "sfx_click": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M55MXKVR4EJ7NRV7DZM1FDYG_58d1f79f-6215-4634-9805-bffa81dc2ede_faf6d0f6-fd49-4a05-90ab-101bc7e19883.mp3",
+    "type": "audio",
+    "loop": false,
+    "duration_secs": 0.18
+  },
+  "bgm_main": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M5BMBMY3671EW62XJ06P46A7_6ace719c-54c7-4dd6-ab35-9506e2dfd21a_560872e5-cac3-4d46-a104-c8c933a87a5b.mp3",
+    "type": "audio",
+    "loop": true,
+    "duration_secs": 30
+  }
+}

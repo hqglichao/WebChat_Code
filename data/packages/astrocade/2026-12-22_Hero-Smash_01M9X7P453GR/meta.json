@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9X7P453GRACMYJT8E8HW9NQ",
+  "title": "Hero Smash",
+  "url": "https://www.astrocade.com/games/hero-smash/01M9X7P453GRACMYJT8E8HW9NQ",
+  "rank": 9,
+  "creator": "mrbeast0.1",
+  "category": "trending",
+  "description": "Be a giant green hero in a bright neon city! Run, long jump, smash through the streets, drive supercars and bikes, and outrun the police, day or night.",
+  "metrics": {
+    "plays": 90065
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/26e2dabc38ef4a09abaf7dfab405d7ae.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-22_Hero-Smash_01M9X7P453GR/bundle",
+    "downloaded_assets": 42,
+    "failed_assets": 0,
+    "total_bytes": 10570281
+  },
+  "errors": []
+}

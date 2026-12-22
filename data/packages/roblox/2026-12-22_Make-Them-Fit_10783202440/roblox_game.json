@@ -1,0 +1,41 @@
+{
+  "id": 10783202440,
+  "rootPlaceId": 138528152638785,
+  "name": "Make Them Fit! ✂️",
+  "description": "Drag blocks onto the board to complete the puzzle 🧩\n\nSadly some blocks are just too big and need a little cutting ✂️\n\nTags: Block Puzzle, Puzzle",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 1071189987,
+    "name": "KiziGames",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 13060,
+  "visits": 3849197,
+  "maxPlayers": 50,
+  "created": "2026-12-09T21:54:17.815Z",
+  "updated": "2026-12-21T21:36:43.949Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Puzzle",
+  "genre_l2": "",
+  "untranslated_genre_l1": "puzzle",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 18968,
+  "canonicalUrlPath": "/games/138528152638785/Make-Them-Fit",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}
