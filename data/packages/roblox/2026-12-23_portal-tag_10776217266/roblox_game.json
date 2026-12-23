@@ -1,0 +1,41 @@
+{
+  "id": 10776217266,
+  "rootPlaceId": 106379752368282,
+  "name": "portal tag",
+  "description": "tag people using portals",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 139161117,
+    "name": "USHER OF A NEW ERA STUDIOS",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 14908,
+  "visits": 15861652,
+  "maxPlayers": 12,
+  "created": "2026-11-12T20:51:41.366Z",
+  "updated": "2026-12-22T08:56:22.229Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Party & Casual",
+  "genre_l2": "Childhood Game",
+  "untranslated_genre_l1": "party_and_casual",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 47194,
+  "canonicalUrlPath": "/games/106379752368282/portal-tag",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

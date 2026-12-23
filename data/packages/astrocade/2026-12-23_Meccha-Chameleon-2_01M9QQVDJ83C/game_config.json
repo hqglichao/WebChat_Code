@@ -1,0 +1,742 @@
+{
+  "viewport": {
+    "width": 720,
+    "height": 1280
+  },
+  "grid": {
+    "columns": 10,
+    "rows": 13,
+    "cell_size_px": 64,
+    "coordinate_order": "[column,row]"
+  },
+  "tile_codes": {
+    "#": {
+      "kind": "solid_wall"
+    },
+    ".": {
+      "material": "linen"
+    },
+    "b": {
+      "material": "azure"
+    },
+    "g": {
+      "material": "moss"
+    },
+    "o": {
+      "material": "copper"
+    },
+    "p": {
+      "material": "plum"
+    },
+    "t": {
+      "material": "teal"
+    }
+  },
+  "materials": {
+    "linen": {
+      "color": "#CFC9B9",
+      "pattern": "microgrid"
+    },
+    "azure": {
+      "color": "#5689B3",
+      "pattern": "diagonal_stripe"
+    },
+    "moss": {
+      "color": "#71916B",
+      "pattern": "leaf_weave"
+    },
+    "copper": {
+      "color": "#B7744D",
+      "pattern": "dots"
+    },
+    "plum": {
+      "color": "#766889",
+      "pattern": "hex_mosaic"
+    },
+    "teal": {
+      "color": "#4F9A91",
+      "pattern": "circuit_panel"
+    }
+  },
+  "player": {
+    "move_speed_px_s": 250,
+    "collision_radius_px": 16,
+    "mimic_time_seconds": 0.35,
+    "mimic_cooldown_seconds": 0.75
+  },
+  "detection": {
+    "sight_range_px": 240,
+    "cone_degrees": 70,
+    "base_alert_per_second": 40,
+    "alert_decay_per_second": 22,
+    "caught_at_alert": 100
+  },
+  "lighting": {
+    "default_cycle_seconds": 24,
+    "light_factor_min": 0.7,
+    "light_factor_max": 1.4
+  },
+  "cloak": {
+    "duration_seconds": 2.5,
+    "cooldown_seconds": 18
+  },
+  "skins": [
+    {
+      "id": "porcelain_white",
+      "cost": 0,
+      "color": "#FFFFFF",
+      "name": "Glossy White",
+      "secondary": "#FFFFFF"
+    },
+    {
+      "name": "Classic Blue",
+      "cost": 0,
+      "color": "#2979FF",
+      "secondary": "#82B1FF",
+      "id": "classic_blue"
+    },
+    {
+      "name": "Stealth Black",
+      "cost": 20,
+      "id": "stealth_black",
+      "secondary": "#546E7A",
+      "visor": "#00E5FF",
+      "color": "#263238"
+    },
+    {
+      "color": "#FFC107",
+      "secondary": "#FFE082",
+      "name": "Golden Spark",
+      "id": "golden_spark",
+      "cost": 40
+    },
+    {
+      "color": "#FF4081",
+      "secondary": "#FF80AB",
+      "cost": 60,
+      "name": "Rose Quartz",
+      "id": "rose_quartz"
+    },
+    {
+      "cost": 80,
+      "secondary": "#7CB342",
+      "name": "Tactical Camo",
+      "id": "tactical_camo",
+      "color": "#4E7037"
+    }
+  ],
+  "levels": [
+    {
+      "id": "01_color_lab",
+      "name": "Color Lab",
+      "rows": [
+        "##########",
+        "#........#",
+        "#........#",
+        "#...bb...#",
+        "#...bb...#",
+        "#........#",
+        "#..#..#..#",
+        "#..#..#..#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "##########"
+      ],
+      "spawn": [
+        1,
+        10
+      ],
+      "exit": [
+        8,
+        2
+      ],
+      "coins": [
+        [
+          8,
+          9
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "lighting_cycle_seconds": 30,
+      "guards": [
+        {
+          "speed_px_s": 62,
+          "route": [
+            [
+              5,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_copper_gallery",
+      "name": "Copper Gallery",
+      "rows": [
+        "##########",
+        "#........#",
+        "#..oo....#",
+        "#..oo....#",
+        "#........#",
+        "#..####..#",
+        "#........#",
+        "#....bb..#",
+        "#....bb..#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "##########"
+      ],
+      "spawn": [
+        1,
+        10
+      ],
+      "exit": [
+        8,
+        2
+      ],
+      "coins": [
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "lighting_cycle_seconds": 24,
+      "guards": [
+        {
+          "speed_px_s": 70,
+          "route": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              8,
+              2
+            ]
+          ]
+        },
+        {
+          "speed_px_s": 74,
+          "route": [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_glass_conservatory",
+      "name": "Glass Conservatory",
+      "rows": [
+        "##########",
+        "#........#",
+        "#.gg..gg.#",
+        "#.gg..gg.#",
+        "#........#",
+        "#..##....#",
+        "#..##....#",
+        "#........#",
+        "#..pppp..#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "##########"
+      ],
+      "spawn": [
+        1,
+        10
+      ],
+      "exit": [
+        8,
+        2
+      ],
+      "coins": [
+        [
+          8,
+          9
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "lighting_cycle_seconds": 22,
+      "guards": [
+        {
+          "speed_px_s": 78,
+          "route": [
+            [
+              2,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "speed_px_s": 82,
+          "route": [
+            [
+              2,
+              9
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_maintenance_deck",
+      "name": "Maintenance Deck",
+      "rows": [
+        "##########",
+        "#........#",
+        "#.tt..oo.#",
+        "#.tt..oo.#",
+        "#........#",
+        "#..##..#.#",
+        "#..##..#.#",
+        "#........#",
+        "#.bb..gg.#",
+        "#.bb..gg.#",
+        "#........#",
+        "#........#",
+        "##########"
+      ],
+      "spawn": [
+        1,
+        10
+      ],
+      "exit": [
+        8,
+        2
+      ],
+      "coins": [
+        [
+          8,
+          10
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "lighting_cycle_seconds": 20,
+      "guards": [
+        {
+          "speed_px_s": 83,
+          "route": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "speed_px_s": 87,
+          "route": [
+            [
+              2,
+              8
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "speed_px_s": 90,
+          "route": [
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05_saffron_archive",
+      "name": "Saffron Archive",
+      "rows": [
+        "##########",
+        "#........#",
+        "#.pppp...#",
+        "#.#....#.#",
+        "#....gg..#",
+        "#....gg..#",
+        "#..####..#",
+        "#........#",
+        "#.oo..bb.#",
+        "#.oo..bb.#",
+        "#........#",
+        "#........#",
+        "##########"
+      ],
+      "spawn": [
+        1,
+        10
+      ],
+      "exit": [
+        8,
+        2
+      ],
+      "coins": [
+        [
+          8,
+          10
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "lighting_cycle_seconds": 18,
+      "guards": [
+        {
+          "speed_px_s": 88,
+          "route": [
+            [
+              1,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "speed_px_s": 92,
+          "route": [
+            [
+              1,
+              8
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              1,
+              10
+            ]
+          ]
+        },
+        {
+          "speed_px_s": 95,
+          "route": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              6
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "bonus_round": {
+    "id": "prism_chamber",
+    "name": "Prism Chamber",
+    "chance_after_level_clear": 0.2,
+    "minimum_completed_level": 2,
+    "maximum_per_campaign": 1,
+    "time_limit_seconds": 45,
+    "coin_value": 3,
+    "clear_bonus_coins": 8,
+    "alert_rate_multiplier": 1.2,
+    "lighting_cycle_seconds": 12,
+    "rows": [
+      "##########",
+      "#........#",
+      "#.bb..gg.#",
+      "#........#",
+      "#..####..#",
+      "#........#",
+      "#.tt..oo.#",
+      "#.tt..oo.#",
+      "#........#",
+      "#..pppp..#",
+      "#........#",
+      "#........#",
+      "##########"
+    ],
+    "spawn": [
+      1,
+      10
+    ],
+    "exit": [
+      8,
+      2
+    ],
+    "coins": [
+      [
+        3,
+        2
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "guards": [
+      {
+        "speed_px_s": 100,
+        "route": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "speed_px_s": 104,
+        "route": [
+          [
+            1,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      },
+      {
+        "speed_px_s": 110,
+        "route": [
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      }
+    ]
+  },
+  "gameplay": {
+    "hider_timer": 80,
+    "seeker_timer": 60,
+    "seeker_speed": 3,
+    "hide_phase_seconds": 60,
+    "difficulty": "normal"
+  }
+}

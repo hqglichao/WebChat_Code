@@ -1,0 +1,160 @@
+{
+  "mehha_scout_base": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/mehha_scout_base_2e54e2cd-9cba-4735-bb48-32374d001e5c.webp",
+    "type": "image",
+    "prompt": "Generate a standalone, top-down orthographic view of a compact stealth mech scout character. Rounded toy-like silhouette, dark readable visor, small feet, and broad neutral pearl-gray body panels. Clean geometric shapes, soft painted shadows, professional game-ready asset, transparent background. No weapons, no text, no logos. Designed for canvas tinting.",
+    "description": "A compact, pearl-gray stealth mech scout character for top-down gameplay.",
+    "subtype": "character",
+    "aspect_ratio": [
+      928,
+      959
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "patrol_sentinel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/patrol_sentinel_8550d591-7486-48f1-a479-7712fead10f2.webp",
+    "type": "image",
+    "prompt": "Generate a standalone, top-down orthographic view of a patrol sentinel robot. Compact, toy-like geometric style matching the scout base. Warm red-orange shell with one large, clear glowing sensor lens. Clean readable silhouette, professional game-ready asset, transparent background. No weapons, no text.",
+    "description": "A red-orange patrol sentinel enemy with a prominent sensor lens.",
+    "subtype": "character",
+    "aspect_ratio": [
+      990,
+      1023
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bonus_coin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bonus_coin_c4b76c17-3849-452c-b4ed-d51c198ca59d.webp",
+    "type": "image",
+    "prompt": "Generate a standalone gold coin token for a top-down game. Bold gear-eye emblem in the center, thick readable edges, warm gold highlights. Simple clean shapes, high contrast, professional game-ready UI element, transparent background. Sized to be clear at small scales.",
+    "description": "A collectible gold coin token with a gear-eye emblem.",
+    "subtype": "object",
+    "aspect_ratio": [
+      903,
+      912
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "exit_hatch": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/exit_hatch_c6d5a25c-f81c-47ed-b892-86a531d72f3d.webp",
+    "type": "image",
+    "prompt": "Generate a standalone, directly top-down view of a mechanical exit hatch. Compact circular mechanical outline, clean geometric style matching the scout. Features a calm teal glow emanating from a clear central opening. Professional game-ready asset, transparent background, no text or symbols.",
+    "description": "A mechanical exit hatch with a teal glow for level completion.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1010,
+      1018
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "stealth_music_loop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/stealth_music_loop_14eacd38-84fe-4743-aa74-e77aa0b95e3c.mp3",
+    "type": "audio",
+    "prompt": "Minimalist stealth puzzle music, 110 BPM, subtle low-frequency synth pulses, rhythmic soft electronic plucks, clean and dry textures, gentle forward motion. Ambient and atmospheric, designed to loop seamlessly without a lead melody that distracts from gameplay. Tension-filled but calm, evoking a hi-tech infiltration vibe.",
+    "description": "Unobtrusive, tense electronic background music for the stealth gameplay loop.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/stealth_music_loop_14eacd38-84fe-4743-aa74-e77aa0b95e3c.ogg",
+    "animation": null
+  },
+  "mimic_shift_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/mimic_shift_sfx_f7604eb3-fd41-49ec-a01a-4a9804e5d4dc.mp3",
+    "type": "audio",
+    "prompt": "Short high-tech mechanical click followed by a quick, airy digital shimmer. 0.3 seconds duration. High-frequency clarity, soft and precise, non-magical, clean sci-fi UI aesthetic.",
+    "description": "Sound effect for the player's camouflage suit copying a surface material.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.19,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/mimic_shift_sfx_f7604eb3-fd41-49ec-a01a-4a9804e5d4dc.ogg",
+    "animation": null
+  },
+  "coin_pickup_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/coin_pickup_sfx_d3a7a06c-3c0a-4708-88e8-68ee7d1c3d9d.mp3",
+    "type": "audio",
+    "prompt": "Bright, warm coin pickup sound. Two clean high-pitched melodic notes (perfect fifth) with a subtle metallic tick at the start. 0.2 seconds, satisfying but short, transparent reverb tail.",
+    "description": "Feedback sound for collecting optional coins.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.92,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/coin_pickup_sfx_d3a7a06c-3c0a-4708-88e8-68ee7d1c3d9d.ogg",
+    "animation": null
+  },
+  "cloak_activate_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/cloak_activate_sfx_de07fa0d-db60-490b-9fd4-970607240687.mp3",
+    "type": "audio",
+    "prompt": "Sci-fi phase-shift sweep with an airy shimmer and a subtle low-frequency tick. 0.4 seconds duration. Transparent and ethereal, suggesting light bending or optical camouflage engaging.",
+    "description": "Activation sound for the temporary invisibility ability.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.92,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/cloak_activate_sfx_de07fa0d-db60-490b-9fd4-970607240687.ogg",
+    "animation": null
+  },
+  "guard_alert_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/guard_alert_sfx_2ea4270a-eef3-4d03-87f5-66bde6559b9f.mp3",
+    "type": "audio",
+    "prompt": "Brief warning cue of three rising electronic synth notes. Tense, slightly dissonant but not harsh. High-tech alert sound, sharp attack, clean decay, conveys a sense of rising danger.",
+    "description": "Warning cue when a sentry's vision cone detects the player.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.74,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/guard_alert_sfx_2ea4270a-eef3-4d03-87f5-66bde6559b9f.ogg",
+    "animation": null
+  },
+  "level_clear_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/level_clear_sfx_1a38359a-42bf-404c-9640-58fd40a8c1a7.mp3",
+    "type": "audio",
+    "prompt": "Upbeat level-clear flourish, 0.7 seconds. Light electronic chime melody resolving in a warm, satisfying major chord. Positive feedback, high-quality synth textures, no drums.",
+    "description": "Short celebratory fanfare played upon reaching the exit hatch.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/level_clear_sfx_1a38359a-42bf-404c-9640-58fd40a8c1a7.ogg",
+    "animation": null
+  },
+  "file_00000000a9808211b1bfe406375715ce.jpg": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/98912380-a0f1-70db-3965-f655feeb1784/1792758912804_01M5MC45S4635ZNSKJKCVZ7YDK.file_00000000a9808211b1bfe406375715ce.jpg",
+    "type": "image",
+    "prompt": null,
+    "description": "Mehha Stealth reference design poster with Hider and Seeker modes, poses, controls and UI",
+    "subtype": null,
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

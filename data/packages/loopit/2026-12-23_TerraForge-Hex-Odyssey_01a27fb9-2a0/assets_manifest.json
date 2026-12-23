@@ -1,0 +1,12 @@
+{
+  "entry_url": "https://cdn-cf.loopit.me/public/game/01a27fb9-2a00-7cc6-9582-dbf2a80b06dd/2135054878668521472/workspace/dist/index.html?cfg_hash=0e182e64&gb_compat=1",
+  "referenced_assets": [
+    "./assets/index-304c5b0190fa.js",
+    "assets/index-D0CviZGK.css",
+    "https://cdn-cf.loopit.me/public/static/loopit-vendors/bundles/monitor-vendor@2.0.0.js",
+    "https://cdn-cf.loopit.me/public/static/loopit-vendors/bundles/qrcode@1.5.4.js",
+    "https://cdn-cf.loopit.me/public/static/loopit-vendors/bundles/react-stack@1.0.1.js",
+    "https://cdn-cf.loopit.me/public/static/loopit-vendors/bundles/three-stack@1.0.0.js",
+    "https://cdn-cf.loopit.me/public/static/loopit-vendors/bundles/tone@15.0.4-loopit.1.js"
+  ]
+}

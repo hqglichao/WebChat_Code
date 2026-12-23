@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M7H26HBE86DFEXG7H2FZ9KE2",
+  "title": "Sword Swing Chopper",
+  "url": "https://www.astrocade.com/games/sword-swing-chopper/01M7H26HBE86DFEXG7H2FZ9KE2",
+  "rank": 5,
+  "creator": "cardsharkg",
+  "category": "top_picks",
+  "description": "Swing a ring of swords, chop bamboo and crystal groves, hatch pets, rebirth and conquer 3 worlds!",
+  "metrics": {
+    "plays": 614779
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7ebcc657d9854386a5ee1bdc2c4c6429.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Sword-Swing-Chopper_01M7H26HBE86/bundle",
+    "downloaded_assets": 35,
+    "failed_assets": 0,
+    "total_bytes": 442827
+  },
+  "errors": []
+}

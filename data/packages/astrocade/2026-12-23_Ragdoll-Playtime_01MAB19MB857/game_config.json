@@ -1,0 +1,16 @@
+{
+  "monkeySpawn": {
+    "x": 360,
+    "y": 580
+  },
+  "physics": {
+    "gravity": 0.9,
+    "restitution": 0.65,
+    "dragStiffness": 0.24,
+    "suspensionStiffness": 0.009,
+    "modelScale": 3
+  },
+  "voice": {
+    "language": "ja"
+  }
+}

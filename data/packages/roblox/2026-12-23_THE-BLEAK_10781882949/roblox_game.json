@@ -1,0 +1,41 @@
+{
+  "id": 10781882949,
+  "rootPlaceId": 127962920034579,
+  "name": "THE BLEAK",
+  "description": "☣️ Welcome to the SCP-facility\n\nSurvivors: Shut the gates, keep it contained and don't get caught!\nThe Bleak: Kill them all, leave no one standing. Do whatever it takes.\n\n💻 | All Devices\n👥 | 2-10 players\n🌐 | 18 Languages\n\nInspired by SCP-096, aka The Shy Guy.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 190525292,
+    "name": "Sime Interactive",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 43409,
+  "visits": 8721624,
+  "maxPlayers": 10,
+  "created": "2026-12-06T17:44:58.205Z",
+  "updated": "2026-12-23T01:38:33.88Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Survival",
+  "genre_l2": "1 vs All",
+  "untranslated_genre_l1": "survival",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 81276,
+  "canonicalUrlPath": "/games/127962920034579/THE-BLEAK",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

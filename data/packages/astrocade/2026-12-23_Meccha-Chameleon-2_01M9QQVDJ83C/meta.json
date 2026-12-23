@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9QQVDJ83C0E5KCH02FZBFVA",
+  "title": "Meccha Chameleon 2",
+  "url": "https://www.astrocade.com/games/meccha-chameleon-2/01M9QQVDJ83C0E5KCH02FZBFVA",
+  "rank": 7,
+  "creator": "Jhonny_brawo",
+  "category": "trending",
+  "description": "Paint yourself into the room! Hide as a squishy blob, match the sofa, bed or wall, and stay unseen while the seeker hunts you down.",
+  "metrics": {
+    "plays": 212887
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0b592f3d24ca4178b059160a32fb1944.jpg",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Meccha-Chameleon-2_01M9QQVDJ83C/bundle",
+    "downloaded_assets": 11,
+    "failed_assets": 0,
+    "total_bytes": 1611693
+  },
+  "errors": []
+}

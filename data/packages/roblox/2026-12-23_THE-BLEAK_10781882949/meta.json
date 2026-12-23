@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10781882949",
+  "title": "THE BLEAK",
+  "url": "https://www.roblox.com/games/127962920034579",
+  "rank": 3,
+  "creator": "Sime Interactive",
+  "category": "All",
+  "description": "☣️ Welcome to the SCP-facility\n\nSurvivors: Shut the gates, keep it contained and don't get caught!\nThe Bleak: Kill them all, leave no one standing. Do whatever it takes.\n\n💻 | All Devices\n👥 | 2-10 players\n🌐 | 18 Languages\n\nInspired by SCP-096, aka The Shy Guy.",
+  "metrics": {
+    "playing": 43427,
+    "visits": 8721624,
+    "favorites": 81276,
+    "up_votes": 24379,
+    "down_votes": 2024,
+    "like_ratio_pct": 92.3
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

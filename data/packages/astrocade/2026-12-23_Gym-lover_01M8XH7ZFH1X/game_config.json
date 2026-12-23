@@ -1,0 +1,237 @@
+{
+  "player": {
+    "walk": 15,
+    "sprint": 30,
+    "jump": 8.5
+  },
+  "energy": {
+    "max": 100,
+    "regen": 9,
+    "perStaminaPoint": 0.5
+  },
+  "xp": {
+    "base": 30,
+    "growth": 1.45
+  },
+  "economy": {
+    "coinsPerRep": 1,
+    "objectiveBonus": 25,
+    "hatchCost": 150
+  },
+  "boxing": {
+    "roundTime": 90,
+    "energyCost": 15,
+    "practiceCoins": 10,
+    "playerBase": 6,
+    "playerPerStr": 0.08,
+    "playerSpeed": 2.8,
+    "blockFactor": 0.2,
+    "healthPerLevel": 8,
+    "levels": [
+      {
+        "name": "ROOKIE",
+        "opp": "TINY TESS",
+        "style": "slow, predictable punches",
+        "fit": 1,
+        "str": 10,
+        "coins": 50,
+        "xp": 25,
+        "hp": 90,
+        "dmg": 5,
+        "speed": 1.5,
+        "range": 0.86,
+        "gap": [
+          1.8,
+          2.6
+        ],
+        "combos": [
+          [
+            "jab"
+          ],
+          [
+            "jab"
+          ],
+          [
+            "cross"
+          ]
+        ],
+        "block": 0.05,
+        "dodge": 0,
+        "counter": 0,
+        "punish": 0,
+        "circle": 0,
+        "tele": 0.3
+      },
+      {
+        "name": "AMATEUR",
+        "opp": "ROCKY RITA",
+        "style": "quick jabs, the odd hook, basic blocking",
+        "fit": 3,
+        "str": 25,
+        "coins": 100,
+        "xp": 45,
+        "hp": 140,
+        "dmg": 7,
+        "speed": 1.9,
+        "range": 0.85,
+        "gap": [
+          1.4,
+          2.1
+        ],
+        "combos": [
+          [
+            "jab"
+          ],
+          [
+            "jab",
+            "cross"
+          ],
+          [
+            "hook"
+          ]
+        ],
+        "block": 0.22,
+        "dodge": 0.05,
+        "counter": 0.1,
+        "punish": 0.1,
+        "circle": 0.3,
+        "tele": 0.22
+      },
+      {
+        "name": "PRO",
+        "opp": "BIG BELLA",
+        "style": "combinations, footwork and defence",
+        "fit": 5,
+        "str": 50,
+        "coins": 200,
+        "xp": 70,
+        "hp": 170,
+        "dmg": 7,
+        "speed": 2.2,
+        "range": 0.84,
+        "gap": [
+          1.1,
+          1.7
+        ],
+        "combos": [
+          [
+            "jab",
+            "cross"
+          ],
+          [
+            "jab",
+            "jab",
+            "cross"
+          ],
+          [
+            "cross",
+            "hook"
+          ],
+          [
+            "hook",
+            "upper"
+          ]
+        ],
+        "block": 0.32,
+        "dodge": 0.12,
+        "counter": 0.25,
+        "punish": 0.25,
+        "circle": 0.6,
+        "tele": 0.17
+      },
+      {
+        "name": "CHAMPION",
+        "opp": "IRON IVY",
+        "style": "fast combos, counter-punches, smart movement",
+        "fit": 8,
+        "str": 80,
+        "coins": 350,
+        "xp": 110,
+        "hp": 230,
+        "dmg": 8.5,
+        "speed": 2.5,
+        "range": 0.83,
+        "gap": [
+          1.0,
+          1.5
+        ],
+        "combos": [
+          [
+            "jab",
+            "cross",
+            "hook"
+          ],
+          [
+            "jab",
+            "cross"
+          ],
+          [
+            "hook",
+            "upper"
+          ],
+          [
+            "jab",
+            "jab",
+            "cross",
+            "hook"
+          ]
+        ],
+        "block": 0.4,
+        "dodge": 0.18,
+        "counter": 0.4,
+        "punish": 0.45,
+        "circle": 0.8,
+        "tele": 0.13
+      },
+      {
+        "name": "LEGEND",
+        "opp": "THE EMPRESS",
+        "style": "varied attacks, slips, counters, punishes mistakes",
+        "fit": 12,
+        "str": 120,
+        "coins": 600,
+        "xp": 170,
+        "hp": 300,
+        "dmg": 10,
+        "speed": 2.8,
+        "range": 0.82,
+        "gap": [
+          0.9,
+          1.4
+        ],
+        "combos": [
+          [
+            "jab",
+            "cross",
+            "hook",
+            "upper"
+          ],
+          [
+            "jab",
+            "jab",
+            "cross"
+          ],
+          [
+            "cross",
+            "hook",
+            "cross"
+          ],
+          [
+            "hook",
+            "upper"
+          ],
+          [
+            "jab",
+            "upper"
+          ]
+        ],
+        "block": 0.42,
+        "dodge": 0.28,
+        "counter": 0.55,
+        "punish": 0.7,
+        "circle": 1,
+        "tele": 0.1
+      }
+    ]
+  }
+}

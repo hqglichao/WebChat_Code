@@ -1,0 +1,785 @@
+{
+  "character_caveman": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_caveman_b2e9d5bc-ffe4-46a8-975d-cf4b20ac5b73.webp",
+    "type": "image",
+    "prompt": "Generate a cute chibi caveman character for a top-down .io game. The character must have a perfect round circular body shape from a strict bird's eye view. It features messy, fluffy brown hair covering the top of the head with small, simple black dot eyes peeking out. Light peach skin tone. Use a clean cartoon style with thick outlines and soft shading, matching the visual aesthetic of images 1, 2, and 3. No weapons, standing alone on a transparent background.",
+    "description": "A cute, circular top-down caveman hero in a chibi .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      695,
+      635
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_bronze": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_bronze_1900feb6-2ba5-423a-a989-1358b4eebeb5.webp",
+    "type": "image",
+    "prompt": "Generate a cute chibi Bronze Age warrior character for a top-down .io game. The character must have a perfect round circular ball-shaped body seen from a strict bird's eye view. It wears a polished bronze/golden helmet with small decorative elements visible from the top. Small cute black dot eyes are peeking out from the helmet. Slightly tanned skin. The style should be clean cartoonish with soft shading, thick bold outlines, and a vibrant color palette, matching the style of image 1, image 2, and image 3. Transparent background, no weapons included, centered composition.",
+    "description": "A cute, circular Bronze Age warrior character in a top-down .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      584,
+      587
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_iron": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_iron_202c1913-0cff-45a0-a669-f19ddb2e9518.webp",
+    "type": "image",
+    "prompt": "Generate a cute round circular chibi character for a .io game, seen from a strict top-down bird's eye view. The body is a perfect round ball shape. The character wears a smooth, dark iron-grey rounded helmet covering most of the head, similar to the style in image 3. Small cute black dot eyes peek out from under the helmet. Clean cartoon style with soft shading, thick outlines, and a transparent background. No weapons, just the character body. Match the artistic style and circular form of image 1, image 2, and image 3.",
+    "description": "A cute, circular Iron Age warrior character in a strict top-down .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      611,
+      593
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_medieval": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_medieval_bb350982-2edd-4ac7-92c6-f4e29fb506be.webp",
+    "type": "image",
+    "prompt": "Generate a cute, round chibi medieval knight character from a strict top-down bird's eye view. The character's body must be a perfect circular ball shape. The knight wears a polished silver steel helmet with a cross-shaped visor slit covering the entire top view. Small, cute expressive eyes are visible through the visor. Use a clean cartoon style with thick bold outlines and soft shading, matching the visual aesthetic of images 1, 2, and 3. No weapons, transparent background, centered composition, high resolution, game-ready asset.",
+    "description": "A medieval knight character redesigned as a circular top-down chibi hero for a .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      624,
+      608
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_renaissance": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_renaissance_d8993cf8-b605-46e9-ba22-bfb551006065.webp",
+    "type": "image",
+    "prompt": "Generate a cute, round, circular chibi character seen from a strict top-down bird's eye view, matching the art style of image 1, 2, and 3. The character's body is a perfect round circle shape. It wears a fancy Renaissance-era feathered beret in deep purple and red, with a distinct white feather plume visible from above. Two small, cute black dot eyes are visible. Thick outlines, soft cartoon shading, and clean vector-like style. High resolution, transparent background, no weapons included.",
+    "description": "A Renaissance-era warrior hero designed as a cute circular chibi character for a top-down .io game.",
+    "subtype": "character",
+    "aspect_ratio": [
+      546,
+      605
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_industrial": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_industrial_712f1d45-3535-47b5-acf3-fb0ad8643e16.webp",
+    "type": "image",
+    "prompt": "Generate a cute, round, circular chibi character from a strict top-down bird's eye view, designed for a .io game. The body is a perfect ball shape. The character wears steampunk-style brass goggles on top of its head and a small brown bowler hat. Use a dark grey and brown color scheme. Small cute dot eyes are visible. Style should feature thick outlines, soft cartoon shading, and a polished game-ready look, matching the artistic style and circular form factor of images 1, 2, and 3. Transparent background, no weapons.",
+    "description": "An Industrial era warrior character in a strict top-down circular .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      394,
+      511
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_futuristic": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_futuristic_e63f857e-9032-4892-bf8b-609d01b2ee4a.webp",
+    "type": "image",
+    "prompt": "Generate a cute round circular chibi character for a .io game, seen from a strict top-down bird's eye view. The body is a perfect round ball shape. The character wears a sleek, glowing cyan and blue sci-fi visor helmet with neon light accents visible from above. Small cute glowing dot eyes are visible through the visor. Smooth futuristic armor design. Professional game asset, cartoon style with soft shading, thick clean outlines, and high resolution. Match the artistic style, proportions, and rendering of images 1, 2, and 3. Transparent background, no weapons.",
+    "description": "A futuristic warrior character designed as a cute circular chibi hero in a top-down .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      543,
+      497
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_club": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_club_48e8124e-bef1-48da-b637-4f5256da93a7.webp",
+    "type": "image",
+    "prompt": "Generate a game-ready, top-down view of a primitive stone club. The weapon features a chunky, rough-hewn grey stone head lashed to a sturdy wooden handle with leather strips. Style: Cute chibi cartoon style with thick clean black outlines, soft shading, and vibrant colors. Orientation: Horizontal, pointing towards the right. Background: Transparent. Match the artistic style and material rendering of the club in image 1.",
+    "description": "A primitive stone club weapon for the caveman character, viewed from a top-down perspective.",
+    "subtype": "object",
+    "aspect_ratio": [
+      750,
+      881
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_bronze_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_bronze_sword_c66ca422-785b-41b1-9612-9e5391e05bd9.webp",
+    "type": "image",
+    "prompt": "Generate a top-down bronze double-headed battle axe with a sturdy wooden handle. The weapon must have a specific diagonal orientation: the handle is at the bottom-left and the axe head is at the top-right, angled at approximately 45 degrees. Use a clean cartoon style with thick black outlines and vibrant colors, matching the composition, angle, and proportions of the weapon in image 1. High resolution, professional game asset, transparent background.",
+    "description": "A bronze double-headed battle axe angled diagonally for the Bronze Age hero.",
+    "subtype": "object",
+    "aspect_ratio": [
+      839,
+      1009
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_iron_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_iron_sword_4a1b082b-8b79-4729-81d9-8a840bfa0789.webp",
+    "type": "image",
+    "prompt": "Redesign the iron sword from image 1 to match the exact diagonal orientation of image 2. The handle should be at the bottom-left and the blade tip at the top-right, angled at approximately 45 degrees. Maintain a clean cartoon style with thick outlines and a transparent background. Ensure the weapon is isolated and fits a top-down .io game perspective.",
+    "description": "An iron sword weapon in a top-down cartoon style, oriented diagonally for an .io game character.",
+    "subtype": "object",
+    "aspect_ratio": [
+      773,
+      862
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_longsword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_longsword_25a2a93d-395b-4ea2-9472-703d99ac2622.webp",
+    "type": "image",
+    "prompt": "Redesign the weapon to match the exact diagonal orientation of image 2 (handle at bottom-left, blade tip at top-right, angled ~45 degrees). It must be a medieval longsword with a polished steel blade and an ornate golden crossguard. Maintain a clean cartoon style with thick black outlines and vibrant colors, matching the visual style of image 1. Top-down perspective, transparent background, professional game asset.",
+    "description": "An ornate medieval longsword with a golden crossguard, oriented diagonally for top-down combat.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1000,
+      932
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_rapier": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_rapier_8283bc76-a378-45e0-878d-36875b6edad0.webp",
+    "type": "image",
+    "prompt": "Generate a Renaissance rapier weapon with an ornate golden hilt and a slender steel blade. The weapon must have a fixed diagonal orientation: the handle is at the bottom-left and the blade tip points toward the top-right at a 45-degree angle. Use a clean cartoon style with thick dark outlines and vibrant colors. Match the perspective and diagonal layout of image 1 while maintaining the design details of image 2. Transparent background, high resolution, top-down game asset.",
+    "description": "An elegant Renaissance rapier with an ornate golden hilt, oriented diagonally for top-down gameplay.",
+    "subtype": "object",
+    "aspect_ratio": [
+      780,
+      1130
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_sawblade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_sawblade_cfc88d77-9a31-48f0-82e8-7fd4d094d9dc.webp",
+    "type": "image",
+    "prompt": "Redesign the saw blade weapon to have a diagonal orientation identical to image 2. The handle should be at the bottom-left and the circular saw blade at the top-right, angled at approximately 45 degrees. Maintain a clean cartoon style with thick outlines, consistent with the industrial aesthetic of image 1. Ensure the asset is a standalone object on a transparent background with a portrait-oriented composition.",
+    "description": "An industrial saw blade weapon angled diagonally for a top-down .io game.",
+    "subtype": "object",
+    "aspect_ratio": [
+      696,
+      652
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_energy_blade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_energy_blade_2f2f0c89-228f-4007-8786-1cef193314c4.webp",
+    "type": "image",
+    "prompt": "Redesign the energy blade to match the exact diagonal orientation of image 1, with the handle at the bottom-left and the glowing cyan blade pointing toward the top-right at a 45-degree angle. Maintain the futuristic glowing cyan energy effect, clean cartoon style, thick bold outlines, and high-quality digital art look. Ensure a transparent background and top-down perspective suitable for an .io game weapon.",
+    "description": "A futuristic glowing cyan energy blade tilted at a 45-degree angle for a top-down .io game.",
+    "subtype": "object",
+    "aspect_ratio": [
+      911,
+      667
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "xp_dot": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/xp_dot_87638f81-febd-44af-9159-2ead68c17a39.webp",
+    "type": "image",
+    "prompt": "Generate a small, simple glowing orb representing a collectible. Bright yellow and gold color with a radial gradient and soft outer glow. Clean, minimalist, highly visible against green, transparent background.",
+    "description": "Small glowing yellow XP orb.",
+    "subtype": "object",
+    "aspect_ratio": [
+      458,
+      456
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_tribal": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_tribal_e20012b8-e7ec-4295-b698-1683c5f08298.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular tribal warrior character from a strict top-down view (directly above). The character should be a round chibi-style figure. Design features include primitive tribal decorations like a bone necklace, vibrant face paint with war markings, and a feathered headband. The character has tanned/dark skin. The art style must perfectly match the clean, vibrant, vector-like .io game aesthetic of character_caveman. High resolution, professional quality, transparent background.",
+    "description": "A cute, circular tribal warrior character in a top-down .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      914,
+      944
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_bone_spear": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_bone_spear_86c91b17-852c-4344-a600-881c91041480.webp",
+    "type": "image",
+    "prompt": "Generate a primitive bone-tipped spear for a top-down .io game. The spear is oriented at a 45-degree diagonal angle. It features a dark wooden shaft and a sharp animal bone tip lashed with visible cord. Clean cartoon style, vibrant colors, professional game-ready asset with a transparent background. Match the visual aesthetic and line weight of weapon_club.",
+    "description": "A primitive bone-tipped spear weapon for the tribal warrior, oriented diagonally for top-down combat.",
+    "subtype": "object",
+    "aspect_ratio": [
+      909,
+      1012
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_egyptian": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_egyptian_e38b8fa1-e719-4349-8195-ab7e9d40293d.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Ancient Egyptian warrior character in a strict top-down .io game style. The character should be a round chibi figure viewed from directly above. Features include a golden pharaoh-style nemes headdress, and gold and blue armor. Include kohl-lined eyes. Transparent background, vibrant gold and blue colors, clean vector-like cartoon style. Ensure style consistency with the circular body shape of character_bronze.",
+    "description": "A cute, circular Egyptian warrior character for a top-down .io game, featuring a golden headdress.",
+    "subtype": "character",
+    "aspect_ratio": [
+      892,
+      841
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_khopesh": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_khopesh_6b9c2224-3562-4928-b404-e03a30fb0280.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of an Egyptian khopesh sickle-sword, oriented diagonally at a 45-degree angle. The blade features a distinctive bronze and gold curved hook shape with Egyptian decorative engravings on the hilt. Clean, polished cartoon game asset style, vibrant colors, high resolution, transparent background. Designed to match the aesthetic of weapon_bronze_sword and character_egyptian.",
+    "description": "An Egyptian khopesh sickle-sword for top-down combat, matching the Egyptian warrior theme.",
+    "subtype": "object",
+    "aspect_ratio": [
+      796,
+      1213
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_spartan": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_spartan_1961620f-d8b4-43a7-a96c-0ff847334c30.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Spartan warrior character in a strict top-down .io game style. The character should be viewed from directly above as a round chibi figure. Featured elements: a distinctive red-plumed Corinthian helmet, bronze chest armor, and a red cape visible from the top view. High resolution, professional quality, bold red and bronze colors, clean lines, transparent background. Maintain stylistic consistency with image 1.",
+    "description": "A cute circular Spartan warrior character in a top-down chibi .io style with a red-plumed helmet.",
+    "subtype": "character",
+    "aspect_ratio": [
+      771,
+      737
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_spartan_spear": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_spartan_spear_bf0d5290-dde1-4fca-857e-f0d547c98c5b.webp",
+    "type": "image",
+    "prompt": "Generate a Greek Spartan dory spear weapon viewed from a strict top-down perspective, oriented diagonally at a 45-degree angle. The spear features a long dark wooden shaft, a sharp leaf-shaped iron spearhead, and a bronze butt-spike at the opposite end. Clean, polished cartoon style consistent with a .io game, vibrant colors, high resolution, professional quality, transparent background.",
+    "description": "A Spartan dory spear weapon for the spartan character, viewed from a top-down perspective.",
+    "subtype": "object",
+    "aspect_ratio": [
+      937,
+      979
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_roman": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_roman_80cd98bf-a3e7-40f2-aeb2-0061e250ac12.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Roman legionary warrior character in a strict top-down .io game style. The character is viewed from directly above as a round chibi figure. They wear a Roman galea helmet with a prominent red crest, silver lorica segmentata (segmented armor), and hold a rectangular red scutum shield visible from the top. High contrast red, gold, and silver colors. Clean vector-like cartoon style, transparent background, high resolution, detailed, matching the circular aesthetic of character_iron.",
+    "description": "A cute circular Roman legionary character in a top-down .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      630,
+      976
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_gladius": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_gladius_b752f9a3-bd9f-4930-be7d-92f2bdf30303.webp",
+    "type": "image",
+    "prompt": "Mirror and flip the Roman gladius short sword from image 1 horizontally. The blade should now point towards the upper right at a 45-degree angle, matching the orientation of weapons like the longsword and katana. Maintain the clean, cartoon .io game style with the same lighting and steel texture. Transparent background.",
+    "description": "A Roman gladius short sword weapon flipped horizontally to match the game's standard weapon orientation.",
+    "subtype": "object",
+    "aspect_ratio": [
+      935,
+      926
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_viking": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_viking_e3d0fa5a-b81e-48bb-bd35-07b120e9c351.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Viking warrior character in a strict top-down view for an .io game. The character should be a round chibi figure viewed from directly above. Features include a round iron helmet, fur-lined armor, and a long braided beard visible from the top-down perspective. Include a round wooden shield with an iron boss. Use a color palette of gray, brown, and dark blue. Clean, polished game-ready asset with a transparent background, matching the art style of character_medieval.",
+    "description": "A circular Viking warrior chibi character for a top-down .io game.",
+    "subtype": "character",
+    "aspect_ratio": [
+      679,
+      810
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_viking_axe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_viking_axe_4f5608ed-39e6-453b-86ce-a6e34a733d8a.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a Viking battle axe (Dane axe) for a .io game. The axe is oriented diagonally at a 45-degree angle. It features a long wooden haft with leather grip wrapping and a large, crescent-shaped iron axe head with a slightly weathered, brutal appearance. High-quality cartoon game asset style, clean outlines, vibrant colors, transparent background. Matches the art style of weapon_longsword.",
+    "description": "A Viking battle axe weapon for the top-down Viking character, oriented diagonally.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1001,
+      965
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_crusader": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_crusader_0769aa52-c8b0-4349-93f0-72359f3aa2ef.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view, circular chibi Crusader knight character for an .io game. The character should have a perfectly round silhouette, matching the style of image 1. Feature a large silver full-face helmet with a distinct red cross on the visor, with large cute cartoon eyes visible through the slot. The helmet and head should fill 80% of the canvas. Include a small hint of a white surcoat with a red cross at the very bottom. No body, no legs, no feet. Thick black cartoon outlines, clean vector-like style, high resolution, transparent background.",
+    "description": "A cute, circular Crusader knight character in a top-down chibi .io game style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      706,
+      831
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_flail": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_flail_cd97b297-b894-4a41-88c5-7b2d2b2285ec.webp",
+    "type": "image",
+    "prompt": "Generate a medieval flail weapon for a top-down .io game, viewed from a strict top-down perspective and oriented diagonally at a 45-degree angle. The weapon consists of a sturdy wooden handle connected by a short, dynamic iron chain to a heavy spiked iron ball (morning star). Use a clean, polished cartoon style with vibrant but dark iron and wood colors. High resolution, professional quality, game-ready sprite on a transparent background. Stylistic consistency with weapon_longsword and weapon_viking_axe.",
+    "description": "A medieval flail with a spiked ball and chain for a top-down .io game.",
+    "subtype": "object",
+    "aspect_ratio": [
+      967,
+      930
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_samurai": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_samurai_5a51ddfc-992d-4f7d-afb1-89b16cda2aaf.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular samurai warrior character for a top-down .io game. View from directly above (strict top-down perspective) as a round chibi figure. The character wears dark red and black lacquered samurai yoroi armor with gold trim and a kabuto helmet featuring golden decorative horns. Maintain a clean, minimalist cartoon aesthetic with vibrant colors, consistent with the style of character_medieval. Transparent background, high resolution, game-ready sprite.",
+    "description": "A cute, circular samurai warrior character in a top-down chibi style for an .io game.",
+    "subtype": "character",
+    "aspect_ratio": [
+      831,
+      807
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_katana": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_katana_448a05e5-0b5e-496d-ae7f-b7a6b2bbb0b9.webp",
+    "type": "image",
+    "prompt": "Generate a Japanese katana sword weapon viewed from a strict top-down perspective, oriented diagonally at a 45-degree angle. The design features an elegant curved single-edged steel blade with a visible hamon temper line, a circular golden tsuba handguard, and a hilt wrapped in dark blue silk. Clean, polished cartoon style consistent with a .io game aesthetic. Transparent background, high resolution, game-ready sprite.",
+    "description": "A Japanese katana sword weapon for the Samurai character, oriented diagonally for top-down gameplay.",
+    "subtype": "object",
+    "aspect_ratio": [
+      913,
+      949
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_pirate": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_pirate_3aec1c39-2f3c-4b28-a5fe-234794fec465.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular top-down chibi pirate captain character for an .io game. The character should have a large round head filling most of the frame, styled exactly like character_viking. Features include a large black tricorn hat with gold trim and a skull-and-crossbones emblem, a red bandana underneath, a black eye patch over one eye, and one large expressive cartoon eye. Thick black outlines, vibrant colors, and a clean vector-like art style. Front-facing, top-down view, transparent background, no body or limbs visible.",
+    "description": "A circular pirate captain hero in a chibi .io game style, viewed from a top-down perspective.",
+    "subtype": "character",
+    "aspect_ratio": [
+      854,
+      993
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_cutlass": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_cutlass_509530a0-3dea-4203-ac74-e4f1d075b299.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a pirate cutlass sword, oriented diagonally at a 45-degree angle. The weapon features a slightly curved, wide single-edged silver blade and a polished brass basket-hilt hand guard. Use a clean, vibrant cartoon style suitable for a .io game, matching the aesthetic of weapon_rapier. High resolution, detailed textures, transparent background, game-ready sprite.",
+    "description": "A pirate cutlass sword weapon with a brass basket-hilt for a top-down .io game.",
+    "subtype": "object",
+    "aspect_ratio": [
+      786,
+      1177
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_colonial": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_colonial_1d2d3f41-63d2-4cb5-b0f7-302488506ec6.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Colonial-era soldier character in a strict top-down .io game style. The character should be a round chibi figure viewed from directly above. They wear a dark blue military tricorn hat and a uniform coat with red accents and white crossbelts. Design it as a clean game-ready sprite with vibrant colors and bold outlines. Style should match character_renaissance. High resolution, detailed, professional quality, transparent background.",
+    "description": "A circular Colonial-era soldier character for a top-down .io game.",
+    "subtype": "character",
+    "aspect_ratio": [
+      685,
+      769
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_bayonet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_bayonet_e72774fd-418b-41b8-af20-a7d8baa45b63.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a colonial-era musket with a fixed steel bayonet, oriented diagonally at a 45-degree angle. The weapon features a long brown wooden stock, a silver steel barrel, and a sharp triangular bayonet at the tip with brass fittings. Clean, polished cartoon style consistent with an .io game aesthetic. High resolution, detailed, transparent background, game-ready sprite.",
+    "description": "A top-down colonial musket with an attached steel bayonet, oriented diagonally for a .io game.",
+    "subtype": "object",
+    "aspect_ratio": [
+      946,
+      962
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_steampunk": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_steampunk_26881768-7f0d-4ced-bfe7-8d7dfe86a364.webp",
+    "type": "image",
+    "prompt": "Generate a high-quality, strict top-down view of a cute circular chibi Steampunk warrior character. The character is a perfect round shape for a .io game, viewed from directly above. They wear a top hat adorned with intricate brass gears, large bronze goggles, and a brown leather coat with copper pipes and mechanical attachments visible from the top. Victorian steampunk aesthetic, vibrant bronze and leather colors, clean polished game-ready asset, transparent background. Match the circular art style of character_industrial.",
+    "description": "A cute, circular Steampunk warrior character in a top-down chibi .io style with brass gear details.",
+    "subtype": "character",
+    "aspect_ratio": [
+      832,
+      1098
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_gear_blade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_gear_blade_9edb5f3b-b8d0-4ae6-9a13-b3d197dcf3ad.webp",
+    "type": "image",
+    "prompt": "Generate a steampunk gear-blade weapon viewed from a strict top-down perspective, oriented diagonally at a 45-degree angle. The weapon is a mechanical sword with integrated spinning gears, crafted from brass and copper with small steam pipes along the hilt. A large circular gear serves as the crossguard. Clean, polished cartoon style, vibrant metallic colors, high-resolution, game-ready asset, transparent background.",
+    "description": "A steampunk-themed gear-blade weapon for a top-down .io game character.",
+    "subtype": "object",
+    "aspect_ratio": [
+      910,
+      961
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_worldwar": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_worldwar_da7d3aa7-13bb-4375-a8cd-84955cf8210c.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular World War era soldier character in a strict top-down .io game style. The character is viewed from directly above as a round chibi figure, matching the style of character_industrial. They wear an olive drab doughboy/brodie steel helmet, military webbing with pouches, and a uniform in olive green and khaki colors. Clean, polished game-ready sprite, transparent background, high resolution, detailed top-down illustration.",
+    "description": "A World War era soldier designed as a circular top-down chibi hero for a .io game.",
+    "subtype": "character",
+    "aspect_ratio": [
+      832,
+      1067
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_trench_knife": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_trench_knife_fd741968-2228-4d17-8797-5526a3d2fec6.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a World War era trench knife, oriented diagonally at a 45-degree angle. The design features a sharp, dark steel double-edged blade and a distinctive brass knuckle-duster handle guard. Clean, stylized cartoon .io game style, high resolution, detailed metal textures, transparent background, game-ready sprite.",
+    "description": "A World War I style trench knife with a knuckle-duster handle for top-down combat.",
+    "subtype": "object",
+    "aspect_ratio": [
+      827,
+      906
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_modern": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_modern_40115f3f-9ee1-425d-89cd-7cc08a11f150.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Modern special forces soldier character in a strict top-down .io game style. The character is viewed from directly above as a round chibi figure. They wear a matte black tactical helmet with night vision goggles (flipped up), a plate carrier vest with tactical pouches, and dark gray tactical gear. Small green accents on the gear. Clean vector art style, thick outlines, vibrant but tactical colors, transparent background, high resolution, professional game asset. Match the circular body shape and art style of character_industrial.",
+    "description": "A cute circular modern special forces soldier for a top-down .io game",
+    "subtype": "character",
+    "aspect_ratio": [
+      786,
+      1071
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_tactical_blade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_tactical_blade_65e3fb8a-06ca-43c3-b5dc-a12675d47ab2.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a modern tactical combat knife, oriented diagonally at a 45-degree angle. The design features a black tanto-style blade with serrations near the handle, a rubberized textured grip, and a finger guard. Sleek and deadly modern military aesthetic using black and dark gray colors. Simple clean cartoon style, high-quality game asset, transparent background, suitable for a top-down .io game. Match the style of weapon_energy_blade.",
+    "description": "A modern tactical combat knife for a special forces character, viewed from a top-down perspective.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1134,
+      829
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_cyber": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_cyber_9d64c6f5-835d-4228-89d5-aa57a4ecfa48.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular cyberpunk warrior character in a strict top-down view (directly from above) for a .io game. The character is a round chibi figure with visible metallic chrome armor plates, dark leather clothing, and glowing neon pink and purple circuits on the skin. One eye is a glowing metallic cyber-eye. High-contrast dark aesthetic with vibrant neon LED highlights. Professional game asset, clean lines, vibrant colors, transparent background, matching the style of character_futuristic but more gritty and punk.",
+    "description": "A cute circular cyberpunk warrior for a top-down .io game with neon accents and cybernetic parts.",
+    "subtype": "character",
+    "aspect_ratio": [
+      915,
+      982
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_plasma_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_plasma_sword_2e17158b-b59d-4302-9eb8-aab346d2aeec.webp",
+    "type": "image",
+    "prompt": "Generate a high-tech plasma sword weapon for a top-down .io game. The weapon is viewed from a strict top-down perspective, oriented diagonally at a 45-degree angle. The blade consists of glowing pink and magenta contained plasma with a bright white core. The hilt is dark chrome with glowing neon circuit patterns. Clean cartoon style, vibrant colors, game-ready sprite, transparent background, matching the futuristic aesthetic of character_cyber.",
+    "description": "A futuristic plasma sword weapon for a cyberpunk character, oriented for top-down gameplay.",
+    "subtype": "object",
+    "aspect_ratio": [
+      887,
+      903
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_quantum": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_quantum_9326e990-8db1-4a11-bf59-800e23c68632.webp",
+    "type": "image",
+    "prompt": "Generate a circular top-down .io game character of a futuristic quantum warrior. The character is a large, perfectly round sphere seen from above, matching the silhouette and style of character_viking. Features a sleek, rounded white and grey metallic helmet with a glowing cyan visor, neon accent lines, and two glowing white dots for eyes. Include a hint of white armor shoulder pads at the very bottom edge of the circle. No legs, no feet, no body below shoulders. Thick black cartoon outlines, clean vector-like style, vibrant colors, transparent background, high resolution.",
+    "description": "A futuristic quantum warrior designed as a circular top-down chibi hero for an .io game, matching the existing character style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      843,
+      804
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_quantum_blade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_quantum_blade_3b7c73da-ad8a-4860-8ce7-798d7cf1d5d7.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a quantum energy blade weapon, oriented diagonally at a 45-degree angle. The blade should look ethereal and exist in multiple states simultaneously, featuring semi-transparent overlapping silhouettes in white and electric blue with glowing quantum particles floating around it. The hilt is sleek, minimalist chrome. Clean cartoon vector style, vibrant colors, high contrast, transparent background, suitable for a mobile .io game sprite. Match the aesthetic of character_quantum.",
+    "description": "A futuristic quantum energy blade with phase-shifting effects for a top-down .io game.",
+    "subtype": "object",
+    "aspect_ratio": [
+      794,
+      1070
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "character_cosmic": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/character_cosmic_2690406d-cc6f-4837-a560-7fa001edf109.webp",
+    "type": "image",
+    "prompt": "Generate a cute, circular Cosmic/Godlike warrior character in a strict top-down .io game style. The character is viewed from directly above as a round chibi figure. The body is rendered with a deep space nebula texture containing stars and galaxies in dark purple and black. The character wears minimal, elegant golden cosmic armor and features a radiant halo of light. High-quality game asset, vibrant deep purple and gold colors, transparent background, stylized cartoon look consistent with existing .io game heroes.",
+    "description": "A godlike cosmic warrior character as a circular top-down chibi hero for an .io game.",
+    "subtype": "character",
+    "aspect_ratio": [
+      781,
+      886
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "weapon_star_scythe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/weapon_star_scythe_adc01050-49e0-4d5f-8fb6-69a4b078dc1f.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a cosmic star scythe for a .io game, oriented diagonally at a 45-degree angle. The enormous curved blade is made of solidified starlight, featuring swirling galaxies and nebulae inside. The handle is dark void-black with glowing golden runes. Use a clean, vibrant cartoon style consistent with top-down chibi game assets. Colors: deep purple, gold, and white starlight. Transparent background, high resolution, professional quality.",
+    "description": "An ultimate cosmic scythe weapon with galaxy patterns, viewed from a top-down perspective.",
+    "subtype": "object",
+    "aspect_ratio": [
+      793,
+      976
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "kill_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/kill_sound_7fb9e023-df96-4c3b-a553-412e00c6a21d.mp3",
+    "type": "audio",
+    "prompt": "High-quality, satisfying kill confirmation sound effect for an arcade combat game. Features a sharp, punchy mid-bass impact followed immediately by a quick, bright ascending synth tone and a very brief, subtle 'hah' choir vocal shout. Reward-driven audio design similar to modern shooters but with a clean, electronic .io game aesthetic. One-shot, sharp decay, no background noise, 0.5 seconds of total audible content.",
+    "description": "A rewarding and punchy kill confirmation sound with a triumphant arcade sting.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.08,
+    "loop": false,
+    "animation": null
+  },
+  "respawn_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/respawn_sound_98556f2f-a8aa-45cf-b7dc-1bd5616d5b37.mp3",
+    "type": "audio",
+    "prompt": "A quick sci-fi materialization sound effect for a fresh respawn. Features a brief reverse-reverb whoosh of energy coalescing, culminating in a bright, clean digital 'pop' of existence. Energizing, hopeful, and forward-looking tone. High-quality, one-shot sound with a shimmering tail, similar to a teleport-in effect in a modern arena game. Short and punchy.",
+    "description": "Energetic and hopeful whooshing materialization sound for player respawn.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "animation": null
+  },
+  "low_health_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/low_health_sound_6e64bbe0-d2fb-4d9a-8060-38e9ff6da948.mp3",
+    "type": "audio",
+    "prompt": "Deep, ominous heartbeat pulse 'thump-thump' sound effect. Subtle metallic alarm undertone with a low-frequency resonance. Designed for a combat .io game to signal low health. Tense and urgent but non-obtrusive for repeated play. Modern cinematic style, clean bass impact, slight mechanical hum, 120 BPM rhythm for the pulse.",
+    "description": "Tense low-health warning heartbeat pulse with a subtle alarm undertone.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "animation": null
+  },
+  "background_music": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/background_music_7a8eabb0-0b9b-45f8-8cf7-1b9a72db354f.mp3",
+    "type": "audio",
+    "prompt": "Joyful and upbeat funky-ambient soundtrack for a top-down evolution game called Evo.io. Style: Cheerful, energetic, and adventurous with a funky groove. Instruments: Warm bouncy bass lines, light synth melodies, playful marimba-like tones, and soft woodwinds. Rhythm: Moderate-upbeat tempo (115 BPM) with crisp, organic percussion. Mood: Uplifting, catchy, and fun, evoking an explorer's journey through history. No cyberpunk, no industrial, no heavy electronic sounds. Seamless loop, rich dynamic arrangement, instrumental only.",
+    "description": "A joyful, funky-ambient background loop for a top-down evolution arena game, featuring playful textures and an uplifting groove.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60.02938775510204,
+    "loop": true,
+    "animation": null
+  },
+  "collect_xp_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/collect_xp_sound_631265c7-39a3-4250-a362-d6060d6b9f9a.mp3",
+    "type": "audio",
+    "prompt": "A quick, bright, high-pitched XP orb collection sound effect for a .io game. Features a clean bubble 'pop' combined with a soft, ascending digital chime. Crisp and rewarding but subtle to prevent audio fatigue during frequent triggers. Similar to a modern, softer version of a Mario coin sound. Clean high-frequency transients, no low-end clutter, short decay.",
+    "description": "Short, satisfying 'pop-ding' sound for collecting XP orbs, designed for high-frequency playback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.96,
+    "loop": false,
+    "animation": null
+  },
+  "attack_swing_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/attack_swing_sound_47776ac4-d158-4d04-bc72-187d57717ffb.mp3",
+    "type": "audio",
+    "prompt": "Powerful weapon swing whoosh sound effect for a combat .io game. A fast, aggressive swoosh with weight, like a heavy blade or axe cutting through air. Starts with a sharp, punchy attack and fades quickly into a brief wind trail. Subtle high-frequency metallic ring layered with a deep mid-range air displacement. Visceral, satisfying, and designed for frequent use in a top-down arena game. High-quality, clean recording, no background noise.",
+    "description": "A heavy, aggressive weapon swing with a metallic ring for visceral combat feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.74,
+    "loop": false,
+    "animation": null
+  },
+  "hit_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hit_sound_c07e645e-4be7-4cd9-80f7-5016668e4f7b.mp3",
+    "type": "audio",
+    "prompt": "A visceral and meaty weapon impact sound effect for a combat game. Features a sharp, punchy bass thud, a slight organic crunch, and a very brief high-frequency metallic ring. Designed to feel rewarding and satisfying upon hit. Similar to high-quality mobile brawler combat sounds. Clean, fast attack with a tight decay, no background noise, suitable for frequent repetition in a busy arena environment.",
+    "description": "Meaty weapon impact 'thwack' for combat feedback, featuring a bass thud and metallic ring.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.74,
+    "loop": false,
+    "animation": null
+  },
+  "evolution_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/evolution_sound_e22e80c6-8a3a-4b77-ae2d-9f3c76a3a688.mp3",
+    "type": "audio",
+    "prompt": "An epic, celebratory evolution sound effect for a level-up moment. It begins with a bright magical shimmer and a sparkling chime, quickly building into a powerful rising orchestral brass chord that resolves in a satisfying, resonant 'power-up complete' sting. The sound should feel rewarding and high-stakes, blending fantasy RPG level-up vibes with a modern .io game transformation sequence. Clean, punchy, and triumphant with a shimmer reverb tail.",
+    "description": "Epic and triumphant ascending fanfare for player evolution through historical eras.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.42,
+    "loop": false,
+    "animation": null
+  },
+  "death_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/death_sound_17b29707-83a2-41c7-baac-9372a34d176a.mp3",
+    "type": "audio",
+    "prompt": "Dramatic and heavy destruction sound effect for a mobile .io combat game. A powerful combination of a deep bass boom, sharp glass shattering, and a rapid descending pitch shifter effect that conveys a final defeat. The sound should be impactful and 'crunchy' like a robot or vehicle exploding, with a short reverb tail to provide depth. It should feel like a significant game-over event—dramatic and slightly arcade-like, conveying 'oh no!' without being overly somber. Clean, high-quality, one-shot sound.",
+    "description": "Dramatic destruction and defeat sound effect for when a player is eliminated.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.53,
+    "loop": false,
+    "animation": null
+  }
+}

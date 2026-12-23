@@ -1,0 +1,26 @@
+# Shadowcast
+
+- **平台**: Loopit (loopit.me / loopit.com.cn)
+- **榜单排名**: #8
+- **创作者**: 未知
+- **分类/标签**: 未标注
+- **体验链接**: https://loopit.me/play/game/shadowcast
+
+## 玩法简介
+
+（平台未提供文字简介，请结合入口链接与本地完整包分析）
+
+## 热度指标
+
+- 暂无公开数值指标
+
+## 远端轻量清单文件
+
+- `assets_manifest.json`
+- `meta.json`
+
+## 本地完整道具/源码包（仅存本地，已加入 `.gitignore`）
+
+- **本地目录**：`bundle/`
+- **已下载素材数**：`3`（失败 `0`）
+- **本地包体积**：`0.71 MB`

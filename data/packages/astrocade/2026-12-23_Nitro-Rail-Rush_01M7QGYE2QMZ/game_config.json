@@ -1,0 +1,196 @@
+{
+  "world": {
+    "radius": 270,
+    "width": 570,
+    "length": 480
+  },
+  "character": {
+    "color": "#2f80ed",
+    "size": 8.5,
+    "startX": 0,
+    "startZ": 204,
+    "gender": "boy"
+  },
+  "camera": {
+    "distance": 60,
+    "height": 34,
+    "smoothness": 0.1
+  },
+  "movement": {
+    "speed": 50
+  },
+  "visual": {
+    "legoGreen": "#2cb82c",
+    "studGreen": "#38cc38",
+    "trimGreen": "#1e781e",
+    "railColor": "#b8c0c8",
+    "pillarColor": "#7a848e",
+    "skyTop": "#2b7ec4",
+    "skyBottom": "#6eaadc",
+    "waterColor": "#1d6ea8",
+    "waterDeep": "#0a3460",
+    "slideTileLight": "#c9935d",
+    "slideTileDark": "#6b3f25",
+    "slidePanelBrown": "#70442b"
+  },
+  "water": {
+    "waveEnabled": false,
+    "waveHeight": 2.8,
+    "waveMinGap": 6,
+    "waveMaxGap": 15,
+    "waveVolume": 0.6
+  },
+  "npc": {
+    "enabled": true,
+    "speed": 26
+  },
+  "bench": {
+    "angle": 0,
+    "z": -40,
+    "x": 0
+  },
+  "cart": {
+    "enabled": true,
+    "trail": 16,
+    "woodColor": "#ba8456",
+    "metalColor": "#26282d",
+    "seatColor": "#9a663e",
+    "rimColor": "#cca072",
+    "ironColor": "#3a3f46",
+    "model": "ufo"
+  },
+  "dock": {
+    "x": 0,
+    "gateWidth": 46,
+    "highlightRadius": 14,
+    "boatEnabled": true
+  },
+  "slide": {
+    "enabled": true,
+    "angle": 34,
+    "length": 1600,
+    "panelWidth": 46,
+    "panelHeight": 3,
+    "rideSpeed": 60,
+    "slideSpeed": 700,
+    "endless": true,
+    "summitKm": 10
+  },
+  "shop": {
+    "enabled": true,
+    "brickColor": "#c4502f",
+    "roofColor": "#1f6fd1",
+    "highlightRadius": 12,
+    "x": -105,
+    "z": 6.9,
+    "rotation": 90
+  },
+  "meter": {
+    "x": 8,
+    "y": 476,
+    "scale": 0.8
+  },
+  "economy": {
+    "startCoins": 0,
+    "skinPrice": 250
+  },
+  "earnPanel": {
+    "y": 652,
+    "scale": 1,
+    "x": 256
+  },
+  "hud": {
+    "coin": {
+      "x": 520,
+      "scale": 0.75,
+      "y": -4
+    },
+    "settings": {
+      "scale": 0.85,
+      "y": -12,
+      "x": -6
+    },
+    "pets": {
+      "x": 609,
+      "y": 326,
+      "scale": 0.8,
+      "text": "PETS",
+      "color": "#ff9ae4"
+    },
+    "trophy": {
+      "x": 520,
+      "y": 70,
+      "scale": 0.75
+    },
+    "jump": {
+      "x": 562,
+      "y": 1104,
+      "scale": 1
+    },
+    "sit": {
+      "x": 576,
+      "y": 972,
+      "scale": 1
+    },
+    "slide": {
+      "x": 547,
+      "y": 920,
+      "scale": 1.05,
+      "text": "SLIDE",
+      "color": "#ffd23f"
+    },
+    "rebirth": {
+      "text": "REBIRTH",
+      "x": -16,
+      "y": 237,
+      "scale": 0.75,
+      "color": "#ff8a1a",
+      "iconSize": 52
+    },
+    "multi": {
+      "x": 528,
+      "y": 139,
+      "scale": 0.9
+    },
+    "skins": {
+      "x": 606,
+      "y": 208,
+      "scale": 0.8,
+      "text": "SKINS",
+      "color": "#38a9f4"
+    },
+    "gift": {
+      "x": 558,
+      "y": 518,
+      "scale": 0.75
+    },
+    "dailySoon": {
+      "x": 609,
+      "y": 421,
+      "scale": 0.8,
+      "text": "DAILY REWARDS",
+      "color": "#ffe066"
+    }
+  },
+  "eggShop": {
+    "enabled": true,
+    "x": 105,
+    "z": 6.9,
+    "rotation": 270,
+    "highlightRadius": 12,
+    "roofColor": "#b04ae0",
+    "commonPrice": 400,
+    "rarePrice": 2000,
+    "legendaryPrice": 8000
+  },
+  "leaderboard": {
+    "enabled": true,
+    "x": -105,
+    "z": -75,
+    "rotation": 90
+  },
+  "guide": {
+    "enabled": true,
+    "color": "#ffe14d"
+  }
+}

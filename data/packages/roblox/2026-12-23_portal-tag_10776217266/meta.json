@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10776217266",
+  "title": "portal tag",
+  "url": "https://www.roblox.com/games/106379752368282",
+  "rank": 7,
+  "creator": "USHER OF A NEW ERA STUDIOS",
+  "category": "All",
+  "description": "tag people using portals",
+  "metrics": {
+    "playing": 14902,
+    "visits": 15861652,
+    "favorites": 47194,
+    "up_votes": 10485,
+    "down_votes": 6113,
+    "like_ratio_pct": 63.2
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

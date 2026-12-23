@@ -1,0 +1,31 @@
+{
+  "loading_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c4ff71d36bae4168b7557c6cab17e813.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-supplied GYM LOVER artwork used as the loading screen background.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gym_music": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/539b748c0ed7432b958e2b84dec096a9.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Upbeat electro-funk workout background music loop.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/539b748c0ed7432b958e2b84dec096a9.ogg",
+    "animation": null
+  }
+}

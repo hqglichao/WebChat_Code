@@ -1,0 +1,562 @@
+{
+  "ic_gem": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939826461_01M7NC0C8XWHVFFWFF7E4YVY4F.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      101
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_quest": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939831923_01M7NC0HKKGQBSJQSQJ1N4QK7M.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      101,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_pass": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939829770_01M7NC0FGASVTND3H189VWVVB0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      88
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_calendar": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939784567_01M7NBZ3BQ54D9HJE89Q2JKS5Y.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      107,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_chest": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939785268_01M7NBZ41MW1Q080YHE7HC0XZK.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      99,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_sun": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939900362_01M7NC2MEAJJN3WXPSXV1HFFK6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      108
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_paw": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939831237_01M7NC0GY57PYZKBW1R3TCVSAQ.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      111
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_gift": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939827205_01M7NC0D051MAC3QAF7612F2NN.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      100,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_swords": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794940797911_01M7NCY0YQNYT2N78Z57BHEHZC.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      110,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_wheel": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939907205_01M7NC2V45E69JYMMA8FZ4YVW2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      99,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_rebirth": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939832651_01M7NC0JABXSZFMA132W6EYBMJ.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      109,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_sparkle": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939897742_01M7NC2HWEVV38VMMTP1D634CR.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      109,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_bolt": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939783890_01M7NBZ2PJK6ZN2MDDH95BKKD8.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      78,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_trash": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939902723_01M7NC2PR31F7091MFBJNKMCVX.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      89,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_star": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939899219_01M7NC2KAK7FSVNGF21FXSYAP6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      108
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_lock": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939828596_01M7NC0EBMDRZ32G8PRB89J2YB.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      80,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_timer": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939902061_01M7NC2P3D59JDNET9A96981S5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      97,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_bag": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939783110_01M7NBZ1Y696D9PJ7ZVV8009NH.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      107,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_crown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939787595_01M7NBZ6ABBE2FX51AJWBT4YSZ.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      90
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_trophy": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939903553_01M7NC2QJ1HNY2745RZ3GMF0YK.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      103,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_home": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939827905_01M7NC0DP1QJ4MBGQCEA6G2WBF.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      100
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_egg": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939825635_01M7NC0BF30FX33HN7864WWR6V.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      90,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_spin": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939898520_01M7NC2JMR8MTKYZKCTFXPEZZ1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      108
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_ring": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939833329_01M7NC0JZH87448XB57GVDYVJ1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      110,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_sword": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794940797063_01M7NCY0478PKGNXXCX2SY6F3Q.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      105,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_shoe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939896971_01M7NC2H4BQG2255WMTHVSBF79.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      112,
+      70
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_clover": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939786602_01M7NBZ5BAV7W67GPK7RRKCXA6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      97,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_robot": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939835163_01M7NC0MRVT3M5PB575KNCQ799.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      110,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_up": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939906503_01M7NC2TE7RADW3096NQYX880F.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      93,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ic_unlock": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939905359_01M7NC2SAFBWB5RS54F8NH0J4C.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      80,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "egg_0": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939776862_01M7NBYVTYP8VE8GTVF0554ZM7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      90,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "egg_1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939778928_01M7NBYXVG31AKGXDCHZKQMJWY.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      86,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "egg_2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939780729_01M7NBYZKSD40FK9G79JD5QXD1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      90,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "egg_3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939781503_01M7NBZ0BZ0VFA7MG31EZV6DNT.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      90,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "egg_4": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_107879502756371297318/1794939782323_01M7NBZ15KQ35GDHERQMZASC4J.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      90,
+      112
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

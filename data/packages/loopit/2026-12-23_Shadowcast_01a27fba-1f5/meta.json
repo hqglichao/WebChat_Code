@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a27fba-1f55-7c77-8c6d-955c93cfcb66",
+  "title": "Shadowcast",
+  "url": "https://loopit.me/play/game/shadowcast",
+  "rank": 8,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_Shadowcast_01a27fba-1f5/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 746606
+  },
+  "errors": []
+}

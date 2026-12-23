@@ -1,0 +1,400 @@
+{
+  "asphalt_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/asphalt_texture_8399b06a-8cad-44c4-9c37-9574fd7535fc.webp",
+    "type": "image",
+    "prompt": "Enhance the existing asphalt texture in image 1 by significantly increasing sharpness, micro-surface depth, and tactile detail of the grain and embedded fine stone pebbles. Add realistic surface variation including subtle tonal gradations and crisp granular bitumen texture. Maintain a strictly top-down flat orthographic view. The final result must be a high-resolution, perfectly seamless tileable texture that repeats in both horizontal and vertical directions without any visible seams or grid artifacts.",
+    "description": "A high-detail, seamless weathered asphalt texture for the circular platform surface.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/water_texture_6fdc1eda-d935-42c8-9665-f994f9015518.webp",
+    "type": "image",
+    "prompt": "Generate a fully tileable top-down ocean water surface texture, designed to repeat seamlessly in both horizontal and vertical directions. High-detail crisp turquoise and azure water with delicate sunlit caustics webs, gentle wave ripple facets, and crystalline liquid highlights. Orthographic top-down view, professional game-ready texture, no visible seams, no vignetting, consistent lighting and color across all edges.",
+    "description": "A seamless, top-down crystal-clear ocean water texture for environmental surfaces.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hair_strand_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/hair_strand_texture_92403e5e-63a0-4c89-856d-01e19c1de4fe.webp",
+    "type": "image",
+    "prompt": "Generate a perfectly seamless, tileable grayscale hair-strand texture. The image should feature fine, closely packed hair strands running vertically from top to bottom, with slight waves and irregular crossings. The style is clean, stylized game art suitable for a voxel aesthetic. The texture must be high-key and high-luminance (mostly 90% white), using only grayscale values with no color tint. Darkest strands should be no darker than 58% gray. Include subtle vertical sheen bands for highlights. No vignette, no shadows, no background, no face, filling the entire square frame edge-to-edge. Professional quality, clean lines, no noise.",
+    "description": "A seamless, high-key grayscale hair-strand texture for mapping onto 3D character hair models.",
+    "subtype": "other",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cart_wood_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cart_wood_texture_61178e50-d884-43fb-b7a5-d75c9e996ae0.webp",
+    "type": "image",
+    "prompt": "Generate a seamless, tileable stylized wooden plank texture for a toy cart box. The texture should feature warm honey-amber wood color with clean parallel planks, subtle wood grain lines, and gentle shading along plank seams. Achieve a smooth cartoon/toy style aesthetic, ensuring it is a high-quality, professional game asset that repeats perfectly in all directions without visible seams.",
+    "description": "A seamless stylized wooden plank texture for a toy cart box with a warm honey-amber color.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "jump_button_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/jump_button_icon_26ddbfa2-6bbe-4aeb-9f32-f7ff1510583d.webp",
+    "type": "image",
+    "prompt": "Generate a clean, flat cartoon-style game UI icon of a single bold upward-pointing chevron arrow glyph. The glyph should be pure white with a subtle, soft dark navy blue outline. Add two short, symmetrical curved motion 'hop' dashes flaring out at the bottom corners of the arrow base to suggest a bouncy jump. The style should match a blocky 3D mobile game aesthetic with chunky toy-brick style. Centered composition with 12% padding on all sides, crisp edges, no text, no watermark, no background, high resolution, professional quality UI element.",
+    "description": "A clean, white cartoon jump arrow glyph for the mobile HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      646,
+      731
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "rail_steel_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/rail_steel_texture_fbae6b02-1fb6-4d42-8716-6016f70a6375.webp",
+    "type": "image",
+    "prompt": "Generate a fully tileable, seamless texture of a weathered railway steel surface. The texture should be a dark gunmetal grey mixed with warm rust-brown oxide. High-detail brushed and rolled-steel streaks with grime running strictly VERTICALLY from top to bottom. Include subtle mill scale, small rust speckles, and faint vertical scratch lines. Stylized, clean, slightly cartoony realism suitable for a bright toy or Lego-style game. Top-down orthographic view, no perspective, no directional lighting, no shadows. No text, no logos, no bolts, no background, fills the entire square frame. The texture must repeat perfectly in both horizontal and vertical directions.",
+    "description": "A seamless, tileable weathered steel texture for 3D railway models with vertical grain and rust details.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "rail_ride_loop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/rail_ride_loop_463e147b-725a-4441-9e7b-a01e694db3d8.mp3",
+    "type": "audio",
+    "prompt": "Continuous, steady sound effect of small metal cart wheels rolling smoothly along steel railway rails. A consistent mid-low frequency metallic rumble with a subtle high-end steel ringing resonance and light mechanical vibration. No rhythmic joint clicks, no engine noise, no whistles, and no background music. Perfectly seamless loop with uniform intensity and texture, designed for real-time pitch and volume modulation in-game.",
+    "description": "A steady, seamless looping sound of metal wheels rolling on steel rails for a cart movement effect.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 6,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/rail_ride_loop_463e147b-725a-4441-9e7b-a01e694db3d8.ogg",
+    "animation": null
+  },
+  "chair_leather_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/chair_leather_texture_960f4c12-2a99-4a47-8d3b-b69f9639fafb.webp",
+    "type": "image",
+    "prompt": "Generate a seamless, tileable full-grain leather texture, flat top-down view filling the entire frame. The color is light cream and ivory, high-key, almost white. The texture features a fine natural pebbled grain, soft subtle creases, and tiny wrinkles with a gentle satin sheen. Even flat lighting, no shadows, no vignette, no stitching, no seams, no buttons, no text. Professional quality material texture that repeats seamlessly in both horizontal and vertical directions.",
+    "description": "A seamless, tileable cream-colored full-grain leather texture for 3D furniture upholstery.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "axle_steel_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/axle_steel_texture_0f1b4c6d-8deb-431e-9913-5a378ec7f16e.webp",
+    "type": "image",
+    "prompt": "Generate a seamless, tileable machined steel texture, flat straight-on view filling the entire square image. Style matches the weathered steel in rail_steel_texture but cleaner. Neutral mid-light grey brushed forged steel with fine parallel horizontal brushing grain, faint machining marks, tiny scratches, a subtle oily sheen and very slight darker grime specks. No heavy rust, no bolts, no text, no objects, no vignette, even flat lighting. Must tile perfectly in both horizontal and vertical directions for use as a 3D material.",
+    "description": "Seamless, tileable machined steel texture for 3D heavy-duty cart components.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "meter_trophy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/meter_trophy_ffed4e7d-b99b-46ad-94cd-40a42cf2b71b.webp",
+    "type": "image",
+    "prompt": "Transform the existing meter_trophy into a premium, polished toy-inspired HUD icon. Create a flat 2D front-view symmetrical gold trophy with two handles, a short stem, and a compact pedestal on a transparent background. Use rich layered warm gold and amber color bands with bright cream-gold highlights on the upper-left and bronze shadows on the lower-right. Include a clean dark navy bold outer contour and fine inner bevel lines. Replace the central star with a small, solid, raised-looking white-gold star medallion. The base should be a compact deep mahogany plinth with a slim gold inset plate. Maintain a crisp, polished vector-like game UI aesthetic, ensuring the silhouette is readable at small sizes (56x56). No 3D perspective, no text, no sparkles, and no background.",
+    "description": "A premium, polished toy-inspired 2D trophy HUD icon with rich gold tones and a white-gold star medallion.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1020,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "meter_stud_tile": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/meter_stud_tile_7d2ac6ea-0719-4956-8e80-a516e321c9ba.webp",
+    "type": "image",
+    "prompt": "Generate a seamless, perfectly tileable square texture of a toy building-brick plate seen straight-on from the front. The image must feature exactly 2 x 2 round raised studs evenly spaced in a grid. Use soft 3D lighting coming from the top-left, creating a bright highlight rim on the top-left of each stud and a soft shadow on the bottom-right. The material should have a subtle plastic sheen. Fully desaturated grayscale palette only, with the base surface being a neutral middle gray (#808080). No color, no text, no borders, no vignette. The edges must loop perfectly and tile seamlessly in both horizontal and vertical directions for use as a repeating UI texture.",
+    "description": "A seamless grayscale 2x2 toy brick stud texture for a vertical progress meter.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cart_coin_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cart_coin_icon_5c2fa140-6b12-4964-9615-4a48b16df373.webp",
+    "type": "image",
+    "prompt": "Edit the existing cart_coin_icon to transform its material into polished real yellow gold. Preserve the exact round coin silhouette, the embossed Basic Cart design, and wheel details. Change the color to richer saturated golden-yellow midtones with restrained bright warm champagne-gold specular reflections on the upper-left rim and raised cart edges. Apply darker amber metallic contrast to the edges. Add a very soft, restrained warm gold luminous halo immediately around the coin perimeter. Ensure the cart emblem remains sharp and legible for HUD use. Maintain a transparent background and the original composition. No text, no extra motifs, and no opaque background.",
+    "description": "A polished yellow gold version of the cart coin HUD icon with metallic reflections and a soft golden glow.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1011,
+      1023
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "loading_cart_image": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/loading_cart_image_263a8be4-c439-4fcb-af79-8fa2ca51793c.webp",
+    "type": "image",
+    "prompt": "Transform the 3D cart in image 1 into a clean, flat 2D side-profile illustration. The cart must be perfectly side-on, facing right, with no perspective or three-quarter view. Maintain the warm honey-amber wooden rectangular open cart body and iron corner brackets. Show exactly two visible dark charcoal wheels in a single row. Remove all glow, luminous rims, sparks, and halos. Use a crisp toy-game vector cartoon style with restrained dark outlines. Ensure a compact silhouette on a transparent background. No text, no background scenery, no cast shadows or glows.",
+    "description": "A clean 2D side-profile illustration of a wooden rail cart for the loading screen.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      906,
+      614
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "IMG_20261003_074943.jpg": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_103127773477577723973/1791070288594_01M421QEPJ3GT0N0Q3GREFVMVZ.IMG_20261003_074943.jpg",
+    "type": "image",
+    "prompt": null,
+    "description": "Settings button icon reference from user",
+    "subtype": null,
+    "aspect_ratio": [
+      160,
+      160
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "rebirth_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/rebirth_icon_96cd948e-a204-4231-a6df-c80a54afaa4d.webp",
+    "type": "image",
+    "prompt": "Generate a high-quality 2D game HUD icon for a 'REBIRTH' button. The icon features two thick, chunky, glossy curved arrows forming a seamless circle cycle. Use a rich gold-to-orange gradient with bright white specular highlights and a thick, dark brown cartoon outline. Include a small glowing white-gold star sparkle in the center. The style should be bold, toy-like, and have a slightly 3D beveled appearance consistent with mobile simulator game UI. Front-view, centered, square composition, professional quality, sharp edges for small-scale readability, transparent background.",
+    "description": "A polished, premium blocky rebirth HUD icon with gold gradient arrows and a star sparkle.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      865,
+      872
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "multiplier_speed_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/multiplier_speed_icon_ff089308-ed0c-4df6-913e-f6f7568d8d7d.webp",
+    "type": "image",
+    "prompt": "Generate a transparent-background square game HUD icon in a premium polished toy-inspired toy aesthetic. The icon features a bold electric cyan and white lightning bolt embossed within a small navy-and-steel circular medallion. Apply a vivid blue rim light, subtle gloss, and a crisp dark outline for high legibility at small sizes. The style must match the metallic reflections and soft glow of `cart_coin_icon` and `rebirth_icon`. No text, no numbers, no background panel, professional UI quality.",
+    "description": "A premium polished toy-inspired lightning bolt HUD icon for speed multipliers.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      964,
+      993
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "multiplier_coin_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/multiplier_coin_icon_76de9fbf-0c54-4587-ab65-1dbe1a219633.webp",
+    "type": "image",
+    "prompt": "Generate a transparent-background square game HUD icon in a premium polished toy-inspired toy aesthetic. The icon features a rich golden coin with an embossed multiplication star sparkle motif in the center. Match the visual style, lighting, and metallic reflections of image 1 and image 2. Include bright warm gold glints, a crisp dark outline, and subtle gloss. The icon should be legible at small sizes (28px). No text, no numbers, and no background panel.",
+    "description": "A premium polished toy-inspired HUD icon representing a coin multiplier, matching the existing game aesthetic.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "daily_gift_box_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/daily_gift_box_icon_3bea0b5a-effd-4e20-9a13-c075f396822f.webp",
+    "type": "image",
+    "prompt": "Transform the daily gift box icon in image 1 into a straight-on FRONT VIEW. The box must be perfectly centered and symmetrical, with the broad front face facing the viewer squarely. The ivory ribbon must form a centered cross on the front face, with the bow centered perfectly on top. Remove all three-quarter perspective angles and visible side faces. Maintain the premium polished 3D toy-brick gold material, the specific ivory ribbon texture, and the high-quality lighting. Keep the background transparent and preserve the existing color palette.",
+    "description": "A front-view, symmetrical version of the golden gift box daily reward icon with ivory ribbon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      830,
+      966
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "comet_ice_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/comet_ice_texture_267cc180-afe2-4948-a321-7cf8087567cc.webp",
+    "type": "image",
+    "prompt": "Generate a seamless, tileable square texture of a comet nucleus surface. The base is dark porous charcoal and slate blue-grey rock with fine pitted granular details. Scattered over the rock are patches of bright frost-white and pale icy-blue frozen ice. Thin glowing cyan electric-blue ice veins and cracks branch across the surface with tiny white-hot cores. Features small shallow pits, micro craters, and glittering frost sparkles. Even, flat, diffuse lighting, viewed straight-on orthographic. High detail, stylized-realistic, rich contrast, no directional shadows, no vignette. Tileable on all edges, suitable for a 3D model wrap in a blocky aesthetic.",
+    "description": "Seamless, tileable comet nucleus surface texture with dark rock and glowing ice veins for 3D kart mapping.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bg_music": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bg_music_2ac00d8b-3aff-45db-8d84-1488c38a107d.mp3",
+    "type": "audio",
+    "prompt": "Joyful, upbeat, catchy background music for a colorful toy block coaster game. Features bright acoustic marimba, playful plucky synths, bouncy light percussion, and a cheerful melodic bassline at 120 BPM. Warm, uplifting, adventurous, and fun atmosphere suitable for exploring a plaza and riding toy carts. The arrangement should be light and airy to avoid listening fatigue. High-quality production, seamless loop, clear melodic structure with happy vibes.",
+    "description": "Joyful and upbeat background theme for a colorful toy-block coaster game, designed for seamless looping.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bg_music_2ac00d8b-3aff-45db-8d84-1488c38a107d.ogg",
+    "animation": null
+  },
+  "music_plaza": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_plaza_2ab64845-8782-4a5d-89bc-52165446fe41.mp3",
+    "type": "audio",
+    "prompt": "Uplifting and cheerful instrumental background music for a toy-block adventure game. Features bright strummed acoustic guitar, a light and playful piano melody, soft brushed drums, and subtle warm string pads. The mood is adventurous and progressive, evoking a happy journey through a colorful landscape. Tempo is a steady 112 BPM. The arrangement is clean and non-distracting, suitable for gameplay. The track must be composed for seamless looping with a smooth transition from end to beginning. No vocals, no heavy electronic elements.",
+    "description": "Upbeat and adventurous background music for the plaza and mountain climb areas, featuring acoustic guitar and piano.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 75,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_plaza_2ab64845-8782-4a5d-89bc-52165446fe41.ogg",
+    "animation": null
+  },
+  "music_high": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_high_29410763-01e8-4618-9b09-7a541614524b.mp3",
+    "type": "audio",
+    "prompt": "Seamless looping background music for the high-altitude summit of a cheerful toy-block adventure game. Majestic, grand, and peaceful atmosphere with a sense of height and wonder. Style: Softer, slightly slower tempo at 92 BPM, instrumental only. Arrangement: Delicately fingerpicked acoustic guitar, gentle melodic piano, sweeping soft orchestral strings, and very light percussion. Maintains the 'happy family' aesthetic of the existing plaza theme but with a more airy, elevated feel. No vocals, no hard ending, designed for a perfect seamless loop.",
+    "description": "Majestic and peaceful mountain summit theme for a toy-block adventure, featuring acoustic guitar and piano.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 75,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_high_29410763-01e8-4618-9b09-7a541614524b.ogg",
+    "animation": null
+  },
+  "music_summit": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_summit_a804dd3d-a6a3-4dde-be20-7b87c1ac804a.mp3",
+    "type": "audio",
+    "prompt": "A calm, gentle, and triumphant instrumental theme for a peaceful mountain summit view in a cheerful toy-block adventure game. The mood is a sense of well-earned victory and wonder. Featuring a warm piano melody, soft sweeping strings, fingerpicked light acoustic guitar, and delicate glockenspiel accents. Almost no drums, perhaps very subtle shakers. Slow-medium tempo around 80 BPM. Consistent with the acoustic, joyful style of existing adventure themes but more majestic and quiet. Seamless looping transition with no hard ending, 60 seconds long, high-quality production.",
+    "description": "Calm and triumphant looping background music for the mountain summit, featuring piano and acoustic guitar.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_summit_a804dd3d-a6a3-4dde-be20-7b87c1ac804a.ogg",
+    "animation": null
+  },
+  "music_slide": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_slide_58ec282c-1673-47f3-b690-06129edc4042.mp3",
+    "type": "audio",
+    "prompt": "Upbeat and playful instrumental background music for a fast cart slide down a mountain in a cheerful toy-block world. Fast tempo at 138 BPM, driving and energetic rhythm but remaining family-friendly and light. Featuring bouncy acoustic guitar strums, a playful piano melody, pizzicato strings for texture, and soft, upbeat drums. Maintain a sense of speed and fun. High-quality production, seamless looping, no vocals, consistent with a joyful adventure aesthetic.",
+    "description": "Energetic and playful looping background music for a fast-paced mountain descent in a toy-block adventure game.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/music_slide_58ec282c-1673-47f3-b690-06129edc4042.ogg",
+    "animation": null
+  },
+  "ad_promo_image": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e2b50ef414a94678a565434260be92d5.webp",
+    "type": "image",
+    "prompt": "Vertical Dig For Brainrot promo poster with the original colorful blocky voxel adventure artwork. The reward badge reads exactly “5K FREE PIXEL COINS” and features gold coins embossed with a blocky P.",
+    "description": "Dig For Brainrot promotional poster offering 5K free Pixel Coins, with gold pixel-P coins.",
+    "subtype": null,
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pixelcoin_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M7QJ9V9KHS6AY7DX5S8V9TB4_35812c21-cfe8-4313-8798-96aa3bc64b5e_de74b82b-1e5b-4df0-b958-85dd26df1d23.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Pixel Coins premium currency icon: a polished gold coin with a blocky P emblem.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      512,
+      512
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

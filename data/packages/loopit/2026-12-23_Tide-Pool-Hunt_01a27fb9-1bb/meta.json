@@ -1,0 +1,32 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a27fb9-1bb9-7494-b739-a4edeafff112",
+  "title": "Tide Pool Hunt",
+  "url": "https://loopit.me/play/game/tide-pool-hunt",
+  "rank": 2,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1237,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag",
+      "hold"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/2694b2c5-73e0-40a4-879a-3091506ebeb7/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_Tide-Pool-Hunt_01a27fb9-1bb/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 131304
+  },
+  "errors": []
+}

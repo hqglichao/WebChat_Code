@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAB19MB857RWBFGWEXD3D2CF",
+  "title": "Ragdoll Playtime",
+  "url": "https://www.astrocade.com/games/ragdoll-playtime/01MAB19MB857RWBFGWEXD3D2CF",
+  "rank": 10,
+  "creator": "Nightdex",
+  "category": "trending",
+  "description": "#Horror #Horror #Lab #Simulation #Toys",
+  "metrics": {
+    "plays": 40724
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c0ec1579c551415e9ca99d9c2d35318d.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Ragdoll-Playtime_01MAB19MB857/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 3631378
+  },
+  "errors": []
+}

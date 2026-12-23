@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M98C09PCYB5AR2F7B0FXYF8P",
+  "title": "Ape City: Egg Evolution",
+  "url": "https://www.astrocade.com/games/ape-city-egg-evolution/01M98C09PCYB5AR2F7B0FXYF8P",
+  "rank": 4,
+  "creator": "CrazyHaribo",
+  "category": "top_picks",
+  "description": "Beat apes, steal their evolution eggs, eat them to transform – strawberry, durian, lava, ice, thunder – and smash the city bosses!",
+  "metrics": {
+    "plays": 630263
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_dc212c5b-c5cd-4c94-82a1-9ff0860d627b.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Ape-City-Egg-Evolution_01M98C09PCYB/bundle",
+    "downloaded_assets": 10,
+    "failed_assets": 0,
+    "total_bytes": 7218736
+  },
+  "errors": []
+}

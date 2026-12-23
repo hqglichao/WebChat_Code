@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8XH7ZFH1X6BMB9BVZHNW7E0",
+  "title": "Gym lover",
+  "url": "https://www.astrocade.com/games/gym-lover/01M8XH7ZFH1X6BMB9BVZHNW7E0",
+  "rank": 8,
+  "creator": "GAMINGWITHEHSAN",
+  "category": "trending",
+  "description": "Train at dumbbells, bench press, treadmills and squat racks to level up from Rookie to Elite and unlock new zones of a giant colourful gym.",
+  "metrics": {
+    "plays": 185259
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/24ef3a8a271342efbaecc72b9b45f46f.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Gym-lover_01M8XH7ZFH1X/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 2995210
+  },
+  "errors": []
+}

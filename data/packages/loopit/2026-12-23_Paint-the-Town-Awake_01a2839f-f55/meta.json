@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2839f-f557-704c-8c2c-0e485d445785",
+  "title": "Paint the Town Awake",
+  "url": "https://loopit.me/play/game/paint-the-town-awake",
+  "rank": 10,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_Paint-the-Town-Awake_01a2839f-f55/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 746606
+  },
+  "errors": []
+}

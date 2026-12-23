@@ -1,0 +1,50 @@
+{
+  "ape": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796210945193_01M8V87V5969059SDDYS8WVGH3.glb",
+    "type": "model_3d"
+  },
+  "lava": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796210946993_01M8V87WXHYYJ8CGFK7FJ7Y47A.glb",
+    "type": "model_3d"
+  },
+  "ogre": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796210948690_01M8V87YJJEEF9XM3RWEZQ8THW.glb",
+    "type": "model_3d"
+  },
+  "straw": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796651083947_01M98BZT5BTC8SKC7ZWH7TX8Q9.glb",
+    "type": "model_3d"
+  },
+  "durian": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796651084687_01M98BZTWFAVE5466G1B0K94KP.glb",
+    "type": "model_3d"
+  },
+  "ice": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796651085375_01M98BZVHZ4YTGKRN125JY3CEB.glb",
+    "type": "model_3d"
+  },
+  "thunder": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796651087155_01M98BZX9K9W0C7NZVVQYD3BCD.glb",
+    "type": "model_3d"
+  },
+  "cactus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1796651087883_01M98BZY0BTXW9YTXKPVK4R109.glb",
+    "type": "model_3d"
+  },
+  "cover": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_dc212c5b-c5cd-4c94-82a1-9ff0860d627b.webp",
+    "type": "image"
+  },
+  "bgm_b": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 56.35483333333333,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M98S28N9HE45NQCMJ6W4QQVZ_998d1e5f-6c55-462b-bdca-c87341c0e999_b2def7e9-4971-46eb-b38b-8e6e9f57086f.ogg",
+    "prompt": "Upbeat kaiju brawl loop: hip-hop drums, guitar riff, synth bass, whistles, 115 BPM",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M98S28N9HE45NQCMJ6W4QQVZ_998d1e5f-6c55-462b-bdca-c87341c0e999_b2def7e9-4971-46eb-b38b-8e6e9f57086f.mp3"
+  }
+}

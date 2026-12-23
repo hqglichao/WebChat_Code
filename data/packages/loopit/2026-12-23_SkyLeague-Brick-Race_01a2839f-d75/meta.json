@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2839f-d757-72e5-986c-359c16912d52",
+  "title": "SkyLeague Brick Race",
+  "url": "https://loopit.me/play/game/skyleague",
+  "rank": 1,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1238,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/d78bc3c0-9330-4635-8fa3-8f8d3af353ff/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_SkyLeague-Brick-Race_01a2839f-d75/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 746607
+  },
+  "errors": []
+}

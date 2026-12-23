@@ -1,0 +1,15 @@
+{
+  "bgm_tom_jerry_theme": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/66420c86d29e49419b60ce22d8c2dd3e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Looping zany classic-cartoon cat-and-mouse chase orchestra theme (pizzicato, clarinet, brass, xylophone) — Tom and Jerry background music",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/66420c86d29e49419b60ce22d8c2dd3e.ogg",
+    "animation": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01KT85076C36HE15R1AH6EVJFF",
+  "title": "Era.io",
+  "url": "https://www.astrocade.com/games/era-io/01KT85076C36HE15R1AH6EVJFF",
+  "rank": 2,
+  "creator": "archeologist",
+  "category": "top_picks",
+  "description": "Battle through the ages! Start as a caveman, collect XP to evolve through history, and dominate enemies in this fast-paced arena!",
+  "metrics": {
+    "plays": 3525821
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_e5d97444-f922-4865-825e-b7dd3552ae31.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Era-io_01KT85076C36/bundle",
+    "downloaded_assets": 54,
+    "failed_assets": 0,
+    "total_bytes": 2702846
+  },
+  "errors": []
+}

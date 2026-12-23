@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M7QGYE2QMZ73JN9WGNCT1YSJ",
+  "title": "Nitro Rail Rush",
+  "url": "https://www.astrocade.com/games/nitro-rail-rush/01M7QGYE2QMZ73JN9WGNCT1YSJ",
+  "rank": 6,
+  "creator": "pixelnova1",
+  "category": "top_picks",
+  "description": "Ride your cart up the endless rail, hit NITRO for a 3x speed blast and fly through gold and MEGA gates for bonus coins. Slide down, get rich, rebirth!",
+  "metrics": {
+    "plays": 245360
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/9861b3b0-d0c1-70cf-3285-d4ebfe90015c/1795369261921_01M825HPV141M5BKH8PT5BHGKD.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Nitro-Rail-Rush_01M7QGYE2QMZ/bundle",
+    "downloaded_assets": 26,
+    "failed_assets": 0,
+    "total_bytes": 5911098
+  },
+  "errors": []
+}

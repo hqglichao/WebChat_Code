@@ -1,0 +1,58 @@
+{
+  "physics": {
+    "gravity": 32,
+    "webLength": 60,
+    "swingForce": 22,
+    "runSpeed": 14,
+    "jumpPower": 17
+  },
+  "combat": {
+    "maxEnemies": 7,
+    "heroHealth": 10
+  },
+  "voice": {
+    "enabled": true
+  },
+  "cutscene": {
+    "enabled": true
+  },
+  "environment": {
+    "timeOfDay": "evening",
+    "birds": true,
+    "joints": true
+  },
+  "controls": {
+    "glideMode": "tap",
+    "runMode": "tap",
+    "diveMode": "tap",
+    "wallRun": true
+  },
+  "lab": {
+    "startingParts": 0,
+    "unlockAll": false
+  },
+  "allies": {
+    "enabled": false,
+    "duration": 60
+  },
+  "boss": {
+    "enabled": true,
+    "health": 100,
+    "triggerKOs": 12,
+    "respawnKOs": 20
+  },
+  "traffic": {
+    "jams": true,
+    "jamInterval": 3.5,
+    "maxJams": 5
+  },
+  "cityLife": {
+    "planes": true,
+    "trains": true,
+    "animals": true
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.35
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA939X6DWQXQXEGYR1MEC8VC",
+  "title": "Tom and Jerry",
+  "url": "https://www.astrocade.com/games/tom-and-jerry/01MA939X6DWQXQXEGYR1MEC8VC",
+  "rank": 9,
+  "creator": "hamzashi_2908",
+  "category": "trending",
+  "description": "Be Tom with Jerry by your side 🐱🐭! Swing on ropes, toss cheese, punch burglars and outsmart Spike the bulldog in a giant 3D Cheese Town. Cartoon chaos!",
+  "metrics": {
+    "plays": 147175
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/890115f1cf0640b7acc136df211ed95c.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Tom-and-Jerry_01MA939X6DWQ/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 590691
+  },
+  "errors": []
+}

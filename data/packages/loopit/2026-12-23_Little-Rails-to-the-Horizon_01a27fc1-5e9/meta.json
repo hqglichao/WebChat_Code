@@ -1,0 +1,29 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a27fc1-5e9f-7d0f-961c-d51a1a9989c0",
+  "title": "Little Rails to the Horizon",
+  "url": "https://loopit.me/play/game/little-rails-to-the-horizon",
+  "rank": 5,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1234,
+    "orientation": "landscape",
+    "inputs": [
+      "tap"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/91a6fdd3-6f58-4249-871d-f979649b938b/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_Little-Rails-to-the-Horizon_01a27fc1-5e9/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 62626
+  },
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a27fb9-2a00-7cc6-9582-dbf2a80b06dd",
+  "title": "TerraForge Hex Odyssey",
+  "url": "https://loopit.me/play/game/terraforge-hex-odyssey",
+  "rank": 3,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1236,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/3ed4153d-546a-40c9-95bc-ee4499a441ee/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_TerraForge-Hex-Odyssey_01a27fb9-2a0/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 148911
+  },
+  "errors": []
+}

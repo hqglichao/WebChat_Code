@@ -1,0 +1,1545 @@
+{
+  "icon_settings": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_settings_6c98fbba-afad-4c10-9e00-6d9da8ca11f9.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a modern soft-UI illustration. Preserve the silver gear symbol and centered composition. Replace all blocky pixel-art rendering with smooth, anti-aliased rounded edges. Apply gentle dimensional shading, a subtle metallic gradient, and a soft shadow for a high-resolution 3D effect. Remove all visible pixel steps and grid artifacts while maintaining the original color palette and icon shape on a transparent background.",
+    "description": "A modern, high-resolution soft-UI version of the settings icon featuring a smooth silver gear.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      942,
+      936
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_contacts": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_contacts_ebb0e537-3b27-4781-bacc-c004590540b7.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art style of image 1 into a modern, high-resolution soft-UI illustration. Preserve the warm orange person silhouette and centered composition. Replace the blocky rendering with smooth, anti-aliased rounded shapes, a gentle gradient, and subtle soft lighting. Remove all visible pixel steps and grid artifacts to create a clean, polished app icon. No text, no new objects.",
+    "description": "A modern, high-resolution soft-UI version of the contacts app icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      948,
+      922
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_phone": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_phone_bc2746bf-567b-40d5-a0ca-e867de62c25d.webp",
+    "type": "image",
+    "prompt": "Transform the phone handset in image 1 into a smooth, high-resolution modern soft-UI app icon. Preserve the bright green handset symbol and centered composition. Replace the pixel-art style with anti-aliased, rounded edges, gentle gradients, and soft shadowing. The final result should be a clean, professional mobile app icon with a polished 3D feel, no visible pixels or grid artifacts, and a transparent background.",
+    "description": "A modern, high-resolution soft-UI update for the Phone app icon, replacing pixel art with smooth gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      815,
+      815
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_messages": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_messages_148d25b6-7923-4054-af5d-cfc82e83b392.webp",
+    "type": "image",
+    "prompt": "Change the icon in icon_messages from pixel art to a smooth, high-resolution modern soft-UI illustration. Preserve the bright blue speech bubble symbol and centered composition. Use anti-aliased rounded contours, gentle gradient shading, and soft highlights. Remove all pixel-art blockiness and grid artifacts while keeping the same blue color family and layout. Professional app icon style, clean and polished, transparent background.",
+    "description": "A modern, high-resolution soft-UI version of the Messages app icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      860,
+      749
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_browser": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_browser_9fbdc820-5245-4307-9912-bdf145babacb.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art in icon_browser into a modern, high-resolution soft-UI app icon. Preserve the blue and white globe symbol and centered composition. Use smooth, anti-aliased curved lines for longitude and latitude, soft gradients, and subtle lighting. Remove all pixel blocks and grid artifacts to create a clean, polished vector-style illustration while maintaining the original color palette and layout. No text.",
+    "description": "Modern high-resolution version of the browser app icon with a smooth globe illustration.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      808,
+      809
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_games": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_games_00ea1fea-4e02-42a8-a1a6-5954566fcfe6.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art game controller icon in icon_games into a modern soft-UI illustration. Preserve the purple game-controller symbol and centered composition. Replace the pixelated texture with smooth, high-resolution anti-aliased contours, gentle gradient shading, and soft highlights. Remove all visible pixel steps and grid artifacts while keeping the same color palette and app icon layout. High quality, clean vector-style aesthetic, no text.",
+    "description": "A modern, high-resolution update to the games app icon with soft-UI styling.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1024,
+      1019
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_charger": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_charger_3198faa7-592c-4efe-a2fb-faee88bee5a8.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art in image 1 into a modern soft-UI app icon. Maintain the centered battery and lightning bolt symbol, the color palette, and the layout. The new style should be high-resolution and anti-aliased with smooth rounded edges, gentle gradients, and soft 3D illumination. Remove all pixel-grid artifacts and blocky shapes to create a clean, polished, contemporary mobile app icon design. No text.",
+    "description": "A modern, high-resolution soft-UI version of the charger app icon with smooth gradients and a battery symbol.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      761,
+      949
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "contact_avatar_alex": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/contact_avatar_alex_33c33726-8948-4f8a-80ee-7ee8a13bc4dc.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art character in image 1 into a smooth, high-resolution soft digital illustration. Maintain the character Alex's identity: preserve the glasses, facial expression, pose, and framing. Use rounded facial features, gentle gradients, and natural soft lighting. The final output should be clean and anti-aliased with non-blocky details while keeping the exact same color palette and background as the original. No new objects or text.",
+    "description": "A high-resolution soft digital illustration of Alex, evolving from the original pixel art style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      830,
+      1140
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "contact_avatar_sam": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/contact_avatar_sam_a281438b-d7be-4c7f-bd7d-d1d37529fd65.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art character in image 1 into a smooth, high-resolution soft digital illustration. Preserve Sam's identity, energetic expression, and blonde hair exactly. Use anti-aliased rounded features, gentle gradients, and natural soft lighting. Remove all blocky pixel art artifacts while keeping the same pose, framing, and color palette. The output should be a clean, modern character portrait with a transparent background.",
+    "description": "A high-resolution soft digital illustration version of Sam, maintaining blonde hair and energetic expression.",
+    "subtype": "character",
+    "aspect_ratio": [
+      841,
+      1264
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "contact_avatar_riley": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/contact_avatar_riley_5db5f7ab-6508-474c-adbb-e9db5e237822.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art character in image 1 into a smooth, high-resolution digital illustration. Preserve Riley's identity, long dark hair, calm expression, and pose exactly. Use soft digital painting techniques, rounded features, gentle gradients, and natural lighting. Remove all pixelation and blocky edges to create clean, anti-aliased lines while keeping the original color palette and transparent background. Do not add new objects or text.",
+    "description": "High-resolution digital illustration version of Riley's avatar, transitioning from pixel art to a smooth, soft style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      977,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "contact_avatar_jordan": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/contact_avatar_jordan_80edc82e-614c-4f2e-b8bf-bf6db7dd03f0.webp",
+    "type": "image",
+    "prompt": "Transform the character in image 1 from pixel art into a smooth, high-resolution soft digital illustration. Preserve Jordan's identity, including the red hair, mysterious expression, pose, and framing. Use anti-aliased rounded features, gentle gradients, and atmospheric soft lighting. Ensure details are clean and non-blocky while keeping the original color palette and background composition exactly the same. Do not add new objects or text.",
+    "description": "High-resolution digital illustration version of Jordan's avatar, transitioning from pixel art to a smooth style.",
+    "subtype": "character",
+    "aspect_ratio": [
+      921,
+      1021
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wallpaper_gradient_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wallpaper_gradient_blue_70cf9af7-3a10-45cc-9c32-41739b947f90.webp",
+    "type": "image",
+    "prompt": "Transform image 1 into a smooth, high-resolution, anti-aliased vertical blue gradient. Remove all pixelation, banding, and grain to create a soft, clean transition with subtle atmospheric depth. Maintain the exact color mood and vertical full-screen composition. No objects, no text, no patterns, and no borders.",
+    "description": "A high-resolution smooth blue vertical gradient wallpaper for the phone home screen.",
+    "subtype": "background",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wallpaper_pixel_sunset": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wallpaper_pixel_sunset_4cdb9ea7-d705-4f2f-8962-d39aaa60ebc2.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art in image 1 into a smooth, high-resolution digital painting. Preserve the sunset, mountains, overall composition, and color mood. Use clean organic silhouettes, subtle gradients, and gentle atmospheric lighting instead of pixels. Anti-aliased soft digital art style, no text, no new objects, vertical aspect ratio.",
+    "description": "A smooth, high-resolution digital landscape version of the sunset wallpaper.",
+    "subtype": "background",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wallpaper_geometric": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wallpaper_geometric_4f2d7c82-323e-4a08-bb35-df6a7b4a88fd.webp",
+    "type": "image",
+    "prompt": "Transform the existing wallpaper_geometric into a high-resolution, modern graphic design. Replace all pixel art blockiness with smooth, anti-aliased geometric shapes and soft vector-style gradients. Maintain the identical layout, calm pastel color palette, and subtle geometric pattern. The final image should be a clean 9:16 vertical mobile wallpaper with soft rounded edges and no text or additional objects.",
+    "description": "A smooth, high-resolution pastel geometric wallpaper for the phone home screen.",
+    "subtype": "background",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "minigame_target": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/minigame_target_c80545a3-6dd6-4eab-8706-a89e318c97c8.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art target in image 1 into a modern, high-resolution game UI element. Replace the blocky edges with perfectly smooth, anti-aliased concentric circles. Apply soft radial shading and a subtle gradient to give it a polished, clean 2D look. Maintain the exact red and white color scheme and circular composition. Ensure the background remains transparent and no text or additional objects are added.",
+    "description": "A high-resolution, modern polished version of the red and white concentric circle target.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      946,
+      989
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_tap": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_tap_abdfdc01-0f5e-4db4-920a-0181e91644c8.mp3",
+    "type": "audio",
+    "prompt": "A short, satisfying UI click sound effect. High-frequency, clean, and organic-digital hybrid, resembling a modern smartphone screen tap. Minimal reverb, very sharp attack, 0.2 seconds duration, suitable for frequent interface navigation.",
+    "description": "A crisp and clean UI tap sound for touchscreen interactions.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.44,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_notification": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_notification_39e83c67-508e-470a-87b7-9a538c31a099.mp3",
+    "type": "audio",
+    "prompt": "A gentle digital notification chime. Soft marimba and sine wave tones, pleasant and airy. Two-note ascending motif, modern mobile OS aesthetic, friendly and non-intrusive. Clean tail with subtle shimmer.",
+    "description": "A gentle and modern smartphone notification chime.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.12,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_call_ring": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_call_ring_aa4d086d-339c-4b2d-998f-47c419261dbf.mp3",
+    "type": "audio",
+    "prompt": "Modern smartphone ringtone, melodic and minimalist digital synthesis. A rhythmic, looping musical phrase with a soft bell-like lead and a warm pad. 120 BPM, C Major, catchy but professional, designed to loop seamlessly without harsh transients.",
+    "description": "A melodic smartphone ringtone for incoming calls.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.0,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_message_send": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_message_send_f311fd50-d726-48e5-a9ed-3b7a3da803b3.mp3",
+    "type": "audio",
+    "prompt": "Digital 'swoosh' or 'whoosh' sound effect for a messaging app. Quick upward frequency sweep, airy and light, conveying movement and successful transmission. Short 0.4 second burst, clean and polished.",
+    "description": "A satisfying 'swoosh' sound for sending text messages.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.14,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_battery_low": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_battery_low_b7c61b1a-6a82-4a58-baf1-9486ee7a3915.mp3",
+    "type": "audio",
+    "prompt": "Low battery warning UI sound. Three descending electronic tones, slightly muted and techy. Urgent but polite, clear harmonic structure, 0.7 seconds total duration, conveying a 'power down' or 'alert' state.",
+    "description": "A neutral warning sound for low battery status.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.94,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_game_success": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_game_success_3b323564-5bb5-40b9-873f-7d7db35736ae.mp3",
+    "type": "audio",
+    "prompt": "Cheerful success fanfare for a mini-game. Bright ascending major-key arpeggio, 8-bit digital sparkle mixed with modern chime. High energy, rewarding, and positive. Short 1 second duration with a glittering decay.",
+    "description": "A bright, rewarding chime for mini-game achievements.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.53,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_appstore": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_appstore_25671b6e-8d6f-4586-8727-51066bca3d59.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_appstore into a modern, high-resolution soft-UI app icon. Preserve the centered bright blue and purple storefront symbol and the overall layout. Replace all blocky pixel elements with smooth, anti-aliased rounded forms, gentle gradients, and subtle highlights. Remove all visible pixel steps and grid artifacts to achieve a polished, professional vector-like aesthetic. Do not add any text or new objects.",
+    "description": "A high-resolution modern soft-UI version of the App Store icon with smooth gradients and rounded forms.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      884,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_photosnap": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_photosnap_e82bb22b-6e78-4804-9e42-db0aec8dca04.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a high-resolution, modern soft-UI app icon. Preserve the camera symbol, the purple and blue gradient background, and the centered composition. Remove all pixel-art blockiness and grid artifacts, replacing them with smooth anti-aliased edges, rounded camera geometry, gentle gradients, and soft highlights. The style should be clean, professional, and contemporary, similar to modern mobile OS icons, with no text or additional objects.",
+    "description": "A modernized, high-resolution version of the PhotoSnap app icon with smooth gradients and soft-UI styling.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      820,
+      820
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_musicbox": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_musicbox_94ba994d-c74d-4347-9b16-cd94a798ec4c.webp",
+    "type": "image",
+    "prompt": "Transform the existing icon_musicbox into a modern soft-UI style. Change the pixel-art rendering to a smooth, high-resolution, anti-aliased design with rounded forms and gentle gradients. Preserve the musical note motif and the purple gradient background. Remove all pixel steps and grid artifacts to create a clean, polished, professional app icon with soft highlights and no text.",
+    "description": "A modernized, high-resolution version of the MusicBox app icon with smooth gradients and soft-UI styling.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      882,
+      825
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_fittrack": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_fittrack_f89885cc-315e-4132-93e6-084aac37e6ae.webp",
+    "type": "image",
+    "prompt": "Transform the existing icon_fittrack into a modern soft-UI style. Preserve the heart-rate or dumbbell motif and the centered app-icon composition. Replace the pixel art style with smooth, high-resolution curves and anti-aliased edges. Use a clean color palette with gentle gradients and subtle soft lighting. The final result should look like a polished, high-fidelity mobile app icon with rounded forms, completely free of pixel grids or blocky artifacts. No text.",
+    "description": "A modern, smooth soft-UI version of the FitTrack app icon with a heart-rate or dumbbell motif.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      739,
+      753
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_notepad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_notepad_66f86880-0461-47d9-a451-4ddb5a444583.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art icon in image 1 into a high-resolution, modern soft-UI app icon. Preserve the notepad and pencil motif, the centered composition, and the blue gradient background. Replace the blocky pixel style with smooth, anti-aliased rounded forms, gentle gradients, and soft highlights. Remove all visible pixel steps and grid artifacts to create a polished, clean, and contemporary aesthetic. No text or new objects.",
+    "description": "A modern, smooth soft-UI version of the notepad app icon with a blue gradient background.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      942,
+      881
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_weathernow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_weathernow_5d24d286-1e63-4d42-b183-401262e01016.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art icon_weathernow into a smooth, modern high-resolution soft-UI app icon. Maintain the sun-and-cloud weather motif and the cyan gradient background. Replace all pixelated edges with soft, anti-aliased curves and gentle gradients. Add warm highlights to the sun and soft volume to the clouds. Remove all pixel-grid artifacts to create a polished, professional mobile app icon aesthetic. No text or new objects.",
+    "description": "Modern high-resolution soft-UI version of the WeatherNow app icon",
+    "subtype": "ui",
+    "aspect_ratio": [
+      855,
+      847
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_mapexplore": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_mapexplore_4aa41f64-914b-4ba2-9696-cd77ab5b2ca8.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_mapexplore into a modern, high-resolution soft-UI app icon. Preserve the green color palette and the map pin or compass motif. Replace all blocky pixel edges with smooth, anti-aliased curves and gentle organic gradients. Add subtle depth and soft shadows to create a polished 3D glassmorphism or soft-UI effect. Remove all pixel-grid artifacts while maintaining the centered composition. High resolution, professional mobile app icon design, clean and minimalist.",
+    "description": "A modernized, smooth soft-UI version of the navigation app icon, replacing pixel art with sleek gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      788,
+      1062
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_chatbubble": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_chatbubble_fecf5e10-49ce-4b77-b1f4-0e99ecab32db.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon_chatbubble into a high-resolution modern soft-UI app icon. Maintain the pink-and-red gradient and centered chat-bubble motif. Replace all blocky pixel edges with smooth, anti-aliased rounded contours and gentle highlights. The style should be clean, professional, and contemporary with subtle 3D depth, removing all pixel-grid artifacts while keeping the original color palette and composition.",
+    "description": "A modern, smooth soft-UI version of the chat bubble app icon with pink and red gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      861,
+      905
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_videoplay": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_videoplay_f25d3dd4-3ecc-4fa5-a8d5-3f29f2499a79.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a modern, high-resolution soft-UI app icon. Maintain the yellow and gold video-player motif and centered play button/film reel composition. Change the style to features smooth anti-aliased edges, rounded forms, gentle gradients, and subtle highlights. Remove all visible pixels and blocky artifacts, ensuring a clean and polished professional look. No text.",
+    "description": "A modern, high-resolution soft-UI version of the video player app icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_calcpro": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_calcpro_c21ad7d2-8502-4ec3-832c-203c01de0927.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a smooth, high-resolution modern soft-UI app icon. Preserve the cyan and turquoise calculator motif, centered composition, and layout. Replace the blocky pixel art style with anti-aliased surfaces, rounded buttons, gentle gradients, and soft professional lighting. Remove all visible pixel steps and grid artifacts to create a clean, polished, and contemporary mobile app icon aesthetic. Do not add any text.",
+    "description": "A high-resolution modern soft-UI version of the CalcPro calculator app icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      637,
+      820
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_drawart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_drawart_9dcc1c5c-fb16-4d61-b361-fef419b98f5b.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a high-resolution, modern soft-UI app icon. Maintain the paintbrush and palette motif with a centered composition. Replace the blocky pixel style with smooth, anti-aliased curves, gentle gradients, and soft highlights. The aesthetic should be clean and polished with rounded art tools and no visible pixel grid artifacts. Keep the same color family as the original but with professional modern shading. No text.",
+    "description": "A high-resolution modern soft-UI redesign of the drawing app icon, transitioning from pixel art to smooth gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      819,
+      815
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_podcasthub": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_podcasthub_da08bd6e-892f-4f90-a90c-2a7c32ebd4a9.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a modern soft-UI style. Preserve the centered microphone motif and the purple-and-blue gradient background. Replace all blocky pixel-art elements with smooth, high-resolution, anti-aliased geometry. Use gentle gradients, subtle highlights, and rounded 3D-like microphone shapes. Remove all visible pixel steps and artifacts to create a clean, professional app icon. No text.",
+    "description": "A modern, smooth high-resolution version of the PodcastHub app icon with a microphone motif.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      935,
+      941
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_shoppingcart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_shoppingcart_84e26dc1-2979-407f-900d-1e57c7cb3d63.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_shoppingcart into a modern soft-UI style. Preserve the shopping cart motif, purple gradient background, and rounded app-icon shape. Change the rendering to be smooth, high-resolution, and anti-aliased with clean rounded curves and soft highlights. Remove all visible pixel steps and grid artifacts to create a polished, professional vector-like finish. No text or additional objects.",
+    "description": "A modernized, smooth soft-UI version of the shopping cart app icon with clean curves and gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      768,
+      760
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_recipebook": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_recipebook_7eb471a5-4af7-4bc7-8bdb-2ff21aa8871d.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a smooth, high-resolution, anti-aliased modern soft-UI icon. Maintain the cookbook or chef-hat motif and the pink-and-purple gradient background. Replace the blocky pixel style with rounded forms, gentle gradients, and soft highlights. Ensure the composition is centered and formatted as a mobile app icon. Remove all visible pixel steps and grid artifacts. No text or additional objects.",
+    "description": "A high-resolution modern soft-UI version of the recipe book app icon with smooth gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      778,
+      778
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_fitnessgym": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_fitnessgym_3edb4130-2a5e-40de-8656-c4153a5103b9.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art in image 1 into a high-resolution, modern soft-UI app icon. Replace the blocky rendering with smooth, anti-aliased rounded metal forms and gentle gradients. The central motif remains a metallic dumbbell on a soft blue gradient background. Use soft highlights and subtle shadows to create a 3D depth effect typical of modern mobile OS icons. Remove all visible pixel steps and grid artifacts while preserving the original composition and colors.",
+    "description": "A high-resolution modern soft-UI version of the fitness gym icon featuring a smooth metal dumbbell.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      768,
+      446
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_moodtracker": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_moodtracker_ed9bb848-ab52-41b1-a9d2-13afae8bb69b.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_moodtracker into a modern, high-resolution soft-UI app icon. Replace the blocky rendering with smooth, anti-aliased rounded forms and gentle gradients. Maintain the centered smiley-face motif and the cyan gradient background. Use soft highlights and professional UI design principles, removing all pixel steps and grid artifacts. No text, no new objects, just a sleek modern version of the original design.",
+    "description": "A modern, smooth high-resolution version of the MoodTracker app icon with a soft-UI aesthetic.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      940,
+      925
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_sketchpad": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_sketchpad_225b2a52-b503-47ce-a521-32254db7f040.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a modern, high-resolution soft-UI app icon. Maintain the pencil motif and green gradient background with a centered composition. Replace all blocky pixel edges with smooth, anti-aliased rounded geometry, clean curves, and soft highlights. The final result should have a polished glassmorphism or soft-plastic feel, removing all visible pixel steps while keeping the original color palette and layout. No text.",
+    "description": "Modernized soft-UI version of the sketchpad app icon, removing pixel art style for smooth geometry.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      851,
+      897
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_musicstream": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_musicstream_77384900-c3b9-4fd7-b821-479585360be8.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_musicstream into a modern, high-resolution soft-UI app icon. Preserve the musical note motif, centered composition, and pink-and-red gradient background. Replace all blocky pixel elements with smooth, anti-aliased rounded forms, gentle gradients, and soft highlights. Ensure the icon has professional quality with no visible pixel steps or grid artifacts. Keep the design clean with no text.",
+    "description": "A modernized, smooth soft-UI version of the music streaming app icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      820,
+      799
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_newsreader": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_newsreader_0748fca9-bdc7-43c9-a751-de424bf772f3.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art icon_newsreader into a modern soft-UI app icon. Replace the blocky pixel style with smooth, high-resolution anti-aliased surfaces. Use rounded paper forms, gentle yellow and gold gradients, and soft highlights. Maintain the centered news-reader motif and color family, but remove all visible pixel steps and grid artifacts. The final result should be a clean, polished vector-like icon with rounded corners on a transparent background.",
+    "description": "A modern, smooth soft-UI version of the news reader app icon with yellow and gold tones.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      820,
+      805
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_taskmanager": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_taskmanager_20fc6461-7f7c-4885-8f19-68ef97ee252d.webp",
+    "type": "image",
+    "prompt": "Transform the existing icon_taskmanager into a smooth, high-resolution modern soft-UI app icon. Preserve the centered checklist/checkmark motif and the existing color palette. Replace the pixel art style with anti-aliased, rounded forms, gentle gradients, and soft highlights. Remove all pixel steps and grid artifacts. The final result should be a clean, polished mobile app icon with a sleek, contemporary aesthetic and no text.",
+    "description": "A modern, smooth high-resolution TaskManager app icon with a checkmark motif.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      808,
+      793
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_memorygame": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_memorygame_04c2a1a6-1129-427d-bce7-a82eb17cebc0.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a modern, high-resolution soft-UI app icon. Maintain the memory-card or controller motif and the dark-purple gradient background. Replace all pixelated edges with smooth, anti-aliased rounded forms and gentle gradients. Apply a clean, polished aesthetic with subtle depth and soft shadows, ensuring a premium mobile app look with no visible pixel-grid artifacts. Keep the composition centered and do not add text.",
+    "description": "A modern, smooth soft-UI version of the memory game app icon, evolving from the original pixel art design.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1041,
+      797
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_galleryx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_galleryx_dc355f7e-bbc7-44e3-b59e-0c0e3d9d3319.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_galleryx into a modern soft-UI app icon. Preserve the picture-frame motif and the purple-and-blue gradient background. Replace the blocky pixel rendering with smooth, high-resolution anti-aliased geometry, rounded corners, and gentle highlights. Remove all visible pixel steps and grid artifacts to create a clean, polished, and professional vector-like finish. Keep the composition centered and do not add text.",
+    "description": "A high-resolution modern soft-UI version of the GalleryX app icon, transitioning from pixel art to a smooth aesthetic.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      862,
+      841
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_clockwise": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_clockwise_05fd71b7-57bb-4085-b83d-a29bdcebb129.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a modern soft-UI style. Preserve the clock motif, purple gradient background, and rounded app-icon shape. Replace all pixelated edges with smooth, high-resolution anti-aliased geometry. Use clean circular shapes, gentle gradients, and soft highlights for a polished, professional look. Remove all pixel-grid artifacts and maintain a centered composition. No text.",
+    "description": "Modernized soft-UI version of the Clockwise app icon with smooth geometry and gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      826,
+      843
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_soundwave": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_soundwave_73e76dfd-aecd-42dc-b988-665a4ae910e5.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art icon in image 1 into a modern, high-resolution soft-UI app icon. Replace the blocky pixel waveform with smooth, anti-aliased flowing rounded waveform lines. Use gentle gradients and soft highlights while preserving the original centered composition and color palette. Remove all pixel-grid artifacts to create a clean, professional vector-like aesthetic. No text.",
+    "description": "A modernized, smooth soft-UI version of the soundwave app icon with flowing lines and gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      863,
+      868
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_bookshelf": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_bookshelf_36f27f8f-775d-4c3d-9149-0f7a2ae0a4a2.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_bookshelf into a modern, high-resolution soft-UI app icon. Preserve the bookshelf/book motif and blue gradient background. Replace all pixelated edges with smooth, anti-aliased rounded book forms. Use gentle gradients, soft highlights, and a clean vector-like aesthetic. Remove all pixel-grid artifacts to create a polished, modern mobile app icon. No text.",
+    "description": "A high-resolution modern soft-UI version of the bookshelf app icon with smooth gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      720,
+      869
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_fitnessdash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_fitnessdash_cf00ed44-a06e-4811-972c-ef60cda26c06.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in icon_fitnessdash into a modern, high-resolution soft-UI app icon. Preserve the centered cyan heart motif and color palette, but replace all blocky pixel edges with smooth, anti-aliased rounded forms. Apply gentle gradients, subtle soft lighting, and a polished glass-morphism or plastic look. Remove all pixel-grid artifacts to create a clean, professional vector-like finish while maintaining the original composition.",
+    "description": "A modern soft-UI version of the fitness dashboard icon, evolving from pixel art to smooth high-resolution graphics.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      779,
+      778
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_astrashop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_astrashop_e8f558d3-f7f2-4bff-9ead-ca92c037b963.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art icon_astrashop into a modern, high-resolution soft-UI app icon. Preserve the cardboard box and smile-arrow motif and the centered composition. Replace the blocky pixel art style with smooth, anti-aliased surfaces, rounded package forms, gentle gradients, and soft highlights. Remove all visible pixel steps and grid artifacts to create a clean, professional vector-like aesthetic. Do not add text or new objects.",
+    "description": "A high-resolution modern soft-UI version of the AstraShop app icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      810,
+      898
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_yootoob": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_yootoob_d9b91fa3-a652-4439-bae2-319c43f069f5.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon_yootoob into a modern soft-UI app icon. Preserve the red color palette and the centered play-button motif. Use high-resolution anti-aliased rendering with smooth rounded corners, gentle gradients, and soft highlights. Remove all pixel-art blockiness and grid artifacts to create a clean, polished, professional mobile app icon. No text, no extra objects.",
+    "description": "A modern, smooth soft-UI version of the YooToob app icon with a red play button motif.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      860,
+      840
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_redeem": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_redeem_2c0fe17d-fc8c-4c2a-9d4b-d092faa72345.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art icon in image 1 into a smooth, high-resolution modern soft-UI app icon. Preserve the centered golden gift-box motif and golden color palette. Replace all blocky pixel edges with smooth, anti-aliased rounded ribbon and box forms. Use gentle gradients, soft highlights, and a clean polished aesthetic typical of modern mobile OS icons. Remove all pixel-grid artifacts and visible steps while keeping the same composition. No text, transparent background.",
+    "description": "A high-resolution modern soft-UI version of the golden gift box redeem icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      884,
+      899
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wallpaper_secret": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wallpaper_secret_51dac0e4-95cb-40fe-897e-7d68ca0d94dc.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art in image 1 into a smooth, high-resolution soft fantasy illustration. Preserve the mystical golden city floating in clouds, the composition, and the warm atmospheric color mood. Replace all blocky textures with soft gradients, atmospheric haze, and elegant anti-aliased silhouettes. Maintain a vertical 9:16 aspect ratio suitable for a phone wallpaper. Do not add text or new objects.",
+    "description": "A high-resolution soft fantasy illustration of the mystical floating golden city, evolved from pixel art.",
+    "subtype": "background",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illusion_spinning": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/illusion_spinning_f23636e6-1c88-40a4-bc14-fd75c1c85f89.webp",
+    "type": "image",
+    "prompt": "High-resolution version of image 1. Transform the pixelated peripheral-drift optical illusion into a crisp, vector-like graphic. Replace blocky rendering with perfectly smooth, anti-aliased circles and clean gradients. Maintain the exact pattern structure, color palette, and composition to preserve the peripheral-drift motion effect. Professional quality, sharp edges, no pixelation, no text.",
+    "description": "A high-resolution, smooth version of the peripheral drift optical illusion with colorful circles.",
+    "subtype": "other",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illusion_vortex": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/illusion_vortex_e68e857a-7c90-44b0-a599-4d5479612fbb.webp",
+    "type": "image",
+    "prompt": "Transform the existing illusion_vortex into a high-resolution version. Replace the pixelated edges with smooth, clean, anti-aliased curves. Maintain the hypnotic black-and-white spiral vortex pattern and circular composition. The result should be a polished, professional optical illusion with clean gradients and no visible pixels or text.",
+    "description": "A high-resolution, smooth hypnotic black and white spiral vortex optical illusion.",
+    "subtype": "other",
+    "aspect_ratio": [
+      843,
+      1264
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "logo_astrocade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/logo_astrocade_47c668e4-ba2d-4b85-815d-69c2243311ed.webp",
+    "type": "image",
+    "prompt": "Transform the existing pixel art logo_astrocade into a sleek, modern high-resolution brand mark. Preserve the original lettering, logo mark, composition, and color palette exactly. Remove all pixel-grid artifacts and jagged edges, replacing them with smooth anti-aliased curves, clean vector-like lines, and soft professional gradients. The final result should look like a polished contemporary tech logo on a transparent background, keeping the core identity of image 1 but in high fidelity.",
+    "description": "A high-resolution, modern vector-style version of the Astrocade logo, moving away from pixel art to smooth curves.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      728,
+      819
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_camera_shutter": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sound_camera_shutter_796b0da8-1b93-44c4-a730-1136b3e82e3d.mp3",
+    "type": "audio",
+    "prompt": "Professional DSLR camera shutter sound effect. A crisp, mechanical click with a fast mirror flip sound. Sharp attack, very short decay, high-fidelity, and satisfying tactile feel. Clean recording with no background noise, suitable for a smartphone camera app interface.",
+    "description": "A professional mechanical camera shutter click for photo-taking feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.37,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_dashdoor": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_dashdoor_b45204a9-fb21-41d2-9d51-a2a11ed5aaa1.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon in image 1 into a high-resolution, modern soft-UI app icon. Preserve the red background and the white 'D' symbol in a centered composition. Replace all blocky pixel edges with smooth, anti-aliased curves and rounded geometry. Add a gentle gradient depth and soft highlights for a polished, professional look. Remove all pixel-grid artifacts. No text or additional objects.",
+    "description": "A high-resolution modern soft-UI version of the DashDoor app icon, replacing pixel art with smooth gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      778,
+      821
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "npc_delivery": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/npc_delivery_4decdb64-d928-4897-aab4-2e29ba30f4a5.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art character in npc_delivery into a smooth, high-resolution soft digital illustration. Maintain the identical character identity, friendly expression, pose, and the food bag they are holding. Use anti-aliased rounded forms, gentle gradients, and natural soft lighting. The style should be clean with non-blocky details, moving away from pixel art while preserving the original color palette and framing. Keep a transparent background and do not add any text.",
+    "description": "A high-resolution soft digital illustration version of the delivery person character.",
+    "subtype": "character",
+    "aspect_ratio": [
+      503,
+      1264
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bg_front_door": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bg_front_door_a6c85513-dbe9-43f4-913a-6c6d4a1dee50.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art style of bg_front_door into a smooth, high-resolution digital painting. Preserve the exact composition, perspective of the modern wooden front door from an interior view, and the warm lighting mood. Replace blocky pixels with clean wood textures, soft anti-aliased edges, and gentle gradients. Ensure the result is a polished, professional digital background without adding any new objects or text.",
+    "description": "A high-resolution, smooth digital art version of the modern wooden front door background, replacing the pixel art style.",
+    "subtype": "background",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_google": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_google_fab77902-93fa-4bf0-b14c-0744bbfba25b.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art icon_google into a smooth, high-resolution modern soft-UI app icon. Preserve the multicolored Google 'G' symbol, its centered composition, and the specific color sequence. Replace all blocky pixel edges with clean anti-aliased curves and gentle gradients. The style should be polished and professional with soft highlights, removing all pixel-grid artifacts while keeping the iconic brand identity exactly the same.",
+    "description": "A modern, high-resolution smooth UI version of the Google app icon with clean curves and gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      861,
+      893
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_mom_greeting": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_mom_greeting_6e18ad0b-2f14-4866-b6c3-9aa5165150d9.mp3",
+    "type": "audio",
+    "prompt": "Natural, warm adult female human speech, affectionate and reassuring tone, clean close-mic phone-call quality, no music, no sound effects, no background noise. The voice speaks clearly: 'Hi sweetheart, I’m here. Tell me what’s on your mind.' The delivery should be gentle and motherly, with a short natural pause at the end. High clarity, dry vocal recording.",
+    "description": "A warm, affectionate voice line from the mother character for the start of a phone conversation.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.53,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_mom_response": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_mom_response_8d30fd15-03b5-4a13-8758-978e874a3138.mp3",
+    "type": "audio",
+    "prompt": "A natural, warm adult female human voice speaking with a gentle and caring tone. Clean close-mic phone-call quality, no music, no background noise. The speaker says: 'I hear you, sweetheart. Tell me a little more about that.' Followed by a short natural pause. The delivery should be empathetic and reassuring, consistent with the voice_mom_greeting style.",
+    "description": "A warm, maternal voice line for a phone-call dialogue sequence.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 6.0,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_dad_greeting": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_dad_greeting_ddae5e66-3038-40c2-8892-907e9bcdbff5.mp3",
+    "type": "audio",
+    "prompt": "Natural, friendly adult male human speech with a supportive and warm dad-like tone. High-quality close-mic recording with a subtle telephonic filter for phone-call realism. No background music, no ambient noise, no sound effects. The speaker says exactly: 'Hey kiddo, I’m here. What’s going on?' Clear articulation, conversational pacing, with a short natural pause at the end.",
+    "description": "A supportive and friendly dad-like voice greeting for an in-game phone call.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4.09,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_dad_response": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_dad_response_bbafa6f4-013d-4ab3-82bc-a39d5301b9c9.mp3",
+    "type": "audio",
+    "prompt": "A single one-shot voice line of a natural, upbeat adult male human speech. The tone is lightly goofy, caring, and supportive, characteristic of a 'dad' figure. High-quality, clean close-mic recording with a phone-call filter effect. No background music, no ambient noise, no sound effects. The speaker says exactly: 'That sounds good, kiddo. Tell me more.' followed by a brief, natural breathy pause. Clear articulation and friendly prosody.",
+    "description": "A warm and slightly goofy dad voice response for a phone call interaction.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4.13,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_alex_greeting": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_alex_greeting_01c222bd-7450-44d9-a9c0-6218235d8f0f.mp3",
+    "type": "audio",
+    "prompt": "Natural, energetic adult male human speech with a friendly tech-enthusiast tone. Clean close-mic studio quality mimicking a high-fidelity phone call, no music, no sound effects, no background noise. The speaker says exactly: 'Hey! I’m here. What’s new?' The delivery is upbeat and conversational with a short natural breathy pause at the end. Consistent in vocal age and quality with existing character voice assets.",
+    "description": "A one-shot energetic male voice line greeting for a phone call simulation.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.0,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_alex_response": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_alex_response_a57b13b4-d100-4caf-a65a-a85b2cdbdfea.mp3",
+    "type": "audio",
+    "prompt": "Natural, upbeat adult male human speech with a friendly and encouraging tone. Clean, close-mic studio quality with a slight telephone filter to simulate a phone-call. No background music, no sound effects, no noise. The speaker says exactly: 'Nice, I’m listening. Tell me everything.' Followed by a short 1-second natural pause. Consistent in personality with a tech-enthusiast friend character.",
+    "description": "A friendly and encouraging adult male voice line for a character named Alex, responding during a phone call.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.6,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_sam_greeting": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_sam_greeting_795193c3-7acc-4303-a4d3-f15f452c6a15.mp3",
+    "type": "audio",
+    "prompt": "Natural, high-energy adult female human speech, bright and excited tone like an athletic friend. Professional clean close-mic studio quality, simulating a clear phone call. No background music, no sound effects, zero ambient noise. The speaker says exactly: 'Hey! What’s happening? I’m ready!' followed by a brief, natural breathy pause. Crystal clear vocal production.",
+    "description": "A high-energy, athletic female voice line for an incoming call greeting.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.22,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_sam_response": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_sam_response_64fc2466-274d-4f88-8f66-0146c34771ad.mp3",
+    "type": "audio",
+    "prompt": "A clear, natural, and punchy adult female voice line for a phone-call game. The tone is enthusiastic and high-energy, like an athletic friend. Recorded with clean close-mic quality, dry with no reverb, no background noise, and no music. The speaker says exactly: 'That’s awesome! Keep going, I’m listening!' followed by a short natural breathy pause. High vocal clarity, mid-range pitch, energetic delivery.",
+    "description": "An enthusiastic female voice response for an in-game phone conversation with Sam.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.0,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_riley_greeting": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_riley_greeting_df91d12a-22a7-4960-8c1b-e57f1a3ea00c.mp3",
+    "type": "audio",
+    "prompt": "Natural, calm adult female human speech with a soothing and thoughtful tone. The delivery is patient and gentle. High-quality close-mic recording with a subtle telephonic filter to simulate a phone call. The speaker says exactly: 'Hello, I’m here. Take your time.' No background noise, no music, no sound effects. Clean studio quality with a brief natural silence at the end.",
+    "description": "A calm and soothing female voice greeting for an in-game phone call interaction.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4.050045351473923,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_riley_response": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_riley_response_b762759f-5ce6-4412-b68e-d4ccaf86051b.mp3",
+    "type": "audio",
+    "prompt": "A high-quality, close-mic voice recording of a calm adult female with a gentle, reflective, and empathetic tone. The speech should be natural and paced steadily, as if speaking through a high-quality smartphone microphone. No background noise, no music, no sound effects. The speaker says exactly: 'I understand. Tell me what you’re feeling.' The recording ends with a short, natural one-second pause.",
+    "description": "A calm and reflective one-shot voice line from Riley for a phone-call interaction.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.72,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_jordan_greeting": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_jordan_greeting_96a8064b-e35a-482d-9a37-c5241a4830d5.mp3",
+    "type": "audio",
+    "prompt": "A high-quality, close-mic vocal recording of a calm, adult male voice with a mysterious and restrained tone. The speech is natural and quiet, delivered with the intimacy of a phone conversation. The speaker says exactly: 'I’m here. Tell me what you’ve discovered.' No background noise, no music, no sound effects, dry studio quality with a brief natural pause at the end.",
+    "description": "A mysterious and restrained male voice line for a phone call interaction.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 6.0,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_jordan_response": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_jordan_response_0e08ab9e-4135-4936-989e-d08099cac266.mp3",
+    "type": "audio",
+    "prompt": "A natural, low-key adult male voice speaking with a subtly enigmatic, mysterious, and restrained tone. Clean close-mic recording with phone-call audio quality (slight high-pass and low-pass filtering). No background noise, no music, no sound effects. The speaker says exactly: 'Interesting. There may be more to this than you think.' include a short, natural silence at the end of the speech.",
+    "description": "An enigmatic and low-key male voice response for the character Jordan during a phone call.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4.55,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_scorestake": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/icon_scorestake_f8425c6a-70fb-4079-8a3e-ec41cd649154.webp",
+    "type": "image",
+    "prompt": "Transform the pixel art in image 1 into a smooth, high-resolution modern soft-UI app icon. Preserve the golden sports ticket and stadium motif and the centered composition. Use rounded forms, gentle emerald-and-gold gradients, and soft highlights. Remove all pixel steps and grid artifacts to achieve an anti-aliased, polished look. No text, no new objects.",
+    "description": "A high-resolution modern soft-UI version of the ScoreStake app icon with emerald and gold gradients.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      881,
+      895
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wallpaper_pink_diamond": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/18005eb5502c4b91bb598a0b243d1cf1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wallpaper_rose_nebula": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0c7445474ccd4e8fb11b60d8daafcb79.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "diamond_emblem": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/edf4ee5bec744a88b7c3a7284c4f4ca9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bgm_luxury_lounge": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/fcb2d2756335486491c3cc110acc3d70.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 30.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/fcb2d2756335486491c3cc110acc3d70.ogg",
+    "animation": null
+  },
+  "bgm_synthwave": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/c37cf13e610c400cbad0c6f6a0f3752d.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 30.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/c37cf13e610c400cbad0c6f6a0f3752d.ogg",
+    "animation": null
+  },
+  "bgm_pop_beat": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8c79314dc4e44c508b2d6d00e0114eec.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 30.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8c79314dc4e44c508b2d6d00e0114eec.ogg",
+    "animation": null
+  },
+  "bgm_golden_lofi": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8ed8ebd486f24f879bf151e1c8af9243.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 30.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8ed8ebd486f24f879bf151e1c8af9243.ogg",
+    "animation": null
+  },
+  "iphone_back_gold_diamond": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a4bd057dbe564cc3b7e73b90901270a6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "song_party_usa": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f8816f8ab38f4bc88f2c84ab17c9bba5.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "song_arabi_lm3allem": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f28072d2dd0f49b1bb72bac1471702f8.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "sheru_avatar": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8cd2bc10d38c4234b7d371e79d2b3c09.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai (lion in white suit) caller / profile photo",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_walk": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a748d82d22de407c94e35b58cd3f2744.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai lion reel: swag walk in market",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_bike": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ce2326c17a73468491a5269bc5cf97d0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai lion reel: motorcycle ride",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_chai": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1c14f6fc597b4cbb9206913d0eee0558.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai lion reel: chai stall",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_dance": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/99d085a0d98c4e6ca9c2354549c15694.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai lion reel: wedding dance",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_charger_plug": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/b9ba2b42401149c4922266bdac816c10.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Charger plug-in chime",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/b9ba2b42401149c4922266bdac816c10.ogg",
+    "animation": null
+  },
+  "voice_sheru_greet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/3b980ee21f764e89aad9effc5d6a9e9a.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheru Bhai Hindi call line: greet",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/3b980ee21f764e89aad9effc5d6a9e9a.ogg",
+    "animation": null,
+    "voice_id": "renzo_bold_and_urban"
+  },
+  "voice_sheru_chai": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/fdf1433fe94c43b59780b2c8dc36ff9f.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheru Bhai Hindi call line: chai",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/fdf1433fe94c43b59780b2c8dc36ff9f.ogg",
+    "animation": null,
+    "voice_id": "renzo_bold_and_urban"
+  },
+  "voice_sheru_reel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6e105be268cd49fc842fd37aaf85c848.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheru Bhai Hindi call line: reel",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6e105be268cd49fc842fd37aaf85c848.ogg",
+    "animation": null,
+    "voice_id": "renzo_bold_and_urban"
+  },
+  "voice_sheru_busy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2ca4afe448f64992b4b01f204607bd9b.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheru Bhai Hindi call line: busy",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2ca4afe448f64992b4b01f204607bd9b.ogg",
+    "animation": null,
+    "voice_id": "renzo_bold_and_urban"
+  },
+  "voice_sheru_bye": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/57d3fd539aa34e83bfb7be5b15b1a245.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheru Bhai Hindi call line: bye",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/57d3fd539aa34e83bfb7be5b15b1a245.ogg",
+    "animation": null,
+    "voice_id": "renzo_bold_and_urban"
+  },
+  "voice_sheru_like": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/395484c1873e424496b9a319ac6f3d67.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheru Bhai Hindi call line: like",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/395484c1873e424496b9a319ac6f3d67.ogg",
+    "animation": null,
+    "voice_id": "renzo_bold_and_urban"
+  },
+  "wallpaper_sheru_lion": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c1bc932d260c4bd3bdf6b1965a8d3868.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "iPhone 19 default wallpaper: Sheru Bhai lion with purple phone at mansion",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sound_camera_click": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f2d07a05654a46eda9cb2aa1ad669bb8.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Single short camera shutter click",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_gym": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1cd050a17195474dbce2e827fb71dc75.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai reel: gym workout",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_yacht": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0bb8d559be4f41e198c7fc7c2c9d20bb.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai reel: yacht",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_heli": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5c10a1623c4f45d6909511eac3633aac.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai reel: helicopter entry",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_sheru_cricket": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d91daff3048e437d85d48f0abd877e1e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheru Bhai reel: gully cricket",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_cat_dance": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3052bcbe285e4af9b1fa915cdcc25ea3.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Reel: dancing cat",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_street_chef": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9984240824e94b92afa6cad665caa489.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Reel: NYC flaming wok chef",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_skater": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cab17962593c45f9979dea59db45ce7c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Reel: California skater",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "reel_canyon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e3d0e4106e0b4383a6cb0d0b6722caf1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Reel: Grand Canyon drone",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "song_sheru_turban": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/48a2087d5b9a404287f882cbd8d6221e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Creator song: Sheru Bhai — Turban Turban",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "song_sugar_brownies": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/fc8a3cb0ff594d68bc71813ca1fba289.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Creator song: DHARIA — Sugar & Brownies (by Monoir)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

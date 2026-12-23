@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA6QSQ6NJAVT8EJMFCKJBZBH",
+  "title": "Apple iPhone 19",
+  "url": "https://www.astrocade.com/games/apple-iphone-19/01MA6QSQ6NJAVT8EJMFCKJBZBH",
+  "rank": 3,
+  "creator": "Zorrvian11",
+  "category": "trending",
+  "description": "Apple iPhone 19 simulator with Sheru Bhai! 🦁 Real charger, 20+ working apps, Sheru Bhai's Instagram Reels and his Hindi phone call. Plug in, swipe and pick up! 📱",
+  "metrics": {
+    "plays": 641460
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1277761bcd2649fbaa7923ad947f665a.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-23_Apple-iPhone-19_01MA6QSQ6NJA/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 4010402
+  },
+  "errors": []
+}

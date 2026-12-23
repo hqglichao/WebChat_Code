@@ -1,0 +1,31 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2839f-d73f-752c-8695-1a02863f093b",
+  "title": "One Town, One Master",
+  "url": "https://loopit.me/play/game/one-town-one-master",
+  "rank": 4,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1235,
+    "orientation": "landscape",
+    "inputs": [
+      "keyboard",
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/137f3035-5805-416a-870e-bf912e9475fe/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-23_One-Town-One-Master_01a2839f-d73/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 929474
+  },
+  "errors": []
+}
