@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M75RSDVKFPTSWAGCQ1F0D25W",
+  "title": "Blast Block Sandbox",
+  "url": "https://www.astrocade.com/games/blast-block-sandbox/01M75RSDVKFPTSWAGCQ1F0D25W",
+  "rank": 4,
+  "creator": "XYR",
+  "category": "trending",
+  "description": "Fly over a blocky world, light 11 kinds of TNT with flint and steel, and blow it sky-high: nukes, fireworks, launch pads, instant forests and tunnels!",
+  "metrics": {
+    "plays": 375711
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/abe7d75d4ba94609afb77162452e9b38.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_Blast-Block-Sandbox_01M75RSDVKFP/bundle",
+    "downloaded_assets": 35,
+    "failed_assets": 0,
+    "total_bytes": 1933195
+  },
+  "errors": []
+}

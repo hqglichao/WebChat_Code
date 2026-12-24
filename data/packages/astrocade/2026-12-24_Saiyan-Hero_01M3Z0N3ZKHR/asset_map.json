@@ -1,0 +1,41 @@
+{
+  "bgm_dragonball_chill": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bgm_dragonball_chill_1667c0c7-7c98-4ab4-a9ac-75b5749c3b79.mp3",
+    "type": "audio",
+    "prompt": "Seamless looping background music inspired by Dragon Ball tropical island themes and peaceful anime adventures. Features mellow acoustic nylon guitar strumming, gentle melodic bamboo flute evoking Japanese fantasy coastal vibes, and warm melodic bass. Percussion is soft lo-fi tropical style with warm shakers, subtle bongos, and soft rim clicks. Incorporates airy chimes suggesting an ocean breeze. Relaxing tempo at 82 BPM, major key, nostalgic and sunny mood, no aggressive drums or harsh synths. High-quality instrumental arrangement.",
+    "description": "A warm, nostalgic, and chill lo-fi tropical background track for island exploration and peaceful training.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bgm_dragonball_chill_1667c0c7-7c98-4ab4-a9ac-75b5749c3b79.ogg",
+    "animation": null
+  },
+  "bgm_dragonball_battle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bgm_dragonball_battle_94a6faad-4a47-4587-be66-1c5bf8934c5c.mp3",
+    "type": "audio",
+    "prompt": "An epic, high-energy Dragon Ball anime battle background music track. Fast-paced 160 BPM, driving drums, heroic brass fanfares, aggressive slap bass, and thrilling electric guitar riffs. Include soaring synth leads reminiscent of classic Shonen martial arts soundtracks. The composition should be action-packed, intense, and pumping, featuring a clear melodic hook and dynamic rhythmic energy suitable for high-stakes fighting. Instrumental only, designed to loop seamlessly.",
+    "description": "High-energy, intense anime-style rock and orchestral hybrid music for Saiyan combat and tournament battles.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bgm_dragonball_battle_94a6faad-4a47-4587-be66-1c5bf8934c5c.ogg",
+    "animation": null
+  },
+  "bgm_dragonball_exploration": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bgm_dragonball_exploration_7fc8cf6a-a39e-4bf0-b5ac-8edb6039f3f5.mp3",
+    "type": "audio",
+    "prompt": "An original Dragon Ball Z inspired anime adventure and exploration background music. Shunsuke Kikuchi style 1990s anime soundtrack, 110 BPM, C Major. Features heroic vintage orchestral brass, warm trumpets, lush soaring anime strings, light slap bass, tropical marimba, wooden percussion, and nostalgic analog synth accents. The mood is heroic, curious, and optimistic. High-quality instrumental arrangement with a clear adventurous melody, evocative of flying over oceans and martial arts quests. Seamlessly loopable.",
+    "description": "An uplifting, 90s anime-style orchestral exploration theme for searching islands and adventuring.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/bgm_dragonball_exploration_7fc8cf6a-a39e-4bf0-b5ac-8edb6039f3f5.ogg",
+    "animation": null
+  }
+}

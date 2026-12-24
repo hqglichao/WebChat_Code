@@ -1,0 +1,523 @@
+{
+  "grass_block_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/grass_block_top_3ce26767-a589-4348-860e-2ef167bed2cf.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for a grass block top in a classic Minecraft voxel style. Use vibrant green (#7CBD6B) with subtle darker green pixel variations to suggest individual grass blades. The texture must be perfectly tileable in both directions, clean, no anti-aliasing, pixel art style.",
+    "description": "32x32 pixel texture for the top face of a grass block, vibrant green and tileable.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "grass_block_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/grass_block_side_cfdc353b-52be-4706-940e-821d12ee29e8.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for the side of a grass block in classic Minecraft style. The top third is vibrant green grass (#7CBD6B) and the bottom two-thirds is brown dirt (#8B6F47). Clean horizontal division, pixelated, tileable horizontally, no anti-aliasing.",
+    "description": "32x32 pixel texture for the side face of a grass block showing a dirt and grass transition.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "dirt_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dirt_block_b9ca7e1b-e9a1-4882-8853-73d2ca0ba144.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for a dirt block in classic Minecraft style. Use rich brown (#8B6F47) with darker and lighter brown pixel variations for soil texture. Pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for a dirt block, rich brown and earthy.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "stone_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/stone_block_2364f784-c555-477f-869d-f4bc2e3c69d7.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for a stone block in classic Minecraft style. Medium gray (#7F7F7F) with subtle rocky pixel variations. Irregular pattern, pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for a solid stone block, medium gray rocky pattern.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cobblestone_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cobblestone_block_eec7ea63-85ae-411a-af3d-0d2b2e26ce49.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for a cobblestone block in classic Minecraft style. Medium gray with visible individual rounded stones and dark mortar lines. Rough texture, pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for a cobblestone block with visible rounded stones.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sand_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/sand_block_aed37327-c823-4146-b335-26f2b6a1cd1d.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for a sand block in classic Minecraft style. Pale yellow-beige (#E0D8A7) with fine grain pixel variations. Pixelated, tileable in both directions, beach-like appearance, no anti-aliasing.",
+    "description": "32x32 pixel texture for a sand block, pale yellow-beige and grainy.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oak_log_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/oak_log_side_48c619b9-8643-45bc-bd40-c42321c602b1.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for the side of an oak log in classic Minecraft style. Warm brown (#9C6F3C) with vertical darker brown lines for bark texture. Pixelated, tileable vertically and horizontally, no anti-aliasing.",
+    "description": "32x32 pixel texture for the side of an oak log, vertical bark grain.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oak_log_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/oak_log_top_e576e4d4-309f-4cc5-8b74-56dd2a85cb5a.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for the top of an oak log in classic Minecraft style. Concentric rings radiating from center, warm brown wood tones, tree ring growth pattern. Pixelated, non-tiling, no anti-aliasing.",
+    "description": "32x32 pixel texture for the top of an oak log showing tree rings.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oak_planks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/oak_planks_68a07673-f794-4363-bd48-d2a9dfe07155.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for oak planks in classic Minecraft style. Warm oak brown (#B8945F) with horizontal wood grain and plank seams. Pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for oak wood planks with horizontal grain.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oak_leaves": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/oak_leaves_7bb64578-95bc-4aca-b2e8-0c8493aa2bba.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for oak leaves in classic Minecraft style. Medium green (#6BA854) with pixel variations for foliage. Slightly dappled appearance, pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for tree leaves, green and dappled.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "glass_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/glass_block_318523a0-ec6c-43db-9523-f38215215a56.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for a glass block in classic Minecraft style. Very light blue-white (#E8F4F8) with subtle pixel streaks for reflection. Pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for a glass block, light blue-white with highlights.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/water_block_b89b723e-779e-4fa9-843b-9e743d2a4d86.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel texture for water in classic Minecraft style. Clear inviting blue (#3F76E4) with subtle wave pixel variations. Pixelated, tileable in both directions, no anti-aliasing.",
+    "description": "32x32 pixel texture for water, clear blue with surface variation.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_0": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_0_526643a3-f390-4078-ae66-2f739c115cc6.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for stage 0 wheat crop. Small green sprouts on transparent background. Classic Minecraft voxel style, pixelated, no anti-aliasing.",
+    "description": "32x32 pixel texture for freshly planted wheat sprouts.",
+    "subtype": "object",
+    "aspect_ratio": [
+      541,
+      620
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_1": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_1_ddb30b27-1063-4889-8063-fd553bd76609.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for stage 1 wheat crop. Medium height green plants on transparent background. Classic Minecraft voxel style, pixelated, no anti-aliasing.",
+    "description": "32x32 pixel texture for growing green wheat.",
+    "subtype": "object",
+    "aspect_ratio": [
+      666,
+      841
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_2_7c996079-981a-4fc6-8068-d75a6820d505.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for stage 2 wheat crop. Tall green stalks with yellowing tips on transparent background. Classic Minecraft voxel style, pixelated, no anti-aliasing.",
+    "description": "32x32 pixel texture for nearly mature wheat with yellow tips.",
+    "subtype": "object",
+    "aspect_ratio": [
+      725,
+      895
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_3_5b57ec6f-92ef-4bcd-b3a4-eda83d68bc39.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for stage 3 fully grown wheat. Tall golden-yellow stalks ready for harvest on transparent background. Classic Minecraft voxel style, pixelated, no anti-aliasing.",
+    "description": "32x32 pixel texture for fully grown golden wheat.",
+    "subtype": "object",
+    "aspect_ratio": [
+      583,
+      818
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wooden_pickaxe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wooden_pickaxe_64411f1f-994b-4175-a97c-2f8de4f3ccf5.webp",
+    "type": "image",
+    "prompt": "Generate a 64x64 pixel image of a wooden pickaxe in classic Minecraft style. Simple blocky design, brown handle, light brown head, held at an angle for first-person view, transparent background, pixel art, no anti-aliasing.",
+    "description": "64x64 pixel wooden pickaxe tool icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      771,
+      761
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wooden_axe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wooden_axe_536a127a-79b4-4650-85d7-6e23f6fa03e1.webp",
+    "type": "image",
+    "prompt": "Generate a 64x64 pixel image of a wooden axe in classic Minecraft style. Simple blocky design, brown handle, light brown blade, held at an angle for first-person view, transparent background, pixel art, no anti-aliasing.",
+    "description": "64x64 pixel wooden axe tool icon.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      731,
+      846
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "player_hand": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/player_hand_24635c61-29de-4364-8194-b11f5578b639.webp",
+    "type": "image",
+    "prompt": "Generate a 64x64 pixel image of a blocky player arm in classic Minecraft style. Peachy skin tone with a blue sleeve, angled for first-person perspective in the bottom right, transparent background, pixel art, no anti-aliasing.",
+    "description": "64x64 pixel first-person arm and hand.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      800,
+      768
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cow_3806fab7-4c40-4c1a-be07-9cdd9146b1cf.webp",
+    "type": "image",
+    "prompt": "Generate a simple, blocky voxel cow in classic Minecraft style. White and black spotted rectangular body, blocky legs, side view, standing illustration, transparent background, pixel art, no anti-aliasing.",
+    "description": "Simple blocky cow character from a side view.",
+    "subtype": "character",
+    "aspect_ratio": [
+      798,
+      731
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pig": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/pig_e2fc45ef-07de-4da2-812c-8a683f1f36ce.webp",
+    "type": "image",
+    "prompt": "Generate a simple, blocky voxel pig in classic Minecraft style. Pink rectangular body, blocky legs, simple snout, side view, standing illustration, transparent background, pixel art, no anti-aliasing.",
+    "description": "Simple blocky pink pig character from a side view.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1119,
+      676
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chicken": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/chicken_5d243783-3958-4a03-a91f-8c39a5a4a56a.webp",
+    "type": "image",
+    "prompt": "Generate a simple, blocky voxel chicken in classic Minecraft style. White body, red comb on head, side view, standing illustration, transparent background, pixel art, no anti-aliasing.",
+    "description": "Simple blocky white chicken character from a side view.",
+    "subtype": "character",
+    "aspect_ratio": [
+      625,
+      753
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "block_break_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/block_break_sound_3cc601c1-a5df-4552-bdb7-4a09b46a9eb9.mp3",
+    "type": "audio",
+    "prompt": "Create a short, crunchy, and tactile block breaking sound effect. It should have a crisp, low-frequency 'thud' followed by the sound of small debris scattering. Similar to breaking a block in a voxel-based sandbox game. Clean, punchy, and satisfying for repeated use.",
+    "description": "A chunky, satisfying sound effect for breaking blocks like stone or dirt.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.36,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/block_break_sound_3cc601c1-a5df-4552-bdb7-4a09b46a9eb9.ogg",
+    "animation": null
+  },
+  "block_place_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/block_place_sound_b8b7f175-44ce-4c93-a1f3-0ffeb2a83716.mp3",
+    "type": "audio",
+    "prompt": "A quick, solid 'thump' sound effect representing a heavy block being placed on the ground. Muffled but impactful, with a slight wooden or earthy resonance. No echo, very immediate attack, suitable for fast building mechanics.",
+    "description": "A solid and immediate sound effect for placing a block in the world.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.16,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/block_place_sound_b8b7f175-44ce-4c93-a1f3-0ffeb2a83716.ogg",
+    "animation": null
+  },
+  "footstep_grass": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/footstep_grass_ca1de8cb-5129-4051-a5ce-cf3c0eb5ca53.mp3",
+    "type": "audio",
+    "prompt": "A single, soft footstep sound on lush grass and dry dirt. Light rustling texture with a dull impact. It should be quiet and non-intrusive, designed to be played in a sequence for walking animations in a first-person perspective.",
+    "description": "A subtle, muffled footstep sound for walking on grass surfaces.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.84,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/footstep_grass_ca1de8cb-5129-4051-a5ce-cf3c0eb5ca53.ogg",
+    "animation": null
+  },
+  "tool_swing_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/tool_swing_sound_4d868139-14c2-4241-859b-1d25fe70cea9.mp3",
+    "type": "audio",
+    "prompt": "A quick, airy 'whoosh' sound effect. High-frequency swish representing a tool cutting through the air. Short duration, light and crisp, without any metallic ringing or heavy weight.",
+    "description": "A light whoosh sound for swinging tools like axes or pickaxes.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.98,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/tool_swing_sound_4d868139-14c2-4241-859b-1d25fe70cea9.ogg",
+    "animation": null
+  },
+  "crop_harvest_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/crop_harvest_sound_848f0ad1-9714-4029-8901-1b7c68c607fa.mp3",
+    "type": "audio",
+    "prompt": "A high-pitched, satisfying 'pop' or 'pluck' sound effect. Suggests the successful collection of a plant or item. Clean, bright, and rewarding, with a very short decay. Minimalist and cheerful.",
+    "description": "A cheerful popping sound for harvesting fully grown wheat crops.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.72,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/crop_harvest_sound_848f0ad1-9714-4029-8901-1b7c68c607fa.ogg",
+    "animation": null
+  },
+  "background_music": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/background_music_32d77498-93b8-4c27-b9b2-5dc72bc580a3.mp3",
+    "type": "audio",
+    "prompt": "A calm, peaceful, and nostalgic background track for a creative sandbox game. Features a slow, minimal piano melody with plenty of reverb and soft, warm ambient pads in the background. Vibe is lonely but comforting, similar to classic C418 compositions. 80-90 BPM, gentle dynamics, looping seamlessly.",
+    "description": "Peaceful and nostalgic ambient piano music for creative building.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 90.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/background_music_32d77498-93b8-4c27-b9b2-5dc72bc580a3.ogg",
+    "animation": null
+  },
+  "ui_click_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ui_click_sound_0a605c4c-8dd8-4949-ba7f-76bb7f53088c.mp3",
+    "type": "audio",
+    "prompt": "A tiny, sharp digital click sound effect. Extremely short duration, high-frequency, similar to a physical button press or a classic 8-bit menu selection sound. Clean and responsive.",
+    "description": "A sharp, clean click for menu navigation and inventory selection.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.59,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ui_click_sound_0a605c4c-8dd8-4949-ba7f-76bb7f53088c.ogg",
+    "animation": null
+  },
+  "player_hurt_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/player_hurt_sound_568dd4f6-175d-4017-8168-3bb81c039b70.mp3",
+    "type": "audio",
+    "prompt": "Retro 8-bit style player hurt sound effect. A quick, low-fidelity 'oof' vocal grunt combined with a soft, punchy impact noise. Very short duration, sharp attack, immediate decay. Minimalist and chunky, reminiscent of classic block-building games. No background noise, no music, clean one-shot sample.",
+    "description": "Short retro 'oof' grunt with a soft punchy impact for player damage feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.48,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/player_hurt_sound_568dd4f6-175d-4017-8168-3bb81c039b70.ogg",
+    "animation": null
+  },
+  "zombie_groan_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/zombie_groan_sound_4d633430-441b-4639-9eef-4be659f9a54b.mp3",
+    "type": "audio",
+    "prompt": "Low, raspy zombie groan sound effect, stylized for a blocky voxel game. The sound should be slightly creepy but not overly gory or realistic, with a bit of a hollow, low-fidelity digital texture. Short, single vocalization with a breathy, gravelly finish. Suitable for an enemy idle or detection sound.",
+    "description": "A low, raspy zombie groan for a blocky-style game, creepy yet stylized.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.96,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/zombie_groan_sound_4d633430-441b-4639-9eef-4be659f9a54b.ogg",
+    "animation": null
+  },
+  "eat_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/eat_sound_4499563e-1eea-4510-b61a-15ca20b55e9a.mp3",
+    "type": "audio",
+    "prompt": "Retro 8-bit style crunchy eating sound effect, two to three rapid munching sounds, sharp pixelated bite textures, cheerful and satisfying, low-fidelity arcade aesthetic, clean one-shot with no background noise, suitable for a voxel or block-based game.",
+    "description": "A quick, cheerful retro-style crunchy eating sound effect for consuming food items.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.99,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/eat_sound_4499563e-1eea-4510-b61a-15ca20b55e9a.ogg",
+    "animation": null
+  },
+  "creeper_hiss_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/creeper_hiss_sound_2ed10f67-5156-42e7-bc51-592b9ca64c10.mp3",
+    "type": "audio",
+    "prompt": "One-shot sound effect of a lit fuse sizzling. A sharp, white-noise based 'sssss' sound that rises in intensity and volume over 1.5 seconds. Tense, high-frequency sizzle with a building pressure feel. No musical elements, clean and dry for in-game proximity usage, evocative of a blocky-style monster about to explode.",
+    "description": "A tense, rising fuse hiss sound effect indicating an imminent explosion, similar to a creeper's warning.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.94,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/creeper_hiss_sound_2ed10f67-5156-42e7-bc51-592b9ca64c10.ogg",
+    "animation": null
+  },
+  "explosion_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/explosion_sound_c89b3911-96ab-4d8c-b602-531b5a682275.mp3",
+    "type": "audio",
+    "prompt": "Punchy, booming retro video game explosion sound effect. Low-fidelity, 8-bit style with a sharp initial blast followed by a crunchy, rumbling tail of falling debris and stone. Similar to TNT blowing up blocks in a voxel sandbox game. High impact, satisfying, 1.5 seconds of duration with a natural decay, no background music.",
+    "description": "A punchy, booming retro explosion with crunchy debris, used for TNT or block destruction.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.32,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/explosion_sound_c89b3911-96ab-4d8c-b602-531b5a682275.ogg",
+    "animation": null
+  },
+  "advancement_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/advancement_sound_913ab391-4424-4e4b-9b50-d9346209cbd8.mp3",
+    "type": "audio",
+    "prompt": "One-shot triumphant achievement-unlocked jingle for a blocky sandbox game. Bright, shimmering chime and bell arpeggio ascending in pitch. Cheerful, rewarding, and high-quality game UI style. 1.2 seconds of sound with a clean crystalline texture and a soft shimmer decay. Positive reinforcement feedback, similar to classic adventure game discovery sounds.",
+    "description": "A triumphant and bright chime jingle for unlocking achievements or reaching milestones.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.76,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/advancement_sound_913ab391-4424-4e4b-9b50-d9346209cbd8.ogg",
+    "animation": null
+  }
+}

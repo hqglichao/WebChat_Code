@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MABBMQCQ9DD3SRJP4F8BW652",
+  "title": "Steve Robot Transformation",
+  "url": "https://www.astrocade.com/games/steve-robot-transformation/01MABBMQCQ9DD3SRJP4F8BW652",
+  "rank": 10,
+  "creator": "JaytheCreator",
+  "category": "trending",
+  "description": "Transform Steve into 5 giant blocky battle robots, each with 6 abilities and its own flight system. Fly, smash buildings and launch mobs in a destructible voxel world!",
+  "metrics": {
+    "plays": 74234
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a8796959b4514c61873a9374b52605e6.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_Steve-Robot-Transformation_01MABBMQCQ9D/bundle",
+    "downloaded_assets": 55,
+    "failed_assets": 0,
+    "total_bytes": 1836932
+  },
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M3Z0N3ZKHRKQMRQY4YAYK34M",
+  "title": "Saiyan Hero",
+  "url": "https://www.astrocade.com/games/saiyan-hero/01M3Z0N3ZKHRKQMRQY4YAYK34M",
+  "rank": 2,
+  "creator": "ProbablyWorks",
+  "category": "top_picks",
+  "description": "Explore turtle island and train your KI to reach the Ultra Instinct",
+  "metrics": {
+    "plays": 1007860
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dc4c9b9729ac48538fac883149d85b6b.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_Saiyan-Hero_01M3Z0N3ZKHR/bundle",
+    "downloaded_assets": 3,
+    "failed_assets": 0,
+    "total_bytes": 2332813
+  },
+  "errors": []
+}

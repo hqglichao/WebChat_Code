@@ -1,0 +1,41 @@
+{
+  "id": 4227209361,
+  "rootPlaceId": 11942767512,
+  "name": "obby but you shrink every stage",
+  "description": "An obby where you get smaller each stage until you are an atom! 🐜⚛\ncurrent stages: 170\n\nUI Update 12/19/2026\nNew Fusion Coil + Gift coils, trails and skips to other players. Skip packs are saved, use them whenever you want, free skip every 15 minutes you play. Brand new shop and Inventory UI. +10 Stages.\n",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 453423738,
+    "name": "Unrealith",
+    "type": "User",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 23885,
+  "visits": 43674552,
+  "maxPlayers": 16,
+  "created": "2022-12-27T17:35:33.763Z",
+  "updated": "2026-12-21T01:09:57.35Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR6",
+  "genre": "All",
+  "genre_l1": "Obby & Platformer",
+  "genre_l2": "",
+  "untranslated_genre_l1": "obby_and_platformer",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 76771,
+  "canonicalUrlPath": "/games/11942767512/obby-but-you-shrink-every-stage",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

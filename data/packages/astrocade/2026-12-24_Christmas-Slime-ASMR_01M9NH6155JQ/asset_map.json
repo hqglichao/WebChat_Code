@@ -1,0 +1,367 @@
+{
+  "bottle_clearglue": {
+    "type": "image",
+    "aspect_ratio": [
+      521,
+      1234
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3CE1SXN02THDAJSDQH1FJ_3f97f2ae-5b1c-4183-a692-5807e4afc3b9_a59c2f6a-27eb-4e1c-a603-69574071448c.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "bottle_whiteglue": {
+    "type": "image",
+    "aspect_ratio": [
+      570,
+      1268
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3CFGT997SDPR2D3QM0QES_d141c0b6-34df-4b89-a725-6a20104c7ed2_72965e4f-7090-4746-8da4-bf95400b402b.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "bottle_activator": {
+    "type": "image",
+    "aspect_ratio": [
+      440,
+      1388
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3CG9VR5TPFEE81N5D16Z7_ddd451ba-b1bb-41ff-95d8-c8d14e314b3d_c091f503-6e16-4ec8-9fd8-8a54ec895f4b.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "jar_snow": {
+    "type": "image",
+    "aspect_ratio": [
+      788,
+      928
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3CHGGVYKQDGPTXVWAN3SV_d708f38f-d62f-49dd-ad45-6652231ec7b1_d639652c-7272-49d0-bf9d-f7bbc69c44a4.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "dye_pink": {
+    "type": "image",
+    "aspect_ratio": [
+      400,
+      1218
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3CJVSNAHAKT2XP5X9ANC7_aa7f229a-3776-457a-a13b-fa9e8bf1736c_6a29b4a5-cbe9-4ccb-b071-e428a190bd62.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "dye_purple": {
+    "type": "image",
+    "aspect_ratio": [
+      394,
+      1227
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3CZQC52YJRNQGC7JMX8QK_0ff9e812-2b3b-4aff-a9bd-3ef3927d7938_99b3c056-77fd-4cb0-8091-ff5b114f2dae.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "dye_blue": {
+    "type": "image",
+    "aspect_ratio": [
+      385,
+      1222
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3D1AHF045EZBHSDHW5BY2_30585efe-1136-46d5-9558-e64b5f4c826b_0e5817dd-18a5-4352-9c3b-539e13e9de0a.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "dye_mint": {
+    "type": "image",
+    "aspect_ratio": [
+      419,
+      1367
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3D2J2RBXQEGZB61PDBANN_6761c802-c0bd-4d27-b3d4-e1c009007516_b0c8b235-7dfb-49da-8d4e-5088d7ffc1de.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "shaker_gold": {
+    "type": "image",
+    "aspect_ratio": [
+      552,
+      922
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3GF9WKSJA8KEPN3MPJVD0_19a2eab0-7a7d-4f83-b34d-43a2b994e216_28870f26-6c00-431a-b798-6bcff5cde312.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "tool_spatula": {
+    "type": "image",
+    "aspect_ratio": [
+      321,
+      1400
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3GGNN5NAAF6CRZW1W9ZVQ_4a7a426b-0d7f-43fb-b65f-e22660d934eb_196b2403-0371-4edc-8bdb-c69100975d0f.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "top_beads": {
+    "type": "image",
+    "aspect_ratio": [
+      729,
+      802
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3GHARSFCKZK0YQZBX46SY_4451f9b4-384e-4431-beba-37e0e0d73f22_e302a9a5-7c64-46bb-bb15-386fc321d022.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "top_pearl": {
+    "type": "image",
+    "aspect_ratio": [
+      734,
+      728
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M8A3QD4QR5F6BKXDM3AJ5DEK_6ba0024b-475b-49d4-a766-f613862f7900_eea995c8-e32f-4461-95b5-97f06ced30ad.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "hand_finger": {
+    "type": "image",
+    "aspect_ratio": [
+      602,
+      1307
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M80AH6KNEMXAEJZYETBS76JC_567fca2c-df1e-4a4d-bd6a-372a742f79b7_47823b37-0059-43ea-9181-2047faa63aec.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "snd_clear": {
+    "type": "audio",
+    "duration_secs": 9.75,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M89Z9BE4B7H1GKGBBGKMS0QW_866f1fa8-2443-486b-8473-1e936c569a59_318331b4-d52c-4c48-bae7-74c65bc38200.mp3"
+  },
+  "snd_cloud": {
+    "type": "audio",
+    "duration_secs": 9.44,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M89Z9C4G2XBW9DT03S8XFMWS_d2933053-d0be-4797-868a-055fd70efc40_0f8df8e3-04b2-4e9a-9baa-de8f9f9efb7b.mp3"
+  },
+  "snd_pops": {
+    "type": "audio",
+    "duration_secs": 5.19,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M89Z9DD41T5H50GMD2TW8B5M_d33a421f-a02d-4261-9c38-56923b71557f_b21afc20-ddaf-402e-a95b-5f65fc410537.mp3"
+  },
+  "snd_poke": {
+    "type": "audio",
+    "duration_secs": 1.89,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M89Z9JXWN5JFWWB1FXWFF48K_22691647-93d9-4cd7-b787-ee566626c237_1d2b3c23-34e4-4511-8db9-6a2c4f760cd8.mp3"
+  },
+  "snd_stretch": {
+    "type": "audio",
+    "duration_secs": 5.79,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M89Z9MK7KAVZ69WMXKZRM45D_f21e275a-c607-4e15-bbab-6683261e42c1_85307a95-3009-4f56-acf6-f5d4c36d6a86.mp3"
+  },
+  "snd_beads": {
+    "type": "audio",
+    "duration_secs": 9.71,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M8A3QEJFJ6BYX0SN9QHSETMC_1f69ffcb-75e9-476c-86da-ffeebd271645_8c1307e5-14ae-4521-9814-13820c055838.mp3"
+  },
+  "sfx_pour": {
+    "type": "audio",
+    "duration_secs": 5,
+    "loop": true,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M80BF2SDZM22M38YHR0HAWJ0_5631a2f5-cd58-4bd6-accd-675b93796c14_f63c820f-2fd7-4640-a435-43beb2fe7f28.mp3"
+  },
+  "sfx_stir": {
+    "type": "audio",
+    "duration_secs": 4.95,
+    "loop": true,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M80BF41VZ7DTB7N6GSQ13FNK_c115464f-2a2d-4144-a782-42a32384a35f_504960ff-abc4-456e-ae0f-36efc8f0e967.mp3"
+  },
+  "sfx_drip": {
+    "type": "audio",
+    "duration_secs": 1.13,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M80C85B2GG6H73CC72ZYWA59_f6b0b214-6dd1-47cb-87ba-5f6f911c6aa5_9dd38d19-9bd2-46a5-bced-44fc51e6e9e6.mp3"
+  },
+  "sfx_drop": {
+    "type": "audio",
+    "duration_secs": 1.91,
+    "loop": false,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M80BX49003H0A6G52SQK4WY3_760181ac-ce94-422d-ad69-b09905962bd0_e1fce1ce-69d2-48fb-b80d-c280ed03423e.mp3"
+  },
+  "sfx_powder": {
+    "type": "audio",
+    "duration_secs": 4,
+    "loop": true,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M80BX3K8RFDJHK0GSHKVVXW3_356556f9-15f0-4028-b398-5198a9eee8c3_b1c109a7-9f47-444a-bd8e-b50c635fffc1.mp3"
+  },
+  "bg_table": {
+    "type": "image",
+    "aspect_ratio": [
+      843,
+      1264
+    ],
+    "subtype": "background",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGRNPVPW6RE56X4R6BZR4M_59cb03e0-f731-413c-afd8-a2782378192b_728418ca-a0bb-445a-8cfb-8eb90e54b301.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "bg_bowl": {
+    "type": "image",
+    "aspect_ratio": [
+      843,
+      1264
+    ],
+    "subtype": "background",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGRPD7XFVKD5JZVZSG7EY6_09daab47-fa8a-42cd-8232-9beb0c6ae911_856d81c1-b49f-4685-b5ee-794fab30756f.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "bg_side": {
+    "type": "image",
+    "aspect_ratio": [
+      843,
+      1264
+    ],
+    "subtype": "background",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGRQQQF7CAEKKGSPETSPXC_2634d74d-2bd6-42c4-a57f-8803d526cf99_5a26bc2d-2ae4-451d-95aa-8b5652707f1b.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "dye_red": {
+    "type": "image",
+    "aspect_ratio": [
+      415,
+      1264
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGRRDPE0NY76CZQFNE3DPZ_14d96a52-732e-47b9-9926-7b7fe66013c1_d0c16acf-c4bb-4cc0-9029-966a28e5e6f2.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "dye_green": {
+    "type": "image",
+    "aspect_ratio": [
+      415,
+      1259
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGRS3F5PS35MM9PDMGDVZ4_d7c6957a-e92e-4dfc-a7dd-9af182d0a9fb_e03ea886-5001-42a7-a92f-edc613ae1cfb.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "shaker_xmas": {
+    "type": "image",
+    "aspect_ratio": [
+      664,
+      1264
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGRSRQJP503RZBH29MB6T3_5418e21c-213f-4020-84d2-41b0a7eab93e_3f53473d-8f15-4ea1-9d8e-f5caa0672ac0.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "shaker_snow": {
+    "type": "image",
+    "aspect_ratio": [
+      635,
+      1264
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGSCGXS31QNQE3NXCZ2YGW_6bf7ce11-b0fa-4694-8261-48118d14715f_66c1661b-326a-46df-9061-40041425f75b.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "top_candycane": {
+    "type": "image",
+    "aspect_ratio": [
+      695,
+      698
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGSD5BXNSMGXCZT4V0YGDD_06c6ee24-f31d-4725-a223-91ff3a2fa703_b5f6a1ae-85ec-4859-bd4f-b59c5d586f7c.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "top_gingerbread": {
+    "type": "image",
+    "aspect_ratio": [
+      590,
+      732
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGX02H5VGF9HTR73HKNQG7_ddb50305-421b-429a-810f-5f677a269e00_208b497d-b1d3-40ef-b249-9957e68b6d76.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "top_ornament": {
+    "type": "image",
+    "aspect_ratio": [
+      692,
+      698
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGX1AQY5DB9RNYF38VZ05T_d4e308dc-c991-46ab-a410-e299cf381a89_5d69fb6f-e431-4e09-9d48-ee6f01b40503.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "top_xtree": {
+    "type": "image",
+    "aspect_ratio": [
+      560,
+      698
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NGX2QPD3AK9TWR918MR2M1_a14841d3-529e-4f79-8e4c-06b07de545d9_feea83cb-7946-4c52-9166-ae52bb70f1ec.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "bgm_xmas": {
+    "type": "audio",
+    "duration_secs": 49.2263125,
+    "loop": true,
+    "subtype": "music",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M9NGZXTZNKB04YX12EAAJJRG_4919f674-81ef-4662-9dad-92e0667c5dd7_8efe8a13-3650-45fd-8128-b4f3b0bd2ad4.mp3",
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M9NGZXTZNKB04YX12EAAJJRG_4919f674-81ef-4662-9dad-92e0667c5dd7_8efe8a13-3650-45fd-8128-b4f3b0bd2ad4.ogg"
+  },
+  "bottle_softener": {
+    "type": "image",
+    "aspect_ratio": [
+      402,
+      1067
+    ],
+    "subtype": "object",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9NQCZ9BSYRTG14MERTE2BC3_450f3598-d126-4bb8-9590-b6c185da0581_f438717d-2d08-46e4-b148-7b13963b0697.webp",
+    "animation": null,
+    "compression_suggestion": "original"
+  },
+  "bg_table_dark": {
+    "animation": null,
+    "aspect_ratio": [
+      843,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "description": "dark rustic wood christmas table",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "dark rustic wood christmas table",
+    "subtype": "background",
+    "type": "image",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9PAGYDY3DJW4WG65BEY10MW_a442f442-7221-4baa-80e1-6551580cf7d6_bbc81b73-8951-433c-ae89-7246800883d8.webp"
+  }
+}

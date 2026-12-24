@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "4227209361",
+  "title": "obby but you shrink every stage",
+  "url": "https://www.roblox.com/games/11942767512",
+  "rank": 10,
+  "creator": "Unrealith",
+  "category": "All",
+  "description": "An obby where you get smaller each stage until you are an atom! 🐜⚛\ncurrent stages: 170\n\nUI Update 12/19/2026\nNew Fusion Coil + Gift coils, trails and skips to other players. Skip packs are saved, use them whenever you want, free skip every 15 minutes you play. Brand new shop and Inventory UI. +10 Stages.",
+  "metrics": {
+    "playing": 23832,
+    "visits": 43674552,
+    "favorites": 76771,
+    "up_votes": 14209,
+    "down_votes": 7948,
+    "like_ratio_pct": 64.1
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

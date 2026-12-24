@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9NH6155JQHDW1T9W18ZD2FC",
+  "title": "Christmas Slime ASMR",
+  "url": "https://www.astrocade.com/games/christmas-slime-asmr/01M9NH6155JQHDW1T9W18ZD2FC",
+  "rank": 7,
+  "creator": "eightfeet",
+  "category": "trending",
+  "description": "Make cozy Christmas slime from scratch: red and green glitter, snowflake sequins, candy and gingerbread toppings. Then squish, stretch and lift it!",
+  "metrics": {
+    "plays": 88349
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_97da0b3a-bade-4e2b-8ae3-f9ca67db59ad.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_Christmas-Slime-ASMR_01M9NH6155JQ/bundle",
+    "downloaded_assets": 38,
+    "failed_assets": 0,
+    "total_bytes": 4013436
+  },
+  "errors": []
+}

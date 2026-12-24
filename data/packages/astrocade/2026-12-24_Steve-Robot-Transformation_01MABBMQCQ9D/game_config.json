@@ -1,0 +1,46 @@
+{
+  "physics": {
+    "gravity": 28,
+    "tntPower": 4.5,
+    "megaTntPower": 8,
+    "bounceStrength": 22,
+    "launcherStrength": 24,
+    "slapStrength": 16,
+    "holeStrength": 150,
+    "holeLife": 10,
+    "nukePower": 16,
+    "nukeFuse": 5,
+    "cannonPower": 4,
+    "cannonReload": 2.6,
+    "cannonsTargetSteve": true,
+    "arrowSpeed": 34,
+    "arrowDamage": 2,
+    "iceDuration": 2.4,
+    "rocketPower": 3.5,
+    "shotgunPellets": 8,
+    "lightningDamage": 3,
+    "gravityThrow": 26
+  },
+  "steve": {
+    "walkSpeed": 4.6,
+    "shirtColor": "#14a7b0",
+    "pantsColor": "#3c3aa0",
+    "animSpeed": 1
+  },
+  "world": {
+    "seed": 1337,
+    "skyColor": "#8ec5ff"
+  },
+  "audio": {
+    "music": true,
+    "sfx": true
+  },
+  "spawn": [
+    65.5,
+    16,
+    68.5
+  ],
+  "graphics": {
+    "quality": "auto"
+  }
+}

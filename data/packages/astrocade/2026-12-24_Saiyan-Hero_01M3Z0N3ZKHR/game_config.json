@@ -1,0 +1,43 @@
+{
+  "template": "ki",
+  "title": "Super Ki Heroes",
+  "player": {
+    "walkSpeed": 18,
+    "jumpHeight": 7.2,
+    "respawnDelay": 2,
+    "outfit": "scout",
+    "avatar": null
+  },
+  "camera": {
+    "distance": 26,
+    "pitch": 0.55,
+    "fov": 70,
+    "autoFollow": 1.2
+  },
+  "world": {
+    "sky": "day",
+    "gravity": 196.2,
+    "quality": "auto",
+    "voidY": -80,
+    "style": "toon",
+    "outline": 0.11,
+    "edge": 0.07
+  },
+  "obby": {
+    "coinValue": 1,
+    "spinnerSpeed": 1.6,
+    "conveyorSpeed": 22
+  },
+  "simulator": {
+    "orbValue": 1,
+    "orbRespawn": 6,
+    "backpackBase": 25,
+    "zone2Price": 150,
+    "zone3Price": 1200,
+    "rebirthCost": 5000
+  },
+  "ki": {
+    "mult": 1,
+    "coinMul": 1
+  }
+}

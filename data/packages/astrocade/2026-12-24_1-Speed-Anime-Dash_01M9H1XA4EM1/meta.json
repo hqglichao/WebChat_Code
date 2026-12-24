@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9H1XA4EM17K1ZYMMXAVNWAB",
+  "title": "+1 Speed Anime Dash",
+  "url": "https://www.astrocade.com/games/1-speed-anime-dash/01M9H1XA4EM17K1ZYMMXAVNWAB",
+  "rank": 8,
+  "creator": "wcs",
+  "category": "top_picks",
+  "description": "Every step = +1 speed! Dash through 5 anime worlds of keycap stages, cash in wins, hatch pets and rebirth to go even faster.",
+  "metrics": {
+    "plays": 83012
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_e1f6f02d-bfdd-4cb7-9dc2-ca51236aa99b.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_1-Speed-Anime-Dash_01M9H1XA4EM1/bundle",
+    "downloaded_assets": 13,
+    "failed_assets": 0,
+    "total_bytes": 2324541
+  },
+  "errors": []
+}

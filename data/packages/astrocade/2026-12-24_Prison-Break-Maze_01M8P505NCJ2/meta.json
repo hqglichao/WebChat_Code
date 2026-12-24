@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8P505NCJ2ZZZAYGB321X4Z5",
+  "title": "Prison Break Maze",
+  "url": "https://www.astrocade.com/games/prison-break-maze/01M8P505NCJ2ZZZAYGB321X4Z5",
+  "rank": 6,
+  "creator": "Pro_G",
+  "category": "trending",
+  "description": "Draw solid paths to walk and dotted lines to tiptoe past guards, spikes, and blinking lasers! Grab the key and escape 20 hand-drawn prison mazes.",
+  "metrics": {
+    "plays": 229560
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/178cae0ce91546acb8189aefc5d82632.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_Prison-Break-Maze_01M8P505NCJ2/bundle",
+    "downloaded_assets": 14,
+    "failed_assets": 0,
+    "total_bytes": 1448662
+  },
+  "errors": []
+}

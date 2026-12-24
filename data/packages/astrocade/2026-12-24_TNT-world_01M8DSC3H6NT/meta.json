@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8DSC3H6NT2FYYFGMH7KM6AA",
+  "title": "TNT world",
+  "url": "https://www.astrocade.com/games/tnt-world/01M8DSC3H6NT2FYYFGMH7KM6AA",
+  "rank": 5,
+  "creator": "georg1222",
+  "category": "top_picks",
+  "description": "Created with Astrocade!",
+  "metrics": {
+    "plays": 353979
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/58812350-90a1-7076-f23d-1d3462ece1be/1795792956002_01M8ESKTK23H7XQTZ52BC7P5W1.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_TNT-world_01M8DSC3H6NT/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 3791129
+  },
+  "errors": []
+}

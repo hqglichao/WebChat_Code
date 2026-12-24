@@ -1,0 +1,12 @@
+{
+  "game_id": "01MABBMQCQ9DD3SRJP4F8BW652",
+  "title": "Steve Robot Transformation",
+  "description": "Transform Steve into 5 giant blocky battle robots, each with 6 abilities and its own flight system. Fly, smash buildings and launch mobs in a destructible voxel world!",
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a8796959b4514c61873a9374b52605e6.webp",
+  "created_at": 1797825127.0,
+  "updated_at": 1797831415114.837,
+  "art_style": null,
+  "is_remix": true,
+  "base_game_id": "01M950DCJ4XS34919BK68120Y0",
+  "code_minified": true
+}

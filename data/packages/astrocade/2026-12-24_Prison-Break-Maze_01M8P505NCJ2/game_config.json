@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "walkSpeed": 2.9,
+    "sneakSpeed": 1.25,
+    "guardSpeedScale": 1.0,
+    "visionScale": 1.0,
+    "accentColor": "#FF6B1A",
+    "inkColor": "#1A1A1A",
+    "musicVolume": 0.4,
+    "sfxVolume": 0.8
+  },
+  "customLevels": {}
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8A14YV8ZK7FBY6T78FX8VZR",
+  "title": "Crash the Plane!",
+  "url": "https://www.astrocade.com/games/crash-the-plane/01M8A14YV8ZK7FBY6T78FX8VZR",
+  "rank": 9,
+  "creator": "Voxels",
+  "category": "top_picks",
+  "description": "Fly planes into cities, mountains and the sea! Rip off wings, tails and engines, launch the crash-test dummies and suitcases, and earn cash for bigger planes.",
+  "metrics": {
+    "plays": 78278
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1795633101403_01M8A15EJVHXA14492MF6ERC67.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-24_Crash-the-Plane_01M8A14YV8ZK/bundle",
+    "downloaded_assets": 29,
+    "failed_assets": 0,
+    "total_bytes": 1316487
+  },
+  "errors": []
+}
