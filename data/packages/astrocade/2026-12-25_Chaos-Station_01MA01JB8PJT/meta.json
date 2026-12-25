@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA01JB8PJTXN02H1MGCB125A",
+  "title": "Chaos Station",
+  "url": "https://www.astrocade.com/games/chaos-station/01MA01JB8PJTXN02H1MGCB125A",
+  "rank": 3,
+  "creator": "didikillkong",
+  "category": "trending",
+  "description": "Fill up, scrub the mud… or slap rude drivers, throw tomatoes and catch wanted bandits! Run the most chaotic gas station in the desert.",
+  "metrics": {
+    "plays": 271583
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dd3916f33fcd409bbdf6319693a582d4.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_Chaos-Station_01MA01JB8PJT/bundle",
+    "downloaded_assets": 16,
+    "failed_assets": 0,
+    "total_bytes": 981441
+  },
+  "errors": []
+}

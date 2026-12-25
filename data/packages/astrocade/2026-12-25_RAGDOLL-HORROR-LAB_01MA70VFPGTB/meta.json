@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA70VFPGTBF62SFPRHHGJ3WH",
+  "title": "RAGDOLL HORROR LAB",
+  "url": "https://www.astrocade.com/games/ragdoll-horror-lab/01MA70VFPGTBF62SFPRHHGJ3WH",
+  "rank": 6,
+  "creator": "NexorPlay",
+  "category": "trending",
+  "description": "A dark horror ragdoll sandbox: test 71 creepy gadgets on Dummo across haunted labs, beat 55 missions and 5 bosses, earn coins and unlock skins!",
+  "metrics": {
+    "plays": 160769
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/faba58bb720748488dda400a6896d6e4.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_RAGDOLL-HORROR-LAB_01MA70VFPGTB/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 1372213
+  },
+  "errors": []
+}

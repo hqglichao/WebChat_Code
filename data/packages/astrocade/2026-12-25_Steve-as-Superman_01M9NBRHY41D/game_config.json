@@ -1,0 +1,44 @@
+{
+  "world": {
+    "size": 256,
+    "seed": 7,
+    "trees": [],
+    "dayLength": 8,
+    "alwaysDay": false
+  },
+  "player": {
+    "moveSpeed": 4.3,
+    "jumpPower": 8.4,
+    "lookSensitivity": 1,
+    "fov": 75,
+    "autoJump": true,
+    "flySpeed": 11
+  },
+  "visuals": {
+    "skyColor": "#8fcdfa",
+    "fogDistance": 220,
+    "clouds": true,
+    "spawnBeacon": true
+  },
+  "audio": {
+    "music": true,
+    "musicVolume": 0.5,
+    "ambience": true,
+    "ambienceVolume": 0.6
+  },
+  "mobs": {
+    "zombie": 4,
+    "skeleton": 3,
+    "creeper": 3,
+    "spider": 3,
+    "enderman": 2,
+    "golem": 3,
+    "citizen": 34,
+    "pig": 3,
+    "cow": 3,
+    "sheep": 3,
+    "chicken": 4,
+    "dog": 5,
+    "horse": 3
+  }
+}

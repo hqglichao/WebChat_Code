@@ -1,0 +1,12 @@
+{
+  "carsPerDay": 5,
+  "patienceSeconds": 55,
+  "pumpRate": 3,
+  "fuelPrice": 3,
+  "washReward": 8,
+  "doorScrap": 15,
+  "rudeChance": 0.25,
+  "skyColor": "#7cc4ff",
+  "pumpColor": "#ffc233",
+  "music": true
+}

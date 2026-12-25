@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9NBRHY41DKMJRX16V490WTD",
+  "title": "Steve as Superman",
+  "url": "https://www.astrocade.com/games/steve-as-superman/01M9NBRHY41DKMJRX16V490WTD",
+  "rank": 7,
+  "creator": "Killerdrone",
+  "category": "top_picks",
+  "description": "Minecraft Steve becomes Superman in a giant blocky Metropolis: fly, super-speed and punch through buildings, burn with heat vision, freeze rivers, hurl boulders. Survival or Creative!",
+  "metrics": {
+    "plays": 144176
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/62ac61ae39d94c80b4078f9d6dd73bc5.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_Steve-as-Superman_01M9NBRHY41D/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 2765230
+  },
+  "errors": []
+}

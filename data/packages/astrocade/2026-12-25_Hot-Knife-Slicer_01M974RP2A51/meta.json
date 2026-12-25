@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M974RP2A519D77KMBZMPFPGN",
+  "title": "Hot Knife Slicer!",
+  "url": "https://www.astrocade.com/games/hot-knife-slicer/01M974RP2A519D77KMBZMPFPGN",
+  "rank": 8,
+  "creator": "uch455",
+  "category": "top_picks",
+  "description": "Heat your knife on fires, slice through butter, cheese, diamond and beyond! Buy hotter knives, rebirth and go deeper.",
+  "metrics": {
+    "plays": 108177
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_05fe5eb4-1107-4a0c-95ab-9f9f973062b3.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_Hot-Knife-Slicer_01M974RP2A51/bundle",
+    "downloaded_assets": 17,
+    "failed_assets": 0,
+    "total_bytes": 880356
+  },
+  "errors": []
+}

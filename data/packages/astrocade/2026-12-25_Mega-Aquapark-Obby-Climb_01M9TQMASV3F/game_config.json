@@ -1,0 +1,11 @@
+{
+  "title": "Mega Aquapark Obby Climb",
+  "debug": false,
+  "audio": {
+    "masterVolume": 80,
+    "musicVolume": 50
+  },
+  "world": {
+    "quality": "auto"
+  }
+}

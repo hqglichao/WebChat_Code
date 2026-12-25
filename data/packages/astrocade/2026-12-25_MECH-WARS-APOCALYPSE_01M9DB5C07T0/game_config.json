@@ -1,0 +1,12 @@
+{
+  "world": {
+    "seed": 7,
+    "mountainHeight": 1,
+    "treeDensity": 1
+  },
+  "player": {
+    "speed": 30,
+    "spawnX": -1110,
+    "spawnZ": 1570
+  }
+}

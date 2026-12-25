@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9DB5C07T0PZW0X8FY83WJY4",
+  "title": "MECH WARS: APOCALYPSE",
+  "url": "https://www.astrocade.com/games/mech-wars-apocalypse/01M9DB5C07T0PZW0X8FY83WJY4",
+  "rank": 2,
+  "creator": "sxm",
+  "category": "top_picks",
+  "description": "Enter a massive robot war! Transform into a robot, car, tank, jet or helicopter. Explore huge battlefields, fight enemy armies and defend the world in an epic action adventure!",
+  "metrics": {
+    "plays": 319706
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d122d4f3245f4119a1bf915a6d8981c4.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_MECH-WARS-APOCALYPSE_01M9DB5C07T0/bundle",
+    "downloaded_assets": 41,
+    "failed_assets": 0,
+    "total_bytes": 3233049
+  },
+  "errors": []
+}

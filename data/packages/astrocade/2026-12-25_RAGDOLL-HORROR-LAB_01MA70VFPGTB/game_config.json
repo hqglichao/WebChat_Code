@@ -1,0 +1,20 @@
+{
+  "physics": {
+    "gravity": 1,
+    "wobbliness": 0.7,
+    "limbToughness": 1,
+    "uprightStrength": 1
+  },
+  "noob": {
+    "spawnX": 360,
+    "voice": true,
+    "yellowstines": true
+  },
+  "blood": {
+    "amount": 1,
+    "color": "#b3001b",
+    "cheeseBlood": true
+  },
+  "tendonColor": "#b8860b",
+  "music": true
+}

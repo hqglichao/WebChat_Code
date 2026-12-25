@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9TQMASV3FJS5CVV53NCPQKA",
+  "title": "Mega Aquapark Obby Climb",
+  "url": "https://www.astrocade.com/games/mega-aquapark-obby-climb/01M9TQMASV3FJS5CVV53NCPQKA",
+  "rank": 5,
+  "creator": "Leevai",
+  "category": "trending",
+  "description": "#platformer #action #arcade",
+  "metrics": {
+    "plays": 227340
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_115974500078511979658/1797267291472_01M9TQMZAGB4VA80YHSTJ34MK6.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_Mega-Aquapark-Obby-Climb_01M9TQMASV3F/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 368826
+  },
+  "errors": []
+}

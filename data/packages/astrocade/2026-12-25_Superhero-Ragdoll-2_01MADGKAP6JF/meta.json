@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MADGKAP6JFQ8868AC48553EY",
+  "title": "Superhero Ragdoll 2",
+  "url": "https://www.astrocade.com/games/superhero-ragdoll-2/01MADGKAP6JFQ8868AC48553EY",
+  "rank": 4,
+  "creator": "uch455",
+  "category": "trending",
+  "description": "Become a living goo hero, fight other heroes in EASY, MEDIUM and HARD arenas and race for airdrops in a huge studded valley!",
+  "metrics": {
+    "plays": 246919
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/64d88d50db6d43bca1fc46e37904cfcb.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-25_Superhero-Ragdoll-2_01MADGKAP6JF/bundle",
+    "downloaded_assets": 43,
+    "failed_assets": 0,
+    "total_bytes": 2091528
+  },
+  "errors": []
+}
