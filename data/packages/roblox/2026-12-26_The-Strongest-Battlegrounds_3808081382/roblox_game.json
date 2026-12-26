@@ -1,0 +1,41 @@
+{
+  "id": 3808081382,
+  "rootPlaceId": 10449761463,
+  "name": "The Strongest Battlegrounds",
+  "description": "Train & fight others to be the strongest.\n\n📱💻🎮 You can play on any device. (CONSOLE, PC, MOBILE)\n⭐ Please consider liking and favoriting the game for more updates.\n\n🖥️ Controls\nG - ultimate mode\nF - block\nQ - dash\nQ (while ragdolled) - ragdoll cancel/evasive\nDouble Tap W - run\nLeft Click - punch\nB - emote wheel\n\n🏆 \"Best Fighting Experience\" Innovation Awards '24\n\nThis game includes randomized rewards (emotes and spins). All items have an equal chance of being obtained. No duplicates are possible.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 12013007,
+    "name": "Yielding Arts",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": true
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "Ninja"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 119476,
+  "visits": 19933338562,
+  "maxPlayers": 15,
+  "created": "2022-08-02T09:26:24.09Z",
+  "updated": "2026-12-26T01:13:06.726Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR6",
+  "genre": "Fighting",
+  "genre_l1": "Action",
+  "genre_l2": "Battlegrounds & Fighting",
+  "untranslated_genre_l1": "action",
+  "isAllGenre": false,
+  "isFavoritedByUser": false,
+  "favoritedCount": 7966262,
+  "canonicalUrlPath": "/games/10449761463/The-Strongest-Battlegrounds",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

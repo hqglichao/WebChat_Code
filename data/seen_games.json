@@ -36,7 +36,7 @@
       "title": "Funny Bunny[1-4]",
       "url": "https://www.roblox.com/games/92392444713742",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 1,
       "package_dir": "data/packages/roblox/2026-12-21_Funny-Bunny-1-4_10780203862"
     },
@@ -76,7 +76,7 @@
       "title": " Chop a Tree and Grow an Egg [🎄]",
       "url": "https://www.roblox.com/games/86473586185495",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 3,
       "package_dir": "data/packages/roblox/2026-12-21_Chop-a-Tree-and-Grow-an-Egg_10774649708"
     },
@@ -92,7 +92,7 @@
       "title": "Secret Staycation",
       "url": "https://www.roblox.com/games/15240723287",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 5,
       "package_dir": "data/packages/roblox/2026-12-22_Secret-Staycation_5254920366"
     },
@@ -100,7 +100,7 @@
       "title": "THE BLEAK",
       "url": "https://www.roblox.com/games/127962920034579",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 1,
       "package_dir": "data/packages/roblox/2026-12-23_THE-BLEAK_10781882949"
     },
@@ -116,17 +116,49 @@
       "title": "obby but you shrink every stage",
       "url": "https://www.roblox.com/games/11942767512",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "best_rank": 10,
+      "last_seen": "2026-12-26",
+      "best_rank": 9,
       "package_dir": "data/packages/roblox/2026-12-24_obby-but-you-shrink-every-stage_4227209361"
     },
     "3647333358": {
       "title": "[🎅GAMEPASS RETURN]🎄Evade🎁",
       "url": "https://www.roblox.com/games/9872472334",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 4,
       "package_dir": "data/packages/roblox/2026-12-25_GAMEPASS-RETURN-Evade_3647333358"
+    },
+    "994732206": {
+      "title": "[FREE 🎁] Blox Fruits",
+      "url": "https://www.roblox.com/games/2753915549",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 1,
+      "package_dir": "data/packages/roblox/2026-12-26_FREE-Blox-Fruits_994732206"
+    },
+    "3808081382": {
+      "title": "The Strongest Battlegrounds",
+      "url": "https://www.roblox.com/games/10449761463",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 2,
+      "package_dir": "data/packages/roblox/2026-12-26_The-Strongest-Battlegrounds_3808081382"
+    },
+    "7709344486": {
+      "title": "Steal a Brainrot",
+      "url": "https://www.roblox.com/games/109983668079237",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 3,
+      "package_dir": "data/packages/roblox/2026-12-26_Steal-a-Brainrot_7709344486"
+    },
+    "1176784616": {
+      "title": "Tower Defense Simulator",
+      "url": "https://www.roblox.com/games/3260590327",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 8,
+      "package_dir": "data/packages/roblox/2026-12-26_Tower-Defense-Simulator_1176784616"
     }
   },
   "google_playground": {},
@@ -136,7 +168,7 @@
       "title": "Six Midnight Shifts - Skinwalker Horror!",
       "url": "https://rosebud.ai/play/six-midnight-shifts-skinwalker-horror",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 1,
       "package_dir": "data/packages/rosebud/2026-12-21_Six-Midnight-Shifts---Skinwalker-Horror_1a37a20e-baf"
     },
@@ -144,7 +176,7 @@
       "title": "Pocket Pong",
       "url": "https://rosebud.ai/play/ping-pong",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 2,
       "package_dir": "data/packages/rosebud/2026-12-21_Pocket-Pong_72470804-518"
     },
@@ -152,7 +184,7 @@
       "title": "Too Hot To Handle Romance Game",
       "url": "https://rosebud.ai/play/too-hot-to-handle-romance-game",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 3,
       "package_dir": "data/packages/rosebud/2026-12-21_Too-Hot-To-Handle-Romance-Game_b449a55a-fa6"
     },
@@ -160,7 +192,7 @@
       "title": "Adjacency Boggle",
       "url": "https://rosebud.ai/play/adjacency-boggle",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 4,
       "package_dir": "data/packages/rosebud/2026-12-21_Adjacency-Boggle_7027d6e3-451"
     },
@@ -168,7 +200,7 @@
       "title": "Bridgerton - Realistic Full Game with Gems (payment bypass fix)",
       "url": "https://rosebud.ai/play/bridgerton-realistic-full-game-with-gems-3",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 5,
       "package_dir": "data/packages/rosebud/2026-12-21_Bridgerton---Realistic-Full-Game-with-Gems-payment-bypass-fix_dc521012-68a"
     },
@@ -176,7 +208,7 @@
       "title": "The Summer I Turned Pretty - Full Game with Gems",
       "url": "https://rosebud.ai/play/1554f896-7302-4a50-89e9-dae8f244cadf",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 6,
       "package_dir": "data/packages/rosebud/2026-12-21_The-Summer-I-Turned-Pretty---Full-Game-with-Gems_1554f896-730"
     },
@@ -184,7 +216,7 @@
       "title": "Love Island 2026",
       "url": "https://rosebud.ai/play/love-island-2026",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 6,
       "package_dir": "data/packages/rosebud/2026-12-21_Love-Island-2026_111aeb10-c1b"
     },
@@ -192,7 +224,7 @@
       "title": "Camo Chameleon",
       "url": "https://rosebud.ai/play/camo-chameleon-1",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 7,
       "package_dir": "data/packages/rosebud/2026-12-21_Camo-Chameleon_c5fa1ce2-c18"
     },
@@ -200,7 +232,7 @@
       "title": "The Last Free Man",
       "url": "https://rosebud.ai/play/5a1200ac-06b5-4ec0-aff0-891da85cd012",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 9,
       "package_dir": "data/packages/rosebud/2026-12-21_The-Last-Free-Man_5a1200ac-06b"
     },
@@ -208,7 +240,7 @@
       "title": "Backrooms: Stay Alive",
       "url": "https://rosebud.ai/play/backrooms-break-in",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "best_rank": 10,
       "package_dir": "data/packages/rosebud/2026-12-21_Backrooms-Stay-Alive_8ee4b881-356"
     }
@@ -349,6 +381,86 @@
       "last_seen": "2026-12-25",
       "best_rank": 10,
       "package_dir": "data/packages/loopit/2026-12-23_Paint-the-Town-Awake_01a2839f-f55"
+    },
+    "01a2ada6-afb4-7168-9f09-9db7d5c0f703": {
+      "title": "Exam Sneak 3D",
+      "url": "https://loopit.me/play/game/exam-sneak-3d",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 1,
+      "package_dir": "data/packages/loopit/2026-12-26_Exam-Sneak-3D_01a2ada6-afb"
+    },
+    "01a27fc3-9ee9-776a-86ec-80479cc2204a": {
+      "title": "Color Roll 3D",
+      "url": "https://loopit.me/play/game/color-roll-overlap",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 2,
+      "package_dir": "data/packages/loopit/2026-12-26_Color-Roll-3D_01a27fc3-9ee"
+    },
+    "01a2adab-da22-78a9-8d15-63cac0adf462": {
+      "title": "Case Craft Studio",
+      "url": "https://loopit.me/play/game/case-craft-studio",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 3,
+      "package_dir": "data/packages/loopit/2026-12-26_Case-Craft-Studio_01a2adab-da2"
+    },
+    "01a2adab-7ac0-7c3f-86dc-292b8147f2a1": {
+      "title": "Sketch & Smash",
+      "url": "https://loopit.me/play/game/sketch-smash",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 4,
+      "package_dir": "data/packages/loopit/2026-12-26_Sketch-Smash_01a2adab-7ac"
+    },
+    "01a2adab-efa6-7b12-bccc-4a26c280f2fb": {
+      "title": "X-Ray Sleuth",
+      "url": "https://loopit.me/play/game/x-ray-sleuth",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 5,
+      "package_dir": "data/packages/loopit/2026-12-26_X-Ray-Sleuth_01a2adab-efa"
+    },
+    "01a2adab-d71a-72ae-bca2-4ea7a0850f53": {
+      "title": "Fashion Sticker Studio",
+      "url": "https://loopit.me/play/game/fashion-sticker-studio-fed8",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 6,
+      "package_dir": "data/packages/loopit/2026-12-26_Fashion-Sticker-Studio_01a2adab-d71"
+    },
+    "01a2adab-848d-7f1a-9b87-e328ae2224f9": {
+      "title": "Alphabet Pin Rescue",
+      "url": "https://loopit.me/play/game/alphabet-pin-rescue",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 7,
+      "package_dir": "data/packages/loopit/2026-12-26_Alphabet-Pin-Rescue_01a2adab-848"
+    },
+    "01a2adab-97a1-7c71-bcc6-a31aa8a741a7": {
+      "title": "Glam Makeup Studio",
+      "url": "https://loopit.me/play/game/glam-makeup-studio",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 8,
+      "package_dir": "data/packages/loopit/2026-12-26_Glam-Makeup-Studio_01a2adab-97a"
+    },
+    "01a2adac-0b6a-70f3-86bd-03c8bcd6446e": {
+      "title": "Blade Merge Hero",
+      "url": "https://loopit.me/play/game/blade-merge-hero",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 9,
+      "package_dir": "data/packages/loopit/2026-12-26_Blade-Merge-Hero_01a2adac-0b6"
+    },
+    "01a2adab-fe04-79a7-aa4a-adbd91d58fb5": {
+      "title": "Gulp City",
+      "url": "https://loopit.me/play/game/gulp-city-67cf",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 10,
+      "package_dir": "data/packages/loopit/2026-12-26_Gulp-City_01a2adab-fe0"
     }
   },
   "astrocade": {
@@ -564,8 +676,8 @@
       "title": "Gym lover",
       "url": "https://www.astrocade.com/games/gym-lover/01M8XH7ZFH1X6BMB9BVZHNW7E0",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "best_rank": 8,
+      "last_seen": "2026-12-26",
+      "best_rank": 7,
       "package_dir": "data/packages/astrocade/2026-12-23_Gym-lover_01M8XH7ZFH1X"
     },
     "01MA939X6DWQXQXEGYR1MEC8VC": {
@@ -612,7 +724,7 @@
       "title": "Prison Break Maze",
       "url": "https://www.astrocade.com/games/prison-break-maze/01M8P505NCJ2ZZZAYGB321X4Z5",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
       "best_rank": 6,
       "package_dir": "data/packages/astrocade/2026-12-24_Prison-Break-Maze_01M8P505NCJ2"
     },
@@ -711,6 +823,70 @@
       "last_seen": "2026-12-25",
       "best_rank": 9,
       "package_dir": "data/packages/astrocade/2026-12-25_Just-Keep-Throwing_01MA2K25NXSR"
+    },
+    "01M3DTATH5WBZN6S04SHAFA65T": {
+      "title": "Ben 10 Squid Game Survival",
+      "url": "https://www.astrocade.com/games/ben-10-squid-game-survival/01M3DTATH5WBZN6S04SHAFA65T",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 1,
+      "package_dir": "data/packages/astrocade/2026-12-26_Ben-10-Squid-Game-Survival_01M3DTATH5WB"
+    },
+    "01M8NAD8N50FTASQN5NQ5FS7DH": {
+      "title": "Home Restoration 3D: Wash & Flip",
+      "url": "https://www.astrocade.com/games/home-restoration-3d-wash-flip/01M8NAD8N50FTASQN5NQ5FS7DH",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 2,
+      "package_dir": "data/packages/astrocade/2026-12-26_Home-Restoration-3D-Wash-Flip_01M8NAD8N50F"
+    },
+    "01M52SSBDP80PCCG3T14G0HDBN": {
+      "title": "Speed Halloween Keyboard Escape",
+      "url": "https://www.astrocade.com/games/speed-halloween-keyboard-escape/01M52SSBDP80PCCG3T14G0HDBN",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 3,
+      "package_dir": "data/packages/astrocade/2026-12-26_Speed-Halloween-Keyboard-Escape_01M52SSBDP80"
+    },
+    "01KRW9NP56DFREYJ0E668YBZ68": {
+      "title": "Carrom Clash",
+      "url": "https://www.astrocade.com/games/carrom-clash/01KRW9NP56DFREYJ0E668YBZ68",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 4,
+      "package_dir": "data/packages/astrocade/2026-12-26_Carrom-Clash_01KRW9NP56DF"
+    },
+    "01M8D1YPQX4ED53WVN9HQRP4SR": {
+      "title": "+1 Ride and Slide",
+      "url": "https://www.astrocade.com/games/1-ride-and-slide/01M8D1YPQX4ED53WVN9HQRP4SR",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 5,
+      "package_dir": "data/packages/astrocade/2026-12-26_1-Ride-and-Slide_01M8D1YPQX4E"
+    },
+    "01M6VJ4N3Z7E5N5M04WJ45549R": {
+      "title": "Frozen Fish Grill",
+      "url": "https://www.astrocade.com/games/frozen-fish-grill/01M6VJ4N3Z7E5N5M04WJ45549R",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 6,
+      "package_dir": "data/packages/astrocade/2026-12-26_Frozen-Fish-Grill_01M6VJ4N3Z7E"
+    },
+    "01MAG3PJWDMR3YDVNP96PE3FDJ": {
+      "title": "Basanti Dummy Show",
+      "url": "https://www.astrocade.com/games/basanti-dummy-show/01MAG3PJWDMR3YDVNP96PE3FDJ",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 9,
+      "package_dir": "data/packages/astrocade/2026-12-26_Basanti-Dummy-Show_01MAG3PJWDMR"
+    },
+    "01MA0YJ8782GDV6JWSE7VYHZFX": {
+      "title": "Gila Escape",
+      "url": "https://www.astrocade.com/games/gila-escape/01MA0YJ8782GDV6JWSE7VYHZFX",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "best_rank": 10,
+      "package_dir": "data/packages/astrocade/2026-12-26_Gila-Escape_01MA0YJ8782G"
     }
   }
 }

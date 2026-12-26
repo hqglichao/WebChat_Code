@@ -1,0 +1,24 @@
+{
+  "player": {
+    "startX": 0,
+    "startZ": 0,
+    "playerColor": "#366cb8",
+    "accessory": "none",
+    "maxSpeed": 13,
+    "sprintMultiplier": 1.55,
+    "staminaDrain": 28,
+    "staminaRegen": 18,
+    "turnSpeed": 2.3,
+    "jumpVelocity": 15.0,
+    "wallJumpVelocity": 11.2,
+    "wallJumpPush": 18.5,
+    "gravity": 26,
+    "worldRadius": 180,
+    "wallHeight": 14,
+    "aiCount": 5,
+    "madnessAiCount": 30,
+    "monsterCount": 2,
+    "monsterWaitSeconds": 10,
+    "monsterSpeed": 13
+  }
+}

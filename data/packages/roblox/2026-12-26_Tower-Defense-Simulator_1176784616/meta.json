@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "1176784616",
+  "title": "Tower Defense Simulator",
+  "url": "https://www.roblox.com/games/3260590327",
+  "rank": 8,
+  "creator": "Paradoxum Games",
+  "category": "All",
+  "description": "Place units to defend against hordes of zombies! Team up with friends and face against even stronger bosses to unlock new units!\n\n👥💵 Join the Paradoxum Games group for +$100 starting cash!\n\n👍 Thumbs up and favorite for more quality updates! 🌟\n\nVersion 2.25.0\n🎁 The Christmas Incident: part 2 of our Christmas event\n☃️ 30 waves in the dead of winter\n🔥 Deploy campfires to warm up your freezing troops\n🎄 New 40 tier battlepass and The Incident crate\n\nVersion 2.24.0\n🎅 Remastered Christmas event\n🖥️ Hacker Mini-Rework + Status Effect Rework",
+  "metrics": {
+    "playing": 33182,
+    "visits": 5153688406,
+    "favorites": 3567949,
+    "up_votes": 2106023,
+    "down_votes": 131757,
+    "like_ratio_pct": 94.1
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

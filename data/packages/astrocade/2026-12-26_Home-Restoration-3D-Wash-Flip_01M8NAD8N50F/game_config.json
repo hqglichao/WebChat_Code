@@ -1,0 +1,13 @@
+{
+  "washer": {
+    "power": 4,
+    "brushSize": 0.9
+  },
+  "controls": {
+    "lookSensitivity": 0.005,
+    "moveSpeed": 4.2
+  },
+  "guide": {
+    "tutorial": true
+  }
+}

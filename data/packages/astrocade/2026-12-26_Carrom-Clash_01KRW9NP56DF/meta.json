@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01KRW9NP56DFREYJ0E668YBZ68",
+  "title": "Carrom Clash",
+  "url": "https://www.astrocade.com/games/carrom-clash/01KRW9NP56DFREYJ0E668YBZ68",
+  "rank": 4,
+  "creator": "ahmadsubhan",
+  "category": "top_picks",
+  "description": "Flick strikers with precision physics! Master the classic carrom board game with smooth controls, daily rewards, and beautiful themed boards.",
+  "metrics": {
+    "plays": 524319
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_6497f68a-7303-49fc-8ddd-1c97c77f148f.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Carrom-Clash_01KRW9NP56DF/bundle",
+    "downloaded_assets": 15,
+    "failed_assets": 0,
+    "total_bytes": 1537445
+  },
+  "errors": []
+}

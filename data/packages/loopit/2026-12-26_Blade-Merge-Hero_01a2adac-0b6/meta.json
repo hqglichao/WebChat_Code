@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2adac-0b6a-70f3-86bd-03c8bcd6446e",
+  "title": "Blade Merge Hero",
+  "url": "https://loopit.me/play/game/blade-merge-hero",
+  "rank": 9,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_Blade-Merge-Hero_01a2adac-0b6/bundle",
+    "downloaded_assets": 4,
+    "failed_assets": 0,
+    "total_bytes": 1162935
+  },
+  "errors": []
+}

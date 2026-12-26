@@ -1,0 +1,30 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2adab-efa6-7b12-bccc-4a26c280f2fb",
+  "title": "X-Ray Sleuth",
+  "url": "https://loopit.me/play/game/x-ray-sleuth",
+  "rank": 5,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1316,
+    "orientation": "both",
+    "inputs": [
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/e3e69168-ba0e-491d-8ecf-9d4622199ddb/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_X-Ray-Sleuth_01a2adab-efa/bundle",
+    "downloaded_assets": 20,
+    "failed_assets": 0,
+    "total_bytes": 916763
+  },
+  "errors": []
+}

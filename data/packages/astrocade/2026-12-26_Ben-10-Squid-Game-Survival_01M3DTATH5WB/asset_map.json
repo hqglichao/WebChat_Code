@@ -1,0 +1,883 @@
+{
+  "firefighter_character": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/firefighter_character_a89b8b34-5b6e-404e-a1fe-a7e9085a88aa.webp",
+    "type": "image",
+    "prompt": "Generate a character reference sheet showing front, side, and back views of a simple blocky firefighter. The character is constructed from clean geometric rectangular blocks/voxels. He wears a yellow firefighter helmet with a brim, a dark navy blue uniform jacket and pants, and black boots. Humanoid proportions, medium skin tone, minimal facial features. Professional voxel art style, clean edges, flat colors with subtle shading, white background.",
+    "description": "A blocky firefighter character reference sheet with front, side, and back views.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "fire_station_building": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fire_station_building_099a8681-41f7-463e-85b0-c519eae932df.webp",
+    "type": "image",
+    "prompt": "Create a 3D isometric view of a two-story blocky fire station building in a clean voxel art style. Red brick walls with white trim, dark flat roof, and three large red garage doors with window panels. Includes a 'FIRE DEPARTMENT' sign, a small antenna on the roof, and red emergency lights on corners. Professional, colorful, and geometric. Transparent background.",
+    "description": "Large two-story blocky fire station building.",
+    "subtype": "background",
+    "aspect_ratio": [
+      826,
+      926
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "fire_truck": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fire_truck_a367f57d-2819-4a20-adf1-6a5711a5c1e3.webp",
+    "type": "image",
+    "prompt": "Generate a side view of a bright red blocky fire truck in clean voxel style. Geometric construction with dark windows, four black cylindrical wheels, a yellow ladder mounted on top, and small emergency lights. Simple silver chrome accents for the grille and bumper. Professional game asset, transparent background.",
+    "description": "Simplified geometric blocky fire truck.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1196,
+      842
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "residential_house_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/residential_house_blue_6923529a-927f-4998-8b88-f3c10ea2e157.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a single-story ranch-style blocky house. Light blue voxel walls, dark gray angled roof, a brown wooden door, and two simple windows. Clean, colorful geometric style, suburban aesthetic, transparent background.",
+    "description": "Single-story blue ranch-style blocky house.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1048,
+      744
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "residential_house_yellow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/residential_house_yellow_44d0c3ee-4453-44c6-ad93-20c0d3944614.webp",
+    "type": "image",
+    "prompt": "Generate a 3D isometric view of a two-story blocky house. Bright yellow walls, red angled roof, and a small front porch with steps and railing. Includes white trim around the windows and a brown door. Clean voxel art, cheerful suburban look, transparent background.",
+    "description": "Two-story yellow blocky house with a porch.",
+    "subtype": "object",
+    "aspect_ratio": [
+      754,
+      905
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "residential_house_white": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/residential_house_white_619559d4-0bb7-4fbe-bd72-df3b03a202f0.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a cozy white blocky cottage. Green angled roof, red centered door, and windows with flower boxes containing colorful blocks. Includes a low white fence and a gray walkway. Clean voxel geometry, transparent background.",
+    "description": "Cottage-style white blocky house with a green roof.",
+    "subtype": "object",
+    "aspect_ratio": [
+      882,
+      849
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "blocky_tree": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/blocky_tree_f67b8cf3-6c87-4faf-b5a0-93131e4d60d9.webp",
+    "type": "image",
+    "prompt": "Generate a blocky tree in clean voxel style. Brown rectangular trunk with a cluster of vibrant green foliage blocks forming a rough sphere. Simplified geometric nature asset, transparent background.",
+    "description": "Simple stylized blocky tree with green foliage.",
+    "subtype": "object",
+    "aspect_ratio": [
+      645,
+      872
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "blocky_car_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/blocky_car_red_7ceb63ae-c173-405c-b366-11e9f1267a9e.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a simple red blocky car. Compact sedan shape made of cubes, dark windows, four black blocky wheels, and small white headlights. Clean, professional voxel construction, transparent background.",
+    "description": "Compact red blocky sedan.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1067,
+      726
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "blocky_car_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/blocky_car_blue_4e4a55d8-377b-46d6-afc2-8ea456354084.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a simple blue blocky car. Compact sedan shape made of cubes, dark windows, four black wheels, and small white headlights. Same style as the red blocky car but with a bright blue body. Transparent background.",
+    "description": "Compact blue blocky sedan.",
+    "subtype": "object",
+    "aspect_ratio": [
+      903,
+      656
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "street_light": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/street_light_713d9e55-8ab3-4210-9eb7-1c1d1238deee.webp",
+    "type": "image",
+    "prompt": "Generate a side view of a tall gray blocky street light. Long rectangular gray post with a simple light fixture on top containing a glowing yellow block. Clean geometric voxel style, transparent background.",
+    "description": "Tall gray blocky street light.",
+    "subtype": "object",
+    "aspect_ratio": [
+      525,
+      1256
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "fire_hydrant": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fire_hydrant_c3b36fd2-f1bd-4447-b123-4ea374fbbf11.webp",
+    "type": "image",
+    "prompt": "Create a front view of a small red blocky fire hydrant. Bright red body with a yellow cap and small side nozzles. Simplified geometric voxel form, transparent background.",
+    "description": "Small red blocky fire hydrant.",
+    "subtype": "object",
+    "aspect_ratio": [
+      739,
+      1244
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "restaurant_building": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/restaurant_building_7aa31557-6dfb-4399-a383-585d2895658c.webp",
+    "type": "image",
+    "prompt": "Generate a 3D isometric view of a blocky diner. Red brick-style walls, large front windows, a glass door, and a 'DINER' sign on the roof. Includes a small awning and outdoor seating with blocky tables. Clean voxel commercial style, transparent background.",
+    "description": "Blocky red brick diner building.",
+    "subtype": "background",
+    "aspect_ratio": [
+      896,
+      838
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "grocery_store_building": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/grocery_store_building_fe4fd59d-159d-42ed-b2d0-84e5225eb067.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a blocky grocery store. Green and white color scheme, large storefront windows, and a 'GROCERY' sign. Includes a side loading dock and shopping cart corral. Clean geometric retail building, voxel style, transparent background.",
+    "description": "Large green and white blocky grocery store.",
+    "subtype": "background",
+    "aspect_ratio": [
+      1333,
+      870
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "clothing_store_building": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/clothing_store_building_360d3593-0d7c-4b13-b06f-d207d24fcb6e.webp",
+    "type": "image",
+    "prompt": "Generate a 3/4 view of a small purple blocky clothing store. Display windows with a simple blocky mannequin silhouette, a glass door, and a 'CLOTHES' sign. Clean voxel boutique appearance, transparent background.",
+    "description": "Small purple blocky clothing shop.",
+    "subtype": "background",
+    "aspect_ratio": [
+      884,
+      850
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hardware_store_building": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/hardware_store_building_55e94f6f-0eda-47d5-a3b4-74039be8d48e.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a small orange blocky hardware store. Orange walls, dark roof, display window with tool silhouettes, and a 'HARDWARE' sign. Clean commercial shop voxel style, transparent background.",
+    "description": "Small orange blocky hardware store.",
+    "subtype": "background",
+    "aspect_ratio": [
+      1027,
+      885
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "school_building": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/school_building_7bf9a4bf-c046-4108-bc45-29a55ac9c5f3.webp",
+    "type": "image",
+    "prompt": "Generate a 3D isometric view of a large two-story school building. Yellow/tan blocky walls, red roof, multiple rows of windows, and a 'SCHOOL' sign above double doors. Includes a tall flagpole in front. Clean geometric public building style, transparent background.",
+    "description": "Two-story yellow blocky school building.",
+    "subtype": "background",
+    "aspect_ratio": [
+      1166,
+      919
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "playground_equipment": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/playground_equipment_db1576ad-8c7d-4369-bd2b-9ac919d371ef.webp",
+    "type": "image",
+    "prompt": "Create a collection of blocky playground equipment: a swing set, a slide, monkey bars, and a seesaw. Vibrant primary colors (red, blue, yellow, green). Clean geometric voxel construction, playful style, transparent background.",
+    "description": "Set of colorful blocky playground structures.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1245,
+      909
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "park_bench": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/park_bench_50ea5dca-8650-49f5-af17-5890feb0228f.webp",
+    "type": "image",
+    "prompt": "Generate a 3/4 view of a simple blocky park bench. Brown wooden horizontal seat and backrest with dark gray metal legs. Clean geometric construction, transparent background.",
+    "description": "Standard wooden and metal blocky park bench.",
+    "subtype": "object",
+    "aspect_ratio": [
+      933,
+      815
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "mailbox": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/mailbox_b65b176a-dac8-46bf-92e9-d461f29eea13.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a blocky mailbox. Red rectangular box on a brown post with a small red flag in the up position. Clean voxel suburban prop, transparent background.",
+    "description": "Residential blocky mailbox on a post.",
+    "subtype": "object",
+    "aspect_ratio": [
+      621,
+      1192
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "trash_bin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/trash_bin_7cd220c2-95b9-4f39-9b81-495b101ce4fc.webp",
+    "type": "image",
+    "prompt": "Generate a front view of a simple dark green blocky trash bin. Rectangular body with a lighter lid and a top opening slot. Clean urban voxel prop, transparent background.",
+    "description": "Public dark green blocky trash bin.",
+    "subtype": "object",
+    "aspect_ratio": [
+      723,
+      1066
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "shopping_cart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/shopping_cart_57fc190c-d039-454f-a484-05fbe3058906.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a blocky shopping cart. Silver/gray metal frame with a basket effect made of gray blocks and gaps. Four small black wheels and a back handle. Clean geometric voxel style, transparent background.",
+    "description": "Silver metal blocky shopping cart.",
+    "subtype": "object",
+    "aspect_ratio": [
+      846,
+      964
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "flowers_cluster": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/flowers_cluster_5cb8dd9a-8d98-415e-b607-a1fd7947aa0b.webp",
+    "type": "image",
+    "prompt": "Generate a 3/4 view of a cluster of blocky flowers. Multiple small red, yellow, and purple blocks on thin green stems. Simple, cheerful, decorative geometric voxel art, transparent background.",
+    "description": "Group of colorful blocky garden flowers.",
+    "subtype": "object",
+    "aspect_ratio": [
+      897,
+      1226
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pond_water": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/pond_water_da3b09e8-7926-40ba-9040-52fc5f412046.webp",
+    "type": "image",
+    "prompt": "Create a top-down view of a rectangular blocky pond surface. Varied blue blocks creating a simple, clean water texture. Clean edges, geometric voxel style, transparent background around the edges.",
+    "description": "Top-down view of a blocky blue pond.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1208,
+      745
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bike_rack": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bike_rack_1540c09b-4dca-4df1-b243-81bb2c895a15.webp",
+    "type": "image",
+    "prompt": "Generate a 3/4 view of a gray metal blocky bike rack holding two simplified colorful blocky bicycles. Clean geometric construction, school playground prop, transparent background.",
+    "description": "Gray bike rack with blocky bicycles.",
+    "subtype": "object",
+    "aspect_ratio": [
+      991,
+      898
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "office_desk": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/office_desk_f3d77fcd-0dd4-454d-beb7-26830a4707d8.webp",
+    "type": "image",
+    "prompt": "Create a 3/4 view of a blocky office desk. Brown wooden desktop with four legs, drawer details, and small cubes on top suggesting a computer and papers. Clean voxel furniture, transparent background.",
+    "description": "Brown wooden blocky office desk.",
+    "subtype": "object",
+    "aspect_ratio": [
+      917,
+      910
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "filing_cabinet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/filing_cabinet_6a93600a-4b52-425e-9e74-928edea03a7a.webp",
+    "type": "image",
+    "prompt": "Generate a front view of a gray metal blocky filing cabinet with three drawers and small handle details. Clean geometric voxel style, transparent background.",
+    "description": "Gray metal blocky filing cabinet.",
+    "subtype": "object",
+    "aspect_ratio": [
+      648,
+      1103
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "locker": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/locker_d102e744-7404-49f6-99a2-52dea4173d5d.webp",
+    "type": "image",
+    "prompt": "Create a front view of a tall red blocky firefighter locker. Includes a door with vent lines, a small handle, and a white nameplate block. Clean voxel equipment, transparent background.",
+    "description": "Tall red blocky firefighter locker.",
+    "subtype": "object",
+    "aspect_ratio": [
+      467,
+      1120
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gear_rack": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/gear_rack_11136017-9ea2-4cd0-adbb-05e13be237cf.webp",
+    "type": "image",
+    "prompt": "Generate a front view of a gray metal gear rack. Includes hooks with simplified yellow blocky coats and helmets hanging on it. Fire station equipment storage, clean voxel style, transparent background.",
+    "description": "Gray metal rack with firefighter coats and helmets.",
+    "subtype": "object",
+    "aspect_ratio": [
+      914,
+      788
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "footstep_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/footstep_sound_4f061578-52b3-4720-b033-3ad1f6aeb56b.mp3",
+    "type": "audio",
+    "prompt": "Single, short, muffled footstep sound effect on a hard surface. Subtle thud with a slight fabric rustle, clean and non-metallic, low-frequency impact, designed for a blocky character in a 3D exploration game. Neutral tone suitable for concrete and grass, no echoes, high-quality game foley.",
+    "description": "A neutral, soft footstep sound for the blocky firefighter character walking on city surfaces.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.39,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "ambient_city_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/ambient_city_sound_ec634700-a247-4042-bc5a-265076fe6fce.mp3",
+    "type": "audio",
+    "prompt": "Peaceful city ambient background loop. Soft distant city hum, light wind rustling through trees, occasional gentle bird chirps, very faint and muffled traffic sounds in the distance. No sirens, no loud engines, no music. Clean, airy, and immersive atmosphere for a relaxed exploration game. Seamless transition.",
+    "description": "Calm and peaceful background ambience for the blocky city exploration.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60.02938775510204,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "1000078900.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/68d10360-f081-7028-b5b5-f00a90b061da/1787838205436_01M11QC3FW1CMAETNF1MT7ERAT.1000078900.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided firefighter game thumbnail image for Firefighter Life in London; use as the game thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      1086,
+      1448
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "1000078901.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/68d10360-f081-7028-b5b5-f00a90b061da/1787838706614_01M11QVCXP2BM2FNBAVFE1SDT0.1000078901.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided firefighter game thumbnail image for Firefighter Life in London; use as the game thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "squid_game_unleashed_play_store_mockup": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/squid_game_unleashed_play_store_mockup_2e0c1fd8-6ad7-463f-b3bd-a2ff133dabcd.webp",
+    "type": "image",
+    "prompt": "Generate a high-resolution 9:16 vertical smartphone UI mockup of a fictional Android app-store game listing. Use a realistic, sharp, clean modern dark black app-store interface with accurate spacing and realistic Android typography. The UI includes a neon survival-game emblem icon, the title 'Squid Game: Unleashed', publisher 'Netflix, Inc.', '4.0★' rating, '1L reviews', and a large blue 'Install' button. Below the header, include a horizontal screenshot gallery featuring original contestants in green tracksuits, pink and purple neon lighting, and masked guards with geometric symbols in a cinematic arena. The style should be highly realistic and polished, not voxel or blocky. Explicitly include the text 'FICTIONAL MOCKUP' at the bottom. Full phone screenshot with rounded corners, black charcoal surfaces, and crisp, legible text. No official Google Play or Netflix logos.",
+    "description": "A high-fidelity vertical smartphone UI mockup of a fictional mobile game store listing for a survival battle royale game.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "20591.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_102909363443051618467/1789010936528_01M24NS0PGF5V452VWR6Y59KCD.20591.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided thumbnail image for the Chor Police game; use as the game thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "squid_doll_song": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/squid_doll_song_dec09d3b-20c5-4fdb-825d-1a29927eb481.mp3",
+    "type": "audio",
+    "prompt": "A creepy, slow children's music-box melody. Features a toy music box and celesta playing a simple, repetitive nursery-rhyme motif in a minor pentatonic scale. The sound is slightly detuned and haunting with a faint, ghostly reverb. Background includes a very subtle, distant playground ambience (wind and faint echoes). Tempo is a steady 85 BPM. No vocals, no lyrics, instrumental only. The mood is unsettling, tense, and ominous despite the playful toy instrumentation. Designed to loop perfectly for a suspenseful elimination game.",
+    "description": "Eerie music-box melody for a Red Light / Green Light survival game round.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 12.016326530612245,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "squid_arena_ambience": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/squid_arena_ambience_091fd0e7-dd84-4d1b-9c86-dd90ed5cedb7.mp3",
+    "type": "audio",
+    "prompt": "Low-volume background ambience for a massive indoor arena. Cavernous room tone with a deep low-end hum, faint distant echoing murmurs of a large crowd, occasional soft metallic clinks in the far distance, subtle airy reverb. Atmospheric and tense, no music, no melodic elements, no distinct speech. Designed to loop seamlessly for gameplay immersion.",
+    "description": "A tense, cavernous indoor arena background ambience with distant crowd murmurs and subtle metallic echoes.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.89,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_red_light": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/d8b14340-a041-7011-6f7a-74f42832e4a9/1789580602424_01M2NN1V1R23S7PET8KT2Q0B8X.squid-game-red-light.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "User-provided Red Light voice sound effect for the Red Light, Green Light round; play when the doll announces Red Light.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_green_light": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/d8b14340-a041-7011-6f7a-74f42832e4a9/1789579277688_01M2NKSDBRKX2H2GT1B0C519M9.squid-game-green-light.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "User-provided Green Light voice sound effect for the Red Light, Green Light round; play when the doll announces Green Light.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "squid_game_thumbnail_21211": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_102909363443051618467/1789266924544_01M2C9X50017CF49Y8GKPN7ERS.21211.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided SQUID GAME thumbnail image; use as the game's thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "glass_shatter": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/glass_shatter_bff73e14-c868-4484-aefc-b343e6565669.mp3",
+    "type": "audio",
+    "prompt": "High-impact glass shattering sound effect for a survival game. The sound begins with a sharp, heavy structural crack and snap, followed immediately by a loud, crisp explosion of breaking glass panes. Includes the sound of crunchy fragments and high-pitched tinkling shards falling and scattering. Clear, cinematic audio with a dramatic punch, no background music, isolated one-shot effect.",
+    "description": "A dramatic and sharp glass breaking sound effect for a survival game bridge collapse.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.3708616780045353,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "1000081414.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/68d10360-f081-7028-b5b5-f00a90b061da/1789456057219_01M2HY90W34X66X5GMG5FSN8K8.1000081414.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided SQUID GAME thumbnail image; use as the game's thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gunshot_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/gunshot_sound_813ecb7a-00df-4e13-8250-0bbe999213f3.mp3",
+    "type": "audio",
+    "prompt": "Professional sniper rifle gunshot sound effect, sharp high-frequency muzzle crack, heavy low-end mechanical thud, followed by a long reverberant decay in a large open courtyard. Dramatic and cinematic, metallic arena echo, high-fidelity, one-shot for a survival game elimination, crisp and impactful.",
+    "description": "A high-impact sniper rifle gunshot with a long metallic echo, designed for a dramatic elimination moment.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "squid_green_light_music": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/d8b14340-a041-7011-6f7a-74f42832e4a9/1789579964023_01M2NMEBKQ8KFQHZXGEGWR5QFY.squid-game-doll-music.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "User-provided background music for the Red Light, Green Light round; loop it during Green Light phases.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "1000026462.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/d8b14340-a041-7011-6f7a-74f42832e4a9/1789586427975_01M2NTKM276K23JF6SVFY8BJAK.1000026462.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided SQUID GAME thumbnail image to use as the game's thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      873,
+      1216
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "1000026481.jpg": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/d8b14340-a041-7011-6f7a-74f42832e4a9/1789587287842_01M2NVDVS2XZ7M4J1FNMNTH9YB.1000026481.jpg",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded Squid Game Player 001 thumbnail image",
+    "subtype": null,
+    "aspect_ratio": [
+      1062,
+      1482
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "1000161256.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_107970600046947425239/1790083741526_01M34MWDTP81H52936BYMYG6VB.1000161256.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided SQUID GAME thumbnail image to use as the game thumbnail as-is.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "heatblast_model": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790436726866_01M3F5GP2J5MFSHABEESRRV9MY.fireblast_ben_10_minecraft.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "User-uploaded GLB 3D model of blocky Minecraft-style Ben 10 Heatblast",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "fasttrack_model": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790438017555_01M3F6R2GK64WEE62M1MAYFS4S.fasttrack_ben_10_minecraft.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "User-uploaded GLB 3D model of blocky Minecraft-style Ben 10 Fasttrack",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "diamondhead_model": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790439387216_01M3F81W2GJA17ZPKHQXCXWDH8.diamondhead_ben_10_a.f_minecraft.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "User-uploaded GLB 3D model of blocky Minecraft-style Ben 10 Diamondhead",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "upgrade_model": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790441366324_01M3F9Y8SMD8ADD45BTYAGDGJT.upgrade_ben_10_minecraft.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "User-uploaded GLB 3D model of blocky Minecraft-style Ben 10 Upgrade",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "clockwork_model": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790442403610_01M3FAXXRTPTVD59CT8CCKD2M9.clockwork_ben_10_minecraft.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "User-uploaded GLB 3D model of blocky Minecraft-style Ben 10 Clockwork",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wildvine_model": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790442554180_01M3FB2GT470531PZW6HDBZ5CP.wildvine_ben_10_minecraft.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "User-uploaded GLB 3D model of blocky Minecraft-style Ben 10 Wildvine",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "1790445276222.jpg": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110239041426614073798/1790445390243_01M3FDS2D3XKQEJRGN7NXK40ZE.1790445276222.jpg",
+    "type": "image",
+    "prompt": null,
+    "description": "Ben 10 Squid Game Survival poster featuring Ben activating the Omnitrix surrounded by pink guards.",
+    "subtype": null,
+    "aspect_ratio": [
+      688,
+      1533
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "voice_heatblast": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_heatblast_d2f7b0fb-d183-479d-8511-82b8d0ab2aeb.mp3",
+    "type": "audio",
+    "prompt": "A deep, monstrous heroic male voice shouting the word 'HEATBLAST!' with a fiery roar. The delivery is punchy and authoritative. The voice is layered with heavy low-end growls and a distinct crackling fire texture. The sound starts with a sharp, aggressive attack and ends with a heat-distortion echo tail of burning embers and whooshing flames. Superhero transformation style, clear intelligibility, dry initial impact with a cinematic fire reverb tail, high-quality game SFX.",
+    "description": "A powerful, fiery heroic shout of the name 'HEATBLAST' for a character transformation sequence.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.26,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_heatblast_d2f7b0fb-d183-479d-8511-82b8d0ab2aeb.ogg",
+    "animation": null
+  },
+  "voice_fasttrack": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_fasttrack_eee939c6-a01e-4c28-a739-e85cc7a36d00.mp3",
+    "type": "audio",
+    "prompt": "A single male voice shouting the word 'FASTTRACK!' in a high-energy, confident speedster tone. The voice is sharp and hyper-accelerated. Apply a Doppler-style pitch shift effect that rises quickly then settles. Layered with a bright, zippy electronic whoosh and a whip-like sound effect to convey lightning-fast movement. Bright top-end frequencies, urgent delivery, very fast attack, and a short, tight decay tail. Dry with no music or background noise, normalized for game SFX.",
+    "description": "One-shot superhero voice shout 'FASTTRACK!' with speedster effects for a blocky action game.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.84,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_fasttrack_eee939c6-a01e-4c28-a739-e85cc7a36d00.ogg",
+    "animation": null
+  },
+  "voice_diamondhead": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_diamondhead_120333ec-5b50-4584-b5e2-79b9e84df1c6.mp3",
+    "type": "audio",
+    "prompt": "A powerful, masculine heroic voice shouting the single word 'DIAMONDHEAD!'. The voice has a deep, resonant, stony quality like a living rock creature. Layered with a sharp, shimmering glass-shatter effect and crystalline chime on the tail. Intense resonant reverb as if echoing through a quartz cavern. Clear, intelligible speech, firm attack, ringing crystal decay, no background music, high-impact sound effect.",
+    "description": "A powerful, crystalline superhero voice shout announcing the name 'Diamondhead' for a character transformation.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.3,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_diamondhead_120333ec-5b50-4584-b5e2-79b9e84df1c6.ogg",
+    "animation": null
+  },
+  "voice_upgrade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_upgrade_111ca887-fa42-4057-ae0b-c19c0fb59efb.mp3",
+    "type": "audio",
+    "prompt": "A single one-shot voice shout of the word 'UPGRADE!'. The voice is heavily synthesized, techno-organic, and robotic, featuring vocoder and ring-modulation effects to sound like a machine intelligence. Layered with digital glitches, bit-crushed stutters, and low-frequency circuit hums. The sound has a machine-precise attack and a tail that dissolves into electronic data-stream artifacts and glitch fragments. Clean ending, no background music, dry vocal front with a short glitchy reverb tail, 130bpm rhythmic gate effect on the glitches.",
+    "description": "Techno-organic robotic voice shouting 'UPGRADE' with digital glitch effects for a superhero transformation.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.48,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_upgrade_111ca887-fa42-4057-ae0b-c19c0fb59efb.ogg",
+    "animation": null
+  },
+  "voice_clockwork": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_clockwork_bfcdff59-0e05-4df1-810b-4bf5f6dab987.mp3",
+    "type": "audio",
+    "prompt": "A deep, authoritative robotic voice shouting the single word 'CLOCKWORK!' with a timeless, dimension-stretched quality. The voice is processed with a rhythmic mechanical ticking clockwork effect, gear clicks, and a low-frequency temporal resonance drone. The delivery is measured with a slight temporal smear/phaser effect. The sound ends with a tail of fading clock ticks. High clarity, dry vocal front, cinematic sci-fi game sfx, no music, normalized.",
+    "description": "A deep, time-warped robotic voice shouting 'CLOCKWORK' with mechanical ticking and temporal effects for a superhero transformation.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.21,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_clockwork_bfcdff59-0e05-4df1-810b-4bf5f6dab987.ogg",
+    "animation": null
+  },
+  "voice_wildvine": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_wildvine_c1126d56-d59e-453e-8b12-09da108703de.mp3",
+    "type": "audio",
+    "prompt": "A single one-shot vocal shout of the word 'WILDVINE!' in a rugged, earthy, and gravelly plant-creature voice. The delivery is heroic and wild. Layered beneath the voice are organic textures of rustling leaves, creaking vines, and small woody snaps. The sound features a natural, damp forest reverb. The vocal attack is sharp and gravelly, with a 1-second tail of decaying leaf whispers and vine scrapes. Clear, intelligible, dry front, no background music, high-impact game SFX.",
+    "description": "A rugged, earthy plant-creature voice shouting 'WILDVINE!' with organic rustling textures for a superhero transformation.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.77,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/voice_wildvine_c1126d56-d59e-453e-8b12-09da108703de.ogg",
+    "animation": null
+  }
+}

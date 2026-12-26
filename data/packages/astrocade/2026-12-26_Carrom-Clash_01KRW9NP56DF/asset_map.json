@@ -1,0 +1,209 @@
+{
+  "board_classic_wood": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/board_classic_wood_4d760b4b-8b72-49d3-acd7-07945f69ff0a.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a square carrom board playing surface, 720x720px. Features a polished rich brown wood grain texture. Include traditional beige markings: a 120px diameter center circle, base lines on all four sides, and arrow markings pointing towards corners. Clean, polished, professional game-ready asset, soft overhead lighting, warm inviting aesthetic.",
+    "description": "A top-down view of the square carrom board playing surface with traditional markings.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      968,
+      951
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "board_frame": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/board_frame_adc301de-e72c-4179-b6fa-da69e7851960.webp",
+    "type": "image",
+    "prompt": "Generate a top-down square wooden frame for a carrom board, dark walnut wood with rich grain. The frame must have circular cutouts at the four corners revealing dark green felt lining. Beveled inner edges and rounded outer profiles. High resolution, polished finish with subtle highlights, center area must be empty/transparent for placement over a board.",
+    "description": "A square dark walnut wooden frame with corner pocket cutouts and green felt lining.",
+    "subtype": "object",
+    "aspect_ratio": [
+      935,
+      932
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "piece_white": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/piece_white_f312f104-bc8f-452d-b435-0869f2e52488.webp",
+    "type": "image",
+    "prompt": "Generate a single white carrom man game piece, top-down view, circular ivory disc. Glossy finish with a subtle 3D beveled edge. Soft overhead lighting highlight, very subtle cream texture, thin contact shadow at the base, clean and professional game asset, transparent background.",
+    "description": "A polished ivory-colored circular game piece viewed from above.",
+    "subtype": "character",
+    "aspect_ratio": [
+      755,
+      688
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "piece_black": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/piece_black_29565a13-5f82-4d19-b199-72e7a65253be.webp",
+    "type": "image",
+    "prompt": "Generate a single black carrom man game piece, top-down view, circular deep black disc. Glossy polished finish with visible highlights on the top surface. Subtle 3D beveled edge and thin contact shadow, matches the style of a professional carrom set, transparent background.",
+    "description": "A polished black circular game piece viewed from above.",
+    "subtype": "character",
+    "aspect_ratio": [
+      723,
+      733
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "piece_queen": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/piece_queen_1db67c3b-5ef0-4508-bac3-9976aabe2236.webp",
+    "type": "image",
+    "prompt": "Generate a vibrant red carrom queen piece, top-down view, circular disc. Features a subtle gold star or crown emblem in the center. Glossy finish, beveled edge, soft top highlight, and a very subtle red aura glow. High quality game asset, transparent background.",
+    "description": "A vibrant red queen piece with a subtle gold emblem and glow effect.",
+    "subtype": "character",
+    "aspect_ratio": [
+      861,
+      882
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "striker_default": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/striker_default_eb461764-5f58-4461-995e-b1d7e83ca7f6.webp",
+    "type": "image",
+    "prompt": "Generate a wooden carrom striker, top-down view, 50px diameter. Natural light brown wood grain center with a distinct darker brown outer ring. Pronounced 3D depth, beveled edges, polished glossy finish, soft highlights and shadow, substantial and high-quality appearance, transparent background.",
+    "description": "A large wooden striker piece with a darker outer ring and grain detail.",
+    "subtype": "object",
+    "aspect_ratio": [
+      789,
+      787
+    ],
+    "compression_suggestion": "low",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "ui_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ui_background_0e04f50e-31b2-47a2-ab02-9537453272bd.webp",
+    "type": "image",
+    "prompt": "Generate a 720x400 background for a UI panel, vertical soft gradient from warm light brown to medium dark brown. Includes a very subtle, non-distracting wood grain texture and a slight vignette at the edges. Modern, clean, and premium feel suitable for a board game menu.",
+    "description": "A warm brown gradient background with subtle wood texture for UI panels.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "coin_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/coin_icon_46f779e5-6f91-4a96-8fa7-cac230f8f97b.webp",
+    "type": "image",
+    "prompt": "Generate a bright gold coin icon, 64x64px, slight 3D perspective. Embossed star symbol in the center, ridged metallic edges, high-shine gold texture with dramatic highlights and shadows. Polished, premium game currency icon, transparent background.",
+    "description": "A shiny gold coin with a carrom symbol for game currency.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      814,
+      822
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "daily_reward_chest": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/daily_reward_chest_2e63574b-a2d4-4248-9294-14ca704615d5.webp",
+    "type": "image",
+    "prompt": "Generate a closed wooden treasure chest icon for daily rewards, 128x128px. Warm brown wood planks with gold metal bands and a gold clasp. Subtle 3D perspective, friendly stylized appearance, small sparkle effects around the lid, matches the carrom board aesthetic, transparent background.",
+    "description": "A warm wooden reward chest with gold accents and a sparkle effect.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      896,
+      832
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "animation": null
+  },
+  "striker_hit_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/striker_hit_sound_c4d95db5-7dff-43b6-9f20-25c8a533df67.mp3",
+    "type": "audio",
+    "prompt": "A single, sharp, clean sound effect of a heavy wooden carrom striker hitting a wooden piece. Crisp wooden clack with a very short duration, immediate attack, and quick decay. Medium pitch, tactile and realistic, no echo, high quality.",
+    "description": "A crisp, wooden 'clack' sound for when the striker hits a piece.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.92,
+    "loop": false,
+    "animation": null
+  },
+  "piece_collision_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/piece_collision_sound_4babc15f-f156-4868-b6fa-2978954294b3.mp3",
+    "type": "audio",
+    "prompt": "A light, gentle wooden 'tock' sound effect. Short, high-pitched percussion of two small wooden discs colliding. Softer than a striker hit, very clean and organic, suitable for frequent repetition without fatigue.",
+    "description": "A gentle 'tock' sound for collisions between regular carrom pieces.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.09,
+    "loop": false,
+    "animation": null
+  },
+  "pocket_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/pocket_sound_fd7e3bed-0ecf-4d26-a733-cea4e55b6741.mp3",
+    "type": "audio",
+    "prompt": "A satisfying 'plunk' or 'thud' sound effect of a wooden piece falling into a felt-lined pocket. Muffled impact, medium-low pitch, organic and rewarding, suggests the piece dropping into a hollow container.",
+    "description": "A satisfying muffled 'plunk' sound when a piece is pocketed.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.59,
+    "loop": false,
+    "animation": null
+  },
+  "coin_collect_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/coin_collect_sound_683e89e8-1156-4edf-8c17-d7ecb497e7e5.mp3",
+    "type": "audio",
+    "prompt": "Bright, sparkly metallic 'ching' sound effect for coin collection. High-pitched bell-like quality, ascending musical chime, magical and rewarding, clean digital shimmer finish.",
+    "description": "A bright, sparkly metallic sound for earning currency.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.490045351473923,
+    "loop": false,
+    "animation": null
+  },
+  "ui_button_click": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ui_button_click_2039e3e8-cdee-4f60-a3ea-65483f59f929.mp3",
+    "type": "audio",
+    "prompt": "A clean, modern UI button click with a subtle wooden texture. Very short, responsive 'tap' sound, unobtrusive, light and professional, matches a polished board game aesthetic.",
+    "description": "A clean, subtle wooden tap for UI interactions.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.23,
+    "loop": false,
+    "animation": null
+  },
+  "victory_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/victory_sound_b895fd83-6eea-488e-b701-648881916859.mp3",
+    "type": "audio",
+    "prompt": "A short, triumphant 2-second musical fanfare for victory. Bright, ascending major-key melody with bells, chimes, and warm strings. Uplifting and celebratory, polished casual game style, resolves on a happy final note.",
+    "description": "A short, triumphant musical flourish for winning a match.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3,
+    "loop": false,
+    "animation": null
+  }
+}

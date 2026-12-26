@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8NAD8N50FTASQN5NQ5FS7DH",
+  "title": "Home Restoration 3D: Wash & Flip",
+  "url": "https://www.astrocade.com/games/home-restoration-3d-wash-flip/01M8NAD8N50FTASQN5NQ5FS7DH",
+  "rank": 2,
+  "creator": "Zyren",
+  "category": "top_picks",
+  "description": "Blast away years of grime, fix, paint and mow wrecked houses back to their dream-home glory, then sell them for big cash and drive on to the next fixer-upper!",
+  "metrics": {
+    "plays": 1008332
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f3e14f87163a4cc4b5d7998c1be94af0.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Home-Restoration-3D-Wash-Flip_01M8NAD8N50F/bundle",
+    "downloaded_assets": 50,
+    "failed_assets": 0,
+    "total_bytes": 7406485
+  },
+  "errors": []
+}

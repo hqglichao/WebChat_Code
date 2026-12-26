@@ -1,0 +1,41 @@
+{
+  "id": 1176784616,
+  "rootPlaceId": 3260590327,
+  "name": "Tower Defense Simulator",
+  "description": "Place units to defend against hordes of zombies! Team up with friends and face against even stronger bosses to unlock new units!\n\n👥💵 Join the Paradoxum Games group for +$100 starting cash!\n\n👍 Thumbs up and favorite for more quality updates! 🌟\n\nVersion 2.25.0\n🎁 The Christmas Incident: part 2 of our Christmas event\n☃️ 30 waves in the dead of winter\n🔥 Deploy campfires to warm up your freezing troops\n🎄 New 40 tier battlepass and The Incident crate\n\nVersion 2.24.0\n🎅 Remastered Christmas event\n🖥️ Hacker Mini-Rework + Status Effect Rework",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 4914494,
+    "name": "Paradoxum Games",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 33179,
+  "visits": 5153688406,
+  "maxPlayers": 50,
+  "created": "2019-06-05T04:21:45.977Z",
+  "updated": "2026-12-25T17:38:38.488Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Strategy",
+  "genre_l2": "Tower Defense",
+  "untranslated_genre_l1": "strategy",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 3567949,
+  "canonicalUrlPath": "/games/3260590327/Tower-Defense-Simulator",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

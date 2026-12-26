@@ -1,0 +1,17 @@
+{
+  "selectedTheme": "board_classic_wood",
+  "selectedStriker": "striker_default",
+  "sfxVolume": 0.7,
+  "musicVolume": 0.5,
+  "showAimGuide": true,
+  "showPowerMeter": true,
+  "frictionLevel": "normal",
+  "coins": 0,
+  "unlockedThemes": [
+    "board_classic_wood"
+  ],
+  "unlockedStrikers": [
+    "striker_default"
+  ],
+  "lastDailyReward": 0
+}

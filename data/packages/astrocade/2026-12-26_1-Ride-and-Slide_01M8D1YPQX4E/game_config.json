@@ -1,0 +1,9 @@
+{
+  "moveSpeed": 18,
+  "jumpForce": 17,
+  "climbSpeed": 28,
+  "slopeAngle": 22,
+  "hubColor": "#34a832",
+  "slopeColor": "#2b9329",
+  "shirtColor": "#2563eb"
+}

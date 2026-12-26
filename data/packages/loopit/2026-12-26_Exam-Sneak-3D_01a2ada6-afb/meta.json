@@ -1,0 +1,30 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2ada6-afb4-7168-9f09-9db7d5c0f703",
+  "title": "Exam Sneak 3D",
+  "url": "https://loopit.me/play/game/exam-sneak-3d",
+  "rank": 1,
+  "creator": "",
+  "category": "action-arcade",
+  "description": "",
+  "metrics": {
+    "weight": 1320,
+    "orientation": "both",
+    "inputs": [
+      "keyboard",
+      "tap"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/de28b25d-72f3-4925-8470-84bce55bcaa5/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_Exam-Sneak-3D_01a2ada6-afb/bundle",
+    "downloaded_assets": 4,
+    "failed_assets": 0,
+    "total_bytes": 1162935
+  },
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M3DTATH5WBZN6S04SHAFA65T",
+  "title": "Ben 10 Squid Game Survival",
+  "url": "https://www.astrocade.com/games/ben-10-squid-game-survival/01M3DTATH5WBZN6S04SHAFA65T",
+  "rank": 1,
+  "creator": "GenGames",
+  "category": "trending",
+  "description": "What If You Were Ben 10 in Squid Game? Well here is your answer!!",
+  "metrics": {
+    "plays": 1721773
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_e9ac39ac-2c50-44d1-b555-e037d0160dd2.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Ben-10-Squid-Game-Survival_01M3DTATH5WB/bundle",
+    "downloaded_assets": 59,
+    "failed_assets": 0,
+    "total_bytes": 22775214
+  },
+  "errors": []
+}

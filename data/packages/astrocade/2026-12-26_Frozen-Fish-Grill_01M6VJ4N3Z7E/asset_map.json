@@ -1,0 +1,15 @@
+{
+  "bgm_fish": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Cheerful cozy winter fishing village tycoon background loop, plucky pizzicato strings, glockenspiel and soft accordion, bouncy and warm, mid tempo, casual mobile game, light and not busy",
+    "duration_secs": 25.704489795918366,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M6VK9Q8P79MZ284QEQQKC63Z_24b12409-7f88-44a1-b2de-c374fdbef943_2d27bc84-0e16-436e-a0e2-01821d6e5b94.ogg",
+    "prompt": "Cheerful cozy winter fishing village tycoon background loop, plucky pizzicato strings, glockenspiel and soft accordion, bouncy and warm, mid tempo, casual mobile game, light and not busy",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M6VK9Q8P79MZ284QEQQKC63Z_24b12409-7f88-44a1-b2de-c374fdbef943_2d27bc84-0e16-436e-a0e2-01821d6e5b94.mp3"
+  }
+}

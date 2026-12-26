@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAG3PJWDMR3YDVNP96PE3FDJ",
+  "title": "Basanti Dummy Show",
+  "url": "https://www.astrocade.com/games/basanti-dummy-show/01MAG3PJWDMR3YDVNP96PE3FDJ",
+  "rank": 9,
+  "creator": "suaibfaiza",
+  "category": "trending",
+  "description": "Spawn, style and fight goofy ragdolls inside a mad scientist's lab! Grab wild weapons, trigger ragdoll brawls among glowing tanks and bubbling flasks.",
+  "metrics": {
+    "plays": 147593
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2a4aec4942c249aba3ec46438199cbe4.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Basanti-Dummy-Show_01MAG3PJWDMR/bundle",
+    "downloaded_assets": 26,
+    "failed_assets": 0,
+    "total_bytes": 696993
+  },
+  "errors": []
+}

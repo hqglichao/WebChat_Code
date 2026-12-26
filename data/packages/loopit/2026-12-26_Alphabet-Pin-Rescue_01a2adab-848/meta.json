@@ -1,0 +1,27 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2adab-848d-7f1a-9b87-e328ae2224f9",
+  "title": "Alphabet Pin Rescue",
+  "url": "https://loopit.me/play/game/alphabet-pin-rescue",
+  "rank": 7,
+  "creator": "",
+  "category": "",
+  "description": "",
+  "metrics": {
+    "weight": null,
+    "orientation": null,
+    "inputs": null
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_Alphabet-Pin-Rescue_01a2adab-848/bundle",
+    "downloaded_assets": 4,
+    "failed_assets": 0,
+    "total_bytes": 1162935
+  },
+  "errors": []
+}

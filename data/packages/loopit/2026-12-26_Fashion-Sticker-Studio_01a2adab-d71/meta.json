@@ -1,0 +1,30 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2adab-d71a-72ae-bca2-4ea7a0850f53",
+  "title": "Fashion Sticker Studio",
+  "url": "https://loopit.me/play/game/fashion-sticker-studio-fed8",
+  "rank": 6,
+  "creator": "",
+  "category": "visual-art",
+  "description": "",
+  "metrics": {
+    "weight": 1315,
+    "orientation": "both",
+    "inputs": [
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/927604eb-b1b6-4ffc-89a7-a11e487ad2b5/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_Fashion-Sticker-Studio_01a2adab-d71/bundle",
+    "downloaded_assets": 5,
+    "failed_assets": 0,
+    "total_bytes": 451912
+  },
+  "errors": []
+}

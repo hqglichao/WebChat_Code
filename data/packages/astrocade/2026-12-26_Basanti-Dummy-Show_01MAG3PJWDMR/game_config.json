@@ -1,0 +1,15 @@
+{
+  "player": {
+    "moveSpeed": 4,
+    "lookSensitivity": 0.005,
+    "skinColor": "#e8b48f"
+  },
+  "dummy": {
+    "color": "#e53935",
+    "distance": 3.5,
+    "tearDistance": 1.15
+  },
+  "world": {
+    "groundColor": "#ffffff"
+  }
+}

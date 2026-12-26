@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M6VJ4N3Z7E5N5M04WJ45549R",
+  "title": "Frozen Fish Grill",
+  "url": "https://www.astrocade.com/games/frozen-fish-grill/01M6VJ4N3Z7E5N5M04WJ45549R",
+  "rank": 6,
+  "creator": "CrazyHaribo",
+  "category": "top_picks",
+  "description": "Stand on the rods, catch fish, grill them for a hungry snowy crowd, grow your fish shop and land the giant golden fish!",
+  "metrics": {
+    "plays": 274452
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1794249722032_01M70SW25GFS14PWFC660ZAPTY.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Frozen-Fish-Grill_01M6VJ4N3Z7E/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 2977561
+  },
+  "errors": []
+}

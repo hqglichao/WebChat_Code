@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M52SSBDP80PCCG3T14G0HDBN",
+  "title": "Speed Halloween Keyboard Escape",
+  "url": "https://www.astrocade.com/games/speed-halloween-keyboard-escape/01M52SSBDP80PCCG3T14G0HDBN",
+  "rank": 3,
+  "creator": "KingJack",
+  "category": "top_picks",
+  "description": "made with astrocade.\n\n#Platformer #Incremental #Horror",
+  "metrics": {
+    "plays": 794936
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_crop_9b4c8400-77b8-47fa-9b80-00751e464367.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Speed-Halloween-Keyboard-Escape_01M52SSBDP80/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 1346258
+  },
+  "errors": []
+}

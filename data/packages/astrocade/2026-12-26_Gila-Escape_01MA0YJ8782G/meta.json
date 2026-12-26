@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA0YJ8782GDV6JWSE7VYHZFX",
+  "title": "Gila Escape",
+  "url": "https://www.astrocade.com/games/gila-escape/01MA0YJ8782GDV6JWSE7VYHZFX",
+  "rank": 10,
+  "creator": "kerre",
+  "category": "trending",
+  "description": "¡Escapa en primera persona! Impúlsate solo con tus brazos de mono por un mundo gigante en 3D mientras huyes de un temible mono monstruo.",
+  "metrics": {
+    "plays": 99130
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a284f571304646e7aebcfc8dcf443b49.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-26_Gila-Escape_01MA0YJ8782G/bundle",
+    "downloaded_assets": 12,
+    "failed_assets": 0,
+    "total_bytes": 1418585
+  },
+  "errors": []
+}

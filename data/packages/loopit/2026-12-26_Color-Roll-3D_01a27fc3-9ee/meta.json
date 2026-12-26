@@ -1,0 +1,29 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a27fc3-9ee9-776a-86ec-80479cc2204a",
+  "title": "Color Roll 3D",
+  "url": "https://loopit.me/play/game/color-roll-overlap",
+  "rank": 2,
+  "creator": "",
+  "category": "casual-play",
+  "description": "",
+  "metrics": {
+    "weight": 1319,
+    "orientation": "both",
+    "inputs": [
+      "tap"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/584f180f-a753-4b0c-a1ea-5ede8667d61b/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_Color-Roll-3D_01a27fc3-9ee/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 425959
+  },
+  "errors": []
+}

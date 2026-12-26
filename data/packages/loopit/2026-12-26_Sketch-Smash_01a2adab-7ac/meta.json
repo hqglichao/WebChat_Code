@@ -1,0 +1,30 @@
+{
+  "platform": "loopit",
+  "platform_label": "Loopit (loopit.me / loopit.com.cn)",
+  "game_id": "01a2adab-7ac0-7c3f-86dc-292b8147f2a1",
+  "title": "Sketch & Smash",
+  "url": "https://loopit.me/play/game/sketch-smash",
+  "rank": 4,
+  "creator": "",
+  "category": "visual-art",
+  "description": "",
+  "metrics": {
+    "weight": 1317,
+    "orientation": "both",
+    "inputs": [
+      "tap",
+      "drag"
+    ]
+  },
+  "thumbnail_url": "https://cdn-cf.loopit.me/admin/website-covers/fbec867b-d403-4963-b28c-d59f3f2645a1/cover.jpg",
+  "artifacts": [
+    "assets_manifest.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/loopit/2026-12-26_Sketch-Smash_01a2adab-7ac/bundle",
+    "downloaded_assets": 6,
+    "failed_assets": 0,
+    "total_bytes": 863401
+  },
+  "errors": []
+}

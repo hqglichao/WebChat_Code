@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "3808081382",
+  "title": "The Strongest Battlegrounds",
+  "url": "https://www.roblox.com/games/10449761463",
+  "rank": 2,
+  "creator": "Yielding Arts",
+  "category": "Fighting",
+  "description": "Train & fight others to be the strongest.\n\n📱💻🎮 You can play on any device. (CONSOLE, PC, MOBILE)\n⭐ Please consider liking and favoriting the game for more updates.\n\n🖥️ Controls\nG - ultimate mode\nF - block\nQ - dash\nQ (while ragdolled) - ragdoll cancel/evasive\nDouble Tap W - run\nLeft Click - punch\nB - emote wheel\n\n🏆 \"Best Fighting Experience\" Innovation Awards '24\n\nThis game includes randomized rewards (emotes and spins). All items have an equal chance of being obtained. No duplicates are possible.",
+  "metrics": {
+    "playing": 120322,
+    "visits": 19933338562,
+    "favorites": 7966262,
+    "up_votes": 5433357,
+    "down_votes": 1055825,
+    "like_ratio_pct": 83.7
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}
