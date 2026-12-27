@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10787602997",
+  "title": "Last Warzone",
+  "url": "https://www.roblox.com/games/93424865142343",
+  "rank": 5,
+  "creator": "Last Warzone Group",
+  "category": "All",
+  "description": "🧟 Welcome to Last Warzone!\n\nThe world is falling apart, but you refuse to give up!\n\nHow to Play:\n🔫 Fight through waves of enemies\n➕ Choose gates to grow your army\n💥 Shoot obstacles in your path\n💰 Collect coins to upgrade your weapons",
+  "metrics": {
+    "playing": 23180,
+    "visits": 2791271,
+    "favorites": 9180,
+    "up_votes": 6733,
+    "down_votes": 640,
+    "like_ratio_pct": 91.3
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

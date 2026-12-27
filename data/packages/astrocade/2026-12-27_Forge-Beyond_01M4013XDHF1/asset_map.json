@@ -1,0 +1,2691 @@
+{
+  "vibecreai_creator_profile": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790184781486_01M37N7XNESCXAHY9ZRE6BX60Z.vibecreai_creator_profile.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "shared_jump": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788302654793_01M1FJ9ZA9NA2KEPRCQ5Q6ZSAC.jump.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Approved universal jump animation-only GLB synchronized to authoritative combat jump physics.",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.9,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "shared_jump_charge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789761764582_01M2V1TF76EY90ZYDMTK79GSAZ.jump_charge.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Standing-to-crouched wind-up on the SU_HumanoidRig, exported from Standing To Crouched.fbx and meshopt compressed. Animation only, no meshes. Held while a jump is being wound up.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "shared_light_hit_reaction": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788306102270_01M1FNK5ZYSR7TRABGMJAP64P9.light_hit_reaction.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Universal standing light-hit reaction animation-only GLB.",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.933333,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "shared_forward_flip_jump": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788306096058_01M1FNJZXTQDXQ5K8H6XDK1TBX.forward_flip_jump.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Forward flip jump on the SU_HumanoidRig, the shared motion from Superheroes Unleashed. Animation only, no meshes. Used for the second jump of a double jump.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_thor_electric": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789090560711_01M271PYP7H2700825M6ZD1P56.electric.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "User-provided Thor electricity; mono 96 kbps, full tail, hero-lazy.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.48,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_spiderman_web": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788999297353_01M24ANTA9Y5Z25N49R13SVARB.spiderman_web.mp3",
+    "type": "audio",
+    "prompt": "A single superhero wrist web-shooter firing: SHWIP! Extremely fast pressurized air jet and thin whip snap, high-pitched airy swish shooting past the ear in 150 milliseconds. Sharp onset, quick falling pitch, immediately gone. A short fast SHOOK swoosh, not a slow sound. Isolated close-up sound effect, silence after the shot. No music or voice.",
+    "description": "R04 feedback revision audition only: Web shot â€” fast SHWIP User-selected production encode: 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.01,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_batman_gadget": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788994971384_01M246HSQRTGKCVJ7CVZ70X6EF.batman_gadget.mp3",
+    "type": "audio",
+    "prompt": "One compact tactical superhero wrist-gadget discharge. Fast precise mechanical latch click, tight pneumatic snap and short dark metallic clack. Premium punchy arcade gadget sound, dry and disciplined, no gunfire or sword. One action only, no voice, no music, no background or cinematic intro.",
+    "description": "Gadget strike â€” Superheroes Unleashed combat SFX. Optimized mono 44.1kHz / 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.879591836734694,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_hulk_smash": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788994972542_01M246HTVYRKQN5F4RFEA39Y8W.hulk_smash.mp3",
+    "type": "audio",
+    "prompt": "One giant superhero ground smash. Instant dense rock-and-concrete crunch with a powerful mid-bass body, short scattering grit and a tight ground shock decay. Weighty tactile arcade impact that reads on phone speakers, not merely low rumble. Single slam, no growls, no voices, no music, no long ambience.",
+    "description": "Ground smash â€” Superheroes Unleashed combat SFX. Optimized mono 44.1kHz / 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.5342630385487528,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_ironman_repulsor": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788994974762_01M246HX1AT3ERJ4HE90Z9HDGD.ironman_repulsor.mp3",
+    "type": "audio",
+    "prompt": "One powerful armored superhero palm repulsor discharge. Immediate bright electronic crack, tight futuristic energy blast with brief descending laser fizz. Sharp attack and short controlled tail, energetic arcade sound, no charging prelude. One shot, no target explosion, no voices, no music, no background.",
+    "description": "Repulsor shot â€” Superheroes Unleashed combat SFX. Optimized mono 44.1kHz / 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.714875283446712,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_deadpool_pistol": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788999298818_01M24ANVR2E82CF0Z67BXDANZF.deadpool_pistol.mp3",
+    "type": "audio",
+    "prompt": "One realistic loud 9mm semi-automatic PISTOL GUNSHOT. BANG! Explosive sharp firearm crack with a punchy muzzle report and short natural decay. Clearly a handgun firing a single round, not a click or toy. First shot at the start, then silence. Close recording with no long echo, no other shots, no music or speech.",
+    "description": "R04 feedback revision audition only: Pistol â€” unmistakable handgun BANG User-selected production encode: 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.8108616780045351,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_venom_tendril": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788994976970_01M246HZ6AVWSGK26QWYKPDQR0.venom_tendril.mp3",
+    "type": "audio",
+    "prompt": "One fast superhero symbiote tendril extension and snap. Taut rubbery organic stretch immediately whipping outward with a dark leathery crack and tiny sticky recoil. Dynamic, punchy and short, textured mids rather than a generic whoosh. No gore, no screams, no growls, no voices, no music, no background.",
+    "description": "Tendril snap â€” Superheroes Unleashed combat SFX. Optimized mono 44.1kHz / 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.883015873015873,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_batman_tumbler": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788999292985_01M24ANP1S8CHHJF21TYJZCSRN.batman_tumbler.mp3",
+    "type": "audio",
+    "prompt": "A giant MONSTER TRUCK surges past very close in one compact action-game pass. Immediate throaty roaring supercharged V8 motor, aggressive raspy low-mid engine growl, heavy tire rush and a clear fast rising-then-falling Doppler pitch. Full roaring pass happens within the first 900 milliseconds, with a very short falling tail. It sounds huge, rugged and powerful, not a small sports car, jet or spaceship. No long idle, startup sequence, horn, skid squeal, collision, explosion, voice, music or ambience. One short forceful pass.",
+    "description": "Tumbler â€” monster truck pass â€” feedback revision, audition only. User-selected production encode: 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.957732426303855,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_deadpool_rocket": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788999294485_01M24ANQGNKEPK02RGKHVXS0SW.deadpool_rocket.mp3",
+    "type": "audio",
+    "prompt": "ONE powerful shoulder-fired bazooka launch. Immediate hollow tubular KA-FOOMP with a chunky low-mid pneumatic pressure thud, followed instantly by a short roaring jet of rocket exhaust rushing forward. The launch is unmistakable: tube pressure release plus fiery propulsion, about 400 milliseconds, then quiet. Exaggerated comic action weight while staying crisp on a phone speaker. No target detonation, bomb explosion, repeated shots, machine gun, metallic ringing, music, voice or long reverb.",
+    "description": "Bazooka â€” pressure FOOMP â€” feedback revision, audition only. User-selected production encode: 64kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.6206575963718821,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_ironman_beam_loop": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1788999301493_01M24ANYBN0777X8RPXZ0WSXD9.ironman_beam_loop.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "User-selected laserBeam.mp3. 96kbps MP3, original channels and full motion timing retained; no added loop or sound redesign. User-selected production encode: 96kbps MP3.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.2016326530612245,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_doctor_arcane_cut": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789030264527_01M2586VP3GNEWKTZ8CN8DX8KA.arcane_cut.mp3",
+    "type": "audio",
+    "prompt": "A single fast magical energy blade cast: sharp airy whip snap, bright sizzling golden sparks, tiny mystical chime overtone, compact powerful attack immediately at start, decaying clean airy tail. Fantasy fighting game spell, not a sword impact, no speech, no music.",
+    "description": "A single fast magical energy blade cast: sharp airy whip snap, bright sizzling golden sparks, tiny mystical chime overtone, compact powerful attack immediately at start, decaying clean airy tail. Fantasy fighting game spell, not a sword impact, no speech, no music. Runtime: mono 44.1kHz 64kbps MP3, measured headroom; outer-silence trim only, full tail.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.02,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_doctor_mirror_break": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789030265959_01M2586X37HZ5R66AXHTEMEF1V.mirror_break.mp3",
+    "type": "audio",
+    "prompt": "One magical crystal mirror fracturing under force: sharp glassy crack with layered sparkling shards and a short deep magical thump. Crisp attack at start, short clean crystalline decay. Fantasy fighting game impact, no speech or music.",
+    "description": "One magical crystal mirror fracturing under force: sharp glassy crack with layered sparkling shards and a short deep magical thump. Crisp attack at start, short clean crystalline decay. Fantasy fighting game impact, no speech or music. Runtime: mono 44.1kHz 64kbps MP3, measured headroom; outer-silence trim only, full tail.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.14,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_doctor_ritual_charge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789030267370_01M2586YFADV9R65HF63VTA3EZ.ritual_charge.mp3",
+    "type": "audio",
+    "prompt": "Seamlessly looping concentrated magic charging hum: swirling airy arcane energy, softly rotating crystalline shimmer, dark resonant pulse underneath. Continuous stable sound without a release blast or distinct beginning and ending, no voices or music.",
+    "description": "Seamlessly looping concentrated magic charging hum: swirling airy arcane energy, softly rotating crystalline shimmer, dark resonant pulse underneath. Continuous stable sound without a release blast or distinct beginning and ending, no voices or music. Runtime: mono 44.1kHz 64kbps MP3, measured headroom; 50ms loop overlap.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.2,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_doctor_arcane_blast": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789030268851_01M2586ZXKQB1BDJTWME0Y2PBD.arcane_blast.mp3",
+    "type": "audio",
+    "prompt": "One powerful sorcerer palm blast: instant compressed magical pressure burst, electric arcane crack, bright burning energy rushing outward, short resonant decay. Forceful fantasy spell release, not gunfire, no speech, no music.",
+    "description": "One powerful sorcerer palm blast: instant compressed magical pressure burst, electric arcane crack, bright burning energy rushing outward, short resonant decay. Forceful fantasy spell release, not gunfire, no speech, no music. Runtime: mono 44.1kHz 64kbps MP3, measured headroom; outer-silence trim only, full tail.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_doctor_celestial_slam": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789030270292_01M25871AM7DXNQ8KQ5ZTB6S22.celestial_slam.mp3",
+    "type": "audio",
+    "prompt": "One massive magical pillar striking the ground: immediate deep forceful thunder crack layered with crystalline magic shattering and glowing sparks dissipating. Big single fantasy fighting game finisher impact, clean short tail, no voice, no music.",
+    "description": "One massive magical pillar striking the ground: immediate deep forceful thunder crack layered with crystalline magic shattering and glowing sparks dissipating. Big single fantasy fighting game finisher impact, clean short tail, no voice, no music. Runtime: mono 44.1kHz 64kbps MP3, measured headroom; outer-silence trim only, full tail.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.66,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "su_sfx_doctor_portal": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1789030271853_01M25872VDWDZSGPAXCJNYYG98.portal.mp3",
+    "type": "audio",
+    "prompt": "One swirling magical portal opening: quick expanding ring of sizzling golden sparks, spiraling space-warp whoosh, rich otherworldly shimmer fading out. Recognizable fantasy teleport effect, compact attack, no voices or music.",
+    "description": "One swirling magical portal opening: quick expanding ring of sizzling golden sparks, spiraling space-warp whoosh, rich otherworldly shimmer fading out. Recognizable fantasy teleport effect, compact attack, no voices or music. Runtime: mono 44.1kHz 64kbps MP3, measured headroom; outer-silence trim only, full tail.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.48,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "ui_pets": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790024991316_01M32WVGJMBCYTHYE9QEAE36EJ.icon-pets.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_cat": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208552674_01M38BXBQ22HKDQW3E93SRV0RS.pet-cat.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube cat pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_dog": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208566667_01M38BXSCBJXXM2R52VGYHSGGC.pet-dog.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube dog pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_bunny": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208550936_01M38BXA0R3M510NGASDD1C1KZ.pet-bunny.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube bunny pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_fox": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208577417_01M38BY3W9BHKZD1TFNJKMN53R.pet-fox.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube fox pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_panda": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208607471_01M38BZ17FHHSNHTN2ZS71NAWF.pet-panda.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube panda pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "astra_pet_pack": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1786375776695_01KZP4PADQ6717TMZMX3MTZBGT.roblox_pet_pack_low_poly_2-optimized.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Six low-poly Roblox-style Astra pets (from Slash a Brainrot); rarest pets in the Mythic Egg.",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_beaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208546533_01M38BX5Q56X723P2MXK0YT5HF.pet-beaver.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube beaver pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_bee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208549137_01M38BX88H4TJQD8A28HX5ENNT.pet-bee.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube bee pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_caterpillar": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208554459_01M38BXDEVH7ZXDAJ6WKQ93TJS.pet-caterpillar.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube caterpillar pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_chick": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208558952_01M38BXHV7EDVNEHZY61E13JR3.pet-chick.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube chick pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_cow": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208560990_01M38BXKTYWTZ1S7JE0K7D5H6P.pet-cow.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube cow pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_crab": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208562593_01M38BXND1JE1V28F7DNNR9C39.pet-crab.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube crab pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_deer": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208564154_01M38BXPXTZFKZXDTCM11ESKD4.pet-deer.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube deer pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_elephant": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208568152_01M38BXTTRT895YHR89XKPZDGH.pet-elephant.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube elephant pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_fish": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208572392_01M38BXYZ89VDNB1NJAHA6Q3GP.pet-fish.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube fish pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_giraffe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208584097_01M38BYAD1B7GGA82MHMD56426.pet-giraffe.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube giraffe pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_hog": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208588614_01M38BYET6DVEFZ73YWHS2MEYG.pet-hog.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube hog pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_koala": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208590992_01M38BYH4GVW1TWGS47Q14XFWH.pet-koala.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube koala pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_lion": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208594373_01M38BYME5QJZZ3VTYDTVZ517T.pet-lion.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube lion pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_monkey": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208599795_01M38BYSQKB4M3Y8ZNHYV83RK9.pet-monkey.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube monkey pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_parrot": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208614669_01M38BZ88DCDTS71TFCE3W9RNC.pet-parrot.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube parrot pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_penguin": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208617552_01M38BZB2GVQMNJ5FRFGQB75QQ.pet-penguin.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube penguin pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_pig": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208619770_01M38BZD7T8A9FY1FBX7GF09HE.pet-pig.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube pig pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_polar": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208623369_01M38BZGR997QJ11NQNASDEBJ5.pet-polar.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube polar pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pet_tiger": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1790208625030_01M38BZJC638DMZ4WW3P2B42X1.pet-tiger.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "Kenney cube tiger pet (meshopt, idle/run/dance)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ui_petatlas": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792322416039_01M57BVBD72ZTAX63HMTRSDZ8Z.webp",
+    "type": "image"
+  },
+  "svz_bag_punch": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2BWEYGZX4VASTWKS8H0V_4a8bb9f9-2e93-4d79-9ac1-20667ee031eb_09702039-5add-4873-bd8f-960b8af90693.mp3",
+    "type": "audio",
+    "prompt": "Punch hitting a heavy leather punching bag",
+    "description": "Punch hitting a heavy leather punching bag",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.58,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2BWEYGZX4VASTWKS8H0V_4a8bb9f9-2e93-4d79-9ac1-20667ee031eb_09702039-5add-4873-bd8f-960b8af90693.ogg",
+    "animation": null
+  },
+  "svz_hit_light": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2D48089ZYDDG16XY4K2M_09eadf85-edb2-4865-ba8f-86468ba3053f_6de28e37-c594-4499-8037-0896fcd33e37.mp3",
+    "type": "audio",
+    "prompt": "Quick cartoon punch impact",
+    "description": "Quick cartoon punch impact",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.16,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2D48089ZYDDG16XY4K2M_09eadf85-edb2-4865-ba8f-86468ba3053f_6de28e37-c594-4499-8037-0896fcd33e37.ogg",
+    "animation": null
+  },
+  "svz_hit_heavy": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2EFRFT4B42BY20NZ1FE1_15327f38-a700-4fc3-8d62-bcabdaef6d2b_9f7e23cf-a64c-4bcb-bc39-ac15278c0583.mp3",
+    "type": "audio",
+    "prompt": "Big cartoon super punch impact",
+    "description": "Big cartoon super punch impact",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.73,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2EFRFT4B42BY20NZ1FE1_15327f38-a700-4fc3-8d62-bcabdaef6d2b_9f7e23cf-a64c-4bcb-bc39-ac15278c0583.ogg",
+    "animation": null
+  },
+  "svz_whoosh": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2JYY5AB978RXJYJXM12Z_fa5f5013-f5f9-4403-ad2e-e436873aad02_835bfdc3-1576-4018-b77f-20149aa8eca5.mp3",
+    "type": "audio",
+    "prompt": "Cartoon punch swing whoosh",
+    "description": "Cartoon punch swing whoosh",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.42,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2JYY5AB978RXJYJXM12Z_fa5f5013-f5f9-4403-ad2e-e436873aad02_835bfdc3-1576-4018-b77f-20149aa8eca5.ogg",
+    "animation": null
+  },
+  "svz_jump": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2M7NE5G53VFNQAVZT1C0_ba8f881a-b99a-4ce0-aef5-25041bd3d510_121818af-dd9d-4b6b-b2cb-00309effb3a3.mp3",
+    "type": "audio",
+    "prompt": "Cartoon hero jump boing",
+    "description": "Cartoon hero jump boing",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2M7NE5G53VFNQAVZT1C0_ba8f881a-b99a-4ce0-aef5-25041bd3d510_121818af-dd9d-4b6b-b2cb-00309effb3a3.ogg",
+    "animation": null
+  },
+  "svz_hurt": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2NHXRFA5XM4V29RVA063_9a9c0e9b-780e-423b-898c-85ef72853e35_774f2973-b8e2-4770-aef9-3cd4388deec6.mp3",
+    "type": "audio",
+    "prompt": "Player taking damage, soft thud",
+    "description": "Player taking damage, soft thud",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.1,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2NHXRFA5XM4V29RVA063_9a9c0e9b-780e-423b-898c-85ef72853e35_774f2973-b8e2-4770-aef9-3cd4388deec6.ogg",
+    "animation": null
+  },
+  "svz_defeat": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2PYJD2PVG19K752G9QE1_fa3f0469-03ed-4262-a8a5-4824757aece6_92b71291-674e-454d-a64f-ab927316987e.mp3",
+    "type": "audio",
+    "prompt": "Cartoon player defeated sting",
+    "description": "Cartoon player defeated sting",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.58,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2PYJD2PVG19K752G9QE1_fa3f0469-03ed-4262-a8a5-4824757aece6_92b71291-674e-454d-a64f-ab927316987e.ogg",
+    "animation": null
+  },
+  "svz_enemy_pop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2R7ZYPNDKPKXM8N4ZJAA_765e00be-a2af-4033-9010-1f3b82b8ccfc_f594a106-6a0b-4a07-ba32-9ee504afb904.mp3",
+    "type": "audio",
+    "prompt": "Voxel enemy breaking apart",
+    "description": "Voxel enemy breaking apart",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.78,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2R7ZYPNDKPKXM8N4ZJAA_765e00be-a2af-4033-9010-1f3b82b8ccfc_f594a106-6a0b-4a07-ba32-9ee504afb904.ogg",
+    "animation": null
+  },
+  "svz_ui_click": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2SKB8MK0WFV2V7KJ1DG7_a2cb9fac-12d8-4863-baf2-3e8f14f04c80_b6ec53cc-e752-42b5-9cd3-dae6b20c54d3.mp3",
+    "type": "audio",
+    "prompt": "Soft bubbly UI click",
+    "description": "Soft bubbly UI click",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY2SKB8MK0WFV2V7KJ1DG7_a2cb9fac-12d8-4863-baf2-3e8f14f04c80_b6ec53cc-e752-42b5-9cd3-dae6b20c54d3.ogg",
+    "animation": null
+  },
+  "svz_ui_confirm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY31X0AZ9F66P07FFPJK26_32a4965b-49e1-409b-8f02-505a846cb868_3ae4e98c-25aa-4112-91e0-5eb0543d698e.mp3",
+    "type": "audio",
+    "prompt": "Cheerful confirm chime",
+    "description": "Cheerful confirm chime",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.07,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY31X0AZ9F66P07FFPJK26_32a4965b-49e1-409b-8f02-505a846cb868_3ae4e98c-25aa-4112-91e0-5eb0543d698e.ogg",
+    "animation": null
+  },
+  "svz_trophy_collect": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY336N5269FPEPY5TDCSWP_f7f25e28-1b0c-4a1d-a3d8-cef30b788073_9c8a9a27-ebd6-43ff-9cb6-420679b6709e.mp3",
+    "type": "audio",
+    "prompt": "Golden trophy collect",
+    "description": "Golden trophy collect",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY336N5269FPEPY5TDCSWP_f7f25e28-1b0c-4a1d-a3d8-cef30b788073_9c8a9a27-ebd6-43ff-9cb6-420679b6709e.ogg",
+    "animation": null
+  },
+  "svz_fanfare": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY34MQNY1FJ2QQ19XDA0N5_a42ce831-7a84-4364-9ea3-08fe18e9614f_badf2d24-16b5-4f36-9ed8-aba70ed77b3a.mp3",
+    "type": "audio",
+    "prompt": "Hero unlock fanfare",
+    "description": "Hero unlock fanfare",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.13,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY34MQNY1FJ2QQ19XDA0N5_a42ce831-7a84-4364-9ea3-08fe18e9614f_badf2d24-16b5-4f36-9ed8-aba70ed77b3a.ogg",
+    "animation": null
+  },
+  "svz_hatch": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY35Y0NNE5ZHR2VSWRTC34_e30b53ac-d8b1-4bff-b460-b2d9d3b1da33_79e74d95-4fa0-43ff-b452-d41ead61fafc.mp3",
+    "type": "audio",
+    "prompt": "Magical egg hatching",
+    "description": "Magical egg hatching",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.56,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY35Y0NNE5ZHR2VSWRTC34_e30b53ac-d8b1-4bff-b460-b2d9d3b1da33_79e74d95-4fa0-43ff-b452-d41ead61fafc.ogg",
+    "animation": null
+  },
+  "svz_levelup": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY379JX3FP0KPPGDY95Y76_4b09e76c-2ce9-4c78-89cb-35c3cf047990_d7734e99-3267-4deb-9aee-19be74de6bf3.mp3",
+    "type": "audio",
+    "prompt": "Level up arpeggio",
+    "description": "Level up arpeggio",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.47,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY379JX3FP0KPPGDY95Y76_4b09e76c-2ce9-4c78-89cb-35c3cf047990_d7734e99-3267-4deb-9aee-19be74de6bf3.ogg",
+    "animation": null
+  },
+  "svz_boss_alarm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY38P07W04MDNKT7J9XHSY_5342029c-7f81-48d7-b3c8-cc62d3c704bc_3083c12e-5bff-4e83-a82a-71302c213ea8.mp3",
+    "type": "audio",
+    "prompt": "Boss event horn",
+    "description": "Boss event horn",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY38P07W04MDNKT7J9XHSY_5342029c-7f81-48d7-b3c8-cc62d3c704bc_3083c12e-5bff-4e83-a82a-71302c213ea8.ogg",
+    "animation": null
+  },
+  "svz_victory": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3DXJVD6HKQE8RPD9EN1R_097a729b-a587-4eab-a44c-dd2301528f33_173e49b1-0a41-45ef-84a0-cdbd721f4c3d.mp3",
+    "type": "audio",
+    "prompt": "Boss victory fanfare",
+    "description": "Boss victory fanfare",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.74,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3DXJVD6HKQE8RPD9EN1R_097a729b-a587-4eab-a44c-dd2301528f33_173e49b1-0a41-45ef-84a0-cdbd721f4c3d.ogg",
+    "animation": null
+  },
+  "svz_stage_clear": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3F74WN2MN7ZYB7DF8VKA_778157c0-ff10-4c59-bc45-c83095372ae1_5accbf00-c042-4c45-bc45-b68c8e88bf59.mp3",
+    "type": "audio",
+    "prompt": "Stage clear jingle",
+    "description": "Stage clear jingle",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.19,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3F74WN2MN7ZYB7DF8VKA_778157c0-ff10-4c59-bc45-c83095372ae1_5accbf00-c042-4c45-bc45-b68c8e88bf59.ogg",
+    "animation": null
+  },
+  "svz_rebirth": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3GHHGCRPRACN6600KNT2_ed4e72b0-e9b9-4de4-ae51-e64c72058d60_215877ca-911d-47e6-a1fc-fca47e1cda2e.mp3",
+    "type": "audio",
+    "prompt": "Rebirth magical burst",
+    "description": "Rebirth magical burst",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.39,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3GHHGCRPRACN6600KNT2_ed4e72b0-e9b9-4de4-ae51-e64c72058d60_215877ca-911d-47e6-a1fc-fca47e1cda2e.ogg",
+    "animation": null
+  },
+  "svz_warning": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3HTEKB188JMAR31B86KS_92cdca34-67b3-4b75-8b81-731f80fd342a_b198ec5d-aaf0-4f84-b336-03545e618e53.mp3",
+    "type": "audio",
+    "prompt": "Soft under-powered warning beeps",
+    "description": "Soft under-powered warning beeps",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3HTEKB188JMAR31B86KS_92cdca34-67b3-4b75-8b81-731f80fd342a_b198ec5d-aaf0-4f84-b336-03545e618e53.ogg",
+    "animation": null
+  },
+  "svz_charge_loop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3K498YQ51MT6GS5A307G_cee31ea8-b74d-4fc0-b840-6d4c1dbd2217_f3e9c97d-1dfb-4c41-922c-4e1a2d6ed285.mp3",
+    "type": "audio",
+    "prompt": "Superhero energy charge loop",
+    "description": "Superhero energy charge loop",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3K498YQ51MT6GS5A307G_cee31ea8-b74d-4fc0-b840-6d4c1dbd2217_f3e9c97d-1dfb-4c41-922c-4e1a2d6ed285.ogg",
+    "animation": null
+  },
+  "svz_special_blast": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3MPY2MFMEB6Q257HB4VB_b9399595-d083-44a3-95f3-4e149e5b4e9e_b43d03ee-afd1-437c-885b-4d0a74029bff.mp3",
+    "type": "audio",
+    "prompt": "Special attack energy blast",
+    "description": "Special attack energy blast",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.31,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M3MY3MPY2MFMEB6Q257HB4VB_b9399595-d083-44a3-95f3-4e149e5b4e9e_b43d03ee-afd1-437c-885b-4d0a74029bff.ogg",
+    "animation": null
+  },
+  "hunt_sword_starter": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395230110_01M59H9EWYTX32WAWX83KPF5JB.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_bacon": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215058633_01M46BSFP9T1M1K954RRHP4M55.bacon.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_combo": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215060172_01M46BSH6CXDC6JRD3X64WG8CG.combo.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_slash2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215061655_01M46BSJMQ73EJ6GT5T9G0QPXV.slash2.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_slash3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215063055_01M46BSM0F2ZS3MJA22Y0H0Q92.slash3.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_slash4": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215064435_01M46BSNBKNGWRZV3A752MEHVZ.slash4.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_attack1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215065893_01M46BSPS5T1B7ZAKY47EZSA1N.attack1.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_rage": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791215067393_01M46BSR81P57HA91PR6JWGCT5.rage.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_attack2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791218498133_01M46F2EJNXZRAP7T1991N61QQ.attack2.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_combatIdle": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791220305306_01M46GSKCT3CE5VHSY13YY45Q6.combatIdle.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_death1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791220308366_01M46GSPCEC6KDAPWQ5HWP3D7C.death1.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_combatIdle1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791233734082_01M46XKDE2C18JHJQ01MA7E32C.combatIdle1.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_combatIdle2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791233735638_01M46XKEYPCJEPV2A3YZYRN39W.combatIdle2.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_combatIdle3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791233737041_01M46XKGAHF90NJ30QYVCGH6GY.combatIdle3.glb",
+    "type": "model_3d"
+  },
+  "hunt_combat_swordCharge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791233732720_01M46XKC3G5XTYHAG70G3EFNBM.swordCharge.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_37": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240697769_01M4747XX91MY9XRDH6JM9X66H.character-37.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_26": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240710757_01M4748AK54156KYQEN0WT8Z9Y.character-26.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_38": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240721583_01M4748N5FM4SVWCENJ1DKMM5B.character-38.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_40": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240737048_01M474948RN53M8EPMWJF4B5DE.character-40.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_43": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240746548_01M4749DHM5E4PFX13WMF204KY.character-43.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_50": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240752744_01M4749KK8J30NCX1X2GJ43X3K.character-50.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_52": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240803722_01M474B5CAW4047VXDX7HECBD3.character-52.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_16": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240813947_01M474BFBVSRFTNQ5A9WADC48X.character-16.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_18": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240815938_01M474BHA2438ZKV9JHSG6KDAC.character-18.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_21": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240818059_01M474BKCBG899Q5537R7M8P2A.character-21.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_22": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240820182_01M474BNEP5W4AK62VDYCFTCDG.character-22.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_25": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240822206_01M474BQDY6HJGS5AW4QBN8688.character-25.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_34": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240858366_01M474CTQYM6Z7V9XG135D4205.character-34.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_36": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240859863_01M474CW6Q85PS979FG3PEQADT.character-36.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_42": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240861279_01M474CXJZVR0XXVFEH1CREDHE.character-42.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_motion_male": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240862708_01M474CYZM4X8BMMAP9E4ECRE8.motions-male.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_motion_female": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240864561_01M474D0SD7HR0B0NWSR514DF5.motions-female.glb",
+    "type": "model_3d"
+  },
+  "hunt_roster_thumbnails": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791240866528_01M474D2Q0NXFXC4P6S3HA8HZT.thumbnails.webp",
+    "type": "image",
+    "aspect_ratio": [
+      960,
+      1280
+    ]
+  },
+  "vfx_rarity_flare": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791255366055_01M47J7JD7320AZMHG3XG9EFMD.vfx_rarity_flare.webp",
+    "type": "image",
+    "aspect_ratio": [
+      216,
+      256
+    ]
+  },
+  "vfx_rarity_runes": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791255367997_01M47J7M9X2K7VPQT069X06ZN9.vfx_rarity_runes.webp",
+    "type": "image",
+    "aspect_ratio": [
+      256,
+      256
+    ]
+  },
+  "vfx_rarity_rays": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791255370276_01M47J7PH4T6PPKCVQKBPTEVDF.vfx_rarity_rays.webp",
+    "type": "image",
+    "aspect_ratio": [
+      148,
+      256
+    ]
+  },
+  "vfx_rarity_aurora": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791255372214_01M47J7RDPD2AENAB30J7RC8M9.vfx_rarity_aurora.webp",
+    "type": "image",
+    "aspect_ratio": [
+      254,
+      256
+    ]
+  },
+  "forge_hammer_finish": {
+    "type": "audio",
+    "subtype": "effect",
+    "opus_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791802672649_01M4QW61G9AGTJZCEG0YVX276T.ogg",
+    "compression_suggestion": "original",
+    "animation": null,
+    "prompt": "A single satisfying fantasy blacksmith hammer striking a hot steel sword on an anvil: sharp metallic clank attack, deep weighty thump underneath, brief bright sparkling magical resonance that dies away naturally. Clean isolated game sound effect, no music, no voices, no background ambience, no repeated hits.",
+    "description": "Forge a Brainrot: one-shot crafting reveal hammer impact.",
+    "loop": false,
+    "aspect_ratio": null,
+    "duration_secs": 2,
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791802672649_01M4QW61G9AGTJZCEG0YVX276T.ogg"
+  },
+  "sky_world_01": {
+    "type": "image",
+    "prompt": "Create one wide 2:1 panoramic background texture for a polished stylized 3D Roblox-like superhero adventure game. Verdant Valley: luminous blue afternoon sky, sweeping soft white cloud banks, distant emerald mountain ridges and tiny floating grassy islands low on horizon. Painterly clean stylized shapes with cinematic color depth; not photorealistic. Image is sky and distant scenery ONLY, no playable ground, no characters, no UI, no lettering or logos. Keep detailed horizon silhouettes in bottom 25%, upper 75% open atmospheric sky. Panoramic composition, continuous color and cloud shapes at left and right edges for horizontal wrapping; no prominent object cut by edge. Strong beautiful readable cloud formations; restrained detail suitable for a 1024x512 mobile sky texture.",
+    "compression_suggestion": "original",
+    "animation": null,
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791596927348_01M4HQZ6BMXEEZVJWWH1X2YSJY.webp",
+    "subtype": "background",
+    "aspect_ratio": [
+      1024,
+      512
+    ],
+    "loop": null,
+    "duration_secs": null,
+    "description": "Create one wide 2:1 panoramic background texture for a polished stylized 3D Roblox-like superhero adventure game. Verdant Valley: luminous blue afternoon sky, sweeping soft white cloud banks, distant emerald mountain ridges and tiny floating grassy islands low on horizon. Painterly clean stylized shapes with cinematic color depth; not photorealistic. Image is sky and distant scenery ONLY, no playable ground, no characters, no UI, no lettering or logos. Keep detailed horizon silhouettes in bottom 25%, upper 75% open atmospheric sky. Panoramic composition, continuous color and cloud shapes at left and right edges for horizontal wrapping; no prominent object cut by edge. Strong beautiful readable cloud formations; restrained detail suitable for a 1024x512 mobile sky texture. Optimized 1024x512 WebP; mirrored horizontal wrapping.",
+    "opus_url": null
+  },
+  "forge_combat_vfx_atlas": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791905705443_01M4TYEBF314358BB9B4GFVFS3.webp",
+    "type": "image"
+  },
+  "forge_armor_thumbnails_v3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791920931364_01M4VCZ0H4HCQBNM626NGSFBZB.webp",
+    "type": "image"
+  },
+  "forge_ui_icons_v2": {
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "opus_url": null,
+    "loop": null,
+    "animation": null,
+    "subtype": "ui",
+    "aspect_ratio": [
+      512,
+      384
+    ],
+    "description": "Astrocade generated twelve service and currency icons. Reviewed crops, packed 128px cells, WebP 88, 71,200 bytes. Source request 01M4VJPJ1EWT23A8R4HYVDG9AR.",
+    "prompt": "A production game UI icon atlas: exactly 12 separate icons arranged as a perfectly regular 4 columns by 3 rows grid. Transparent background, no text, no labels, no interface panels, no borders around cells. Square equal cells with ample clear padding. Camera front three-quarter, bold polished Roblox simulator inventory artwork, toy-like faceted 3D, saturated jewel colors, crisp thick dark charcoal contour and narrow white highlight, dramatic readable silhouettes, high contrast at 48 pixels. Row 1 left to right: (1) crossed silver sword and cobalt blue steel chest armor, (2) fiery orange blacksmith hammer striking a dark steel anvil with 3 golden sparks, (3) brown leather adventurer backpack with rolled teal bedroll, (4) bright green double upward chevron above gold upgrade gear. Row 2: (1) friendly blocky adventurer head with orange bacon hairstyle, (2) blue violet glowing world portal ring showing a green island, (3) red and blue circular rebirth arrows circling a golden star, (4) gold cogwheel settings with blue hub. Row 3: (1) faceted purple cyan ore crystal cluster, (2) bright gold coin stack with star engraving, (3) orange gold muscular flexed fist Power, (4) cyan white winged running boot Speed. Icons must be completely separated, not touching adjacent cells. Do not include any written words or numbers.",
+    "type": "image",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1791927549664_01M4VK8ZQ0PWB3R56JRSQWCWC8.webp"
+  },
+  "forge_ceremony_audio": {
+    "subtype": "effect",
+    "description": "A polished fantasy Roblox blacksmith crafting UI sequence, no music or voice. Exactly four seconds: first 0.6 seconds several small crystalline ore clinks fall into a furnace; from 0.6 to 1.6 seconds a short warm fire whoosh rises; three satisfying heavy metallic anvil hammer hits at 1.8, 2.3, and 2.8 seconds with tiny sparks and short ringing; at 3.2 seconds a magical bright shimmer equipment reward chime, concise clean tail ending by 4 seconds. Strong punchy game sound, not harsh, no background ambience.",
+    "animation": null,
+    "type": "audio",
+    "aspect_ratio": null,
+    "duration_secs": 2.03,
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M4VK4VCT87C2GVH1CAHAGYS5_3cf91f8c-cd27-4f62-9844-d11f891c939d_32d2d46e-63b9-4547-a4c6-5fc03cabb7ce.mp3",
+    "compression_suggestion": "original",
+    "loop": false,
+    "prompt": "A polished fantasy Roblox blacksmith crafting UI sequence, no music or voice. Exactly four seconds: first 0.6 seconds several small crystalline ore clinks fall into a furnace; from 0.6 to 1.6 seconds a short warm fire whoosh rises; three satisfying heavy metallic anvil hammer hits at 1.8, 2.3, and 2.8 seconds with tiny sparks and short ringing; at 3.2 seconds a magical bright shimmer equipment reward chime, concise clean tail ending by 4 seconds. Strong punchy game sound, not harsh, no background ambience.",
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M4VK4VCT87C2GVH1CAHAGYS5_3cf91f8c-cd27-4f62-9844-d11f891c939d_32d2d46e-63b9-4547-a4c6-5fc03cabb7ce.ogg"
+  },
+  "forge_skill_icons_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792010075041_01M4Y1ZEX1FDR6W6JV5KDVSR82.webp",
+    "type": "image"
+  },
+  "forge_rune_flame_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792038620216_01M4YX6K1RNB0Z3DHJX30JYC9Z.webp",
+    "type": "image"
+  },
+  "forge_rune_frost_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792038621050_01M4YX6KVT3ZTMF4QYXXZ19EJ1.webp",
+    "type": "image"
+  },
+  "forge_rune_poison_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792038621895_01M4YX6MP7K2X55KYTJ3YDJX9M.webp",
+    "type": "image"
+  },
+  "forge_rune_thunder_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792038622758_01M4YX6NH6MG3TA7A31E4XXT2Q.webp",
+    "type": "image"
+  },
+  "forge_beast_cobalt": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298202515_01M56MRDCKGM9D7PVRDB5EPGG9.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_armor": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298225439_01M56MS3S0B63YK1HE4M5GE0X9.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_bedrock": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298247394_01M56MSS72K8GHB08E6YQQA68C.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_beetle": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298267325_01M56MTCNX1GEJSCZBQ86MMTE1.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_boar": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298282508_01M56MTVGCRSFPMQTKC7395Z03.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_eye": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298243650_01M56MSNJ2940E8JB94NP368TW.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_flower": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298232786_01M56MSAYJ9EZNAGSWMB41GM43.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_frostwing": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298278792_01M56MTQW8WHP9XQV5W2M68K8H.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_imp": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298239973_01M56MSHZ5WDHJ3ZW5Y9CPKN9P.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_lizard": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298255472_01M56MT13G42A0X7D7WEQJC9EB.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_magma": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298206223_01M56MRH0FABXY7NXBNB7B5JPH.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_mushroom": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298229138_01M56MS7CJYXGDRYBNBSPMFWFT.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_queen": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298271208_01M56MTGF8738CT298JDF8DKZB.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_ray": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298296997_01M56MV9N5MD6H24FNAYSPEATD.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_roller": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298289737_01M56MV2J9B3XEJBSEM0BZ9ZVH.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_rootking": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298274869_01M56MTM1N5ZE09NCDSJEPG7PQ.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_sand": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298209805_01M56MRMGDZFW4CKP2NM9D77TX.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_scorpion": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298263071_01M56MT8GZVNX2N4299ZCERF8W.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_skeleton": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298221775_01M56MS06F1YJFXMDEYSJH7GSX.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_spider": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298259218_01M56MT4RJCSDPPKJYQJ1819X8.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_stag": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298217913_01M56MRWDSWHMWG1301RJGCH0D.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_sunforge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298251173_01M56MSWX5ASQB2YCA69WHEAA1.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_treant": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298236353_01M56MSEE1ZYY9CAAYJYCX947V.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_wolf": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298213455_01M56MRR2FVVEGWZ4H2MCPHB32.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_wraith": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298293427_01M56MV65KFSKJEGFC3M4D272M.glb",
+    "type": "model_3d"
+  },
+  "forge_beast_wyrm": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298286111_01M56MTZ0Z0H0YFMXHPCGFW3ZM.glb",
+    "type": "model_3d"
+  },
+  "hunt_shared_sword_run": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792108776584_01M5103K48WKHGW9W63T1QA8JQ.glb",
+    "type": "model_3d"
+  },
+  "forge_rebirth_cycle_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792181552633_01M535GHFSVPVBJM94201YXHJ5.webp",
+    "type": "image",
+    "description": "Codex imagegen red-blue Rebirth cycle, transparent 256px lossless WebP",
+    "aspect_ratio": [
+      1,
+      1
+    ]
+  },
+  "forge_owner_keeper_v2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792190194593_01M53DR8X1XW6X7VZGATA4HKER.glb",
+    "type": "model_3d",
+    "description": "Town shopkeeper: Roblox-Noob (CC BY 4.0) split into jointed parts in Blender; recoloured per shop at runtime. See assets/ShopOwners/CREDITS.md."
+  },
+  "forge_ore_thumbnails_v3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792191683175_01M53F5PK7YWCRCB8WZFNJC68Y.webp",
+    "type": "image",
+    "description": "48 cel-shaded Forge ore icons, transparent 8x6 atlas rendered from the runtime ore models",
+    "aspect_ratio": [
+      4,
+      3
+    ]
+  },
+  "forge_beast_goblin": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298300751_01M56MVDAFEXEBY67M4RZ1ZKYZ.glb",
+    "type": "model_3d"
+  },
+  "forge_tab_helmet_v2": {
+    "animation": null,
+    "aspect_ratio": [
+      504,
+      758
+    ],
+    "compression_suggestion": "original",
+    "description": "forge_tab_helmet_v2",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "forge_tab_helmet_v2",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792453825870_01M5B95NAEZKGP7MMCS7Y2CQBT.webp"
+  },
+  "forge_tab_armor_v2": {
+    "animation": null,
+    "aspect_ratio": [
+      804,
+      624
+    ],
+    "compression_suggestion": "original",
+    "description": "forge_tab_armor_v2",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "forge_tab_armor_v2",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792453824957_01M5B95MDXZHNH8WVWFCK0VTPT.webp"
+  },
+  "forge_tab_material_v2": {
+    "animation": null,
+    "aspect_ratio": [
+      537,
+      633
+    ],
+    "compression_suggestion": "original",
+    "description": "forge_tab_material_v2",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "forge_tab_material_v2",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792453826878_01M5B95P9Y0R2W67A5Y6H44KCG.webp"
+  },
+  "forge_item_protection_scroll_v2": {
+    "animation": null,
+    "aspect_ratio": [
+      648,
+      654
+    ],
+    "compression_suggestion": "original",
+    "description": "forge_item_protection_scroll_v2",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "forge_item_protection_scroll_v2",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792453823059_01M5B95JJKVQ5BMZ2M0H7WN48B.webp"
+  },
+  "forge_item_tower_ticket_v2": {
+    "animation": null,
+    "aspect_ratio": [
+      639,
+      682
+    ],
+    "compression_suggestion": "original",
+    "description": "forge_item_tower_ticket_v2",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "forge_item_tower_ticket_v2",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792453824033_01M5B95KH1R1YP1FB7NVQ4XGS5.webp"
+  },
+  "forge_armor_kit_v3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792298304455_01M56MVGY7ND5NYVJVZ18WJ3JS.glb",
+    "type": "model_3d"
+  },
+  "forge_monster_stone_v1": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Stone and metal creature attack voice for Forge Your Legend.",
+    "duration_secs": 2.29,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KC7FVDJJPKM1TXD23T3K3_da3816eb-eb46-4b9c-bba1-7605bf6567c3_9b757393-0be4-44a3-bc07-ef3942df5a52.ogg",
+    "prompt": "One short stylized fantasy stone golem attack vocal, low gravelly rumble growing to a punchy rocky grunt and small stone crack, then quick decay. Clean isolated mono game sound, no music, no ambience, no speech, no extra repeated events. Powerful but friendly cartoon action, not horror.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KC7FVDJJPKM1TXD23T3K3_da3816eb-eb46-4b9c-bba1-7605bf6567c3_9b757393-0be4-44a3-bc07-ef3942df5a52.mp3"
+  },
+  "forge_monster_beast_v1": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Organic beast attack vocal.",
+    "duration_secs": 1.71,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KCM300K9QRJVXDTFV8WV6_da9dfd44-931b-438d-be7e-8f27c294c834_1107a543-6d32-4686-a036-b24987d59ea2.ogg",
+    "prompt": "Single short attack snarl from a stylized fantasy wolf boar beast, rough throaty growl rising into one forceful bark grunt then decays. Isolated clean game sound, no words, no music, no background. Cartoon adventure punch, not terrifying.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KCM300K9QRJVXDTFV8WV6_da9dfd44-931b-438d-be7e-8f27c294c834_1107a543-6d32-4686-a036-b24987d59ea2.mp3"
+  },
+  "forge_monster_spectral_v1": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Spirit and undead attack voice.",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KCN0DXQKT4J2V6FRHZ8G7_62afd3a0-ad9b-47b3-b09d-eaad61179aa7_236a952a-6aef-4f31-9700-c340fd2db49c.ogg",
+    "prompt": "One isolated short spectral monster attack hiss, airy haunted breath with crystalline magical rasp, swift rise and soft resonant tail. Stylized fantasy adventure, no music, no words, no ambience, no repeat.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KCN0DXQKT4J2V6FRHZ8G7_62afd3a0-ad9b-47b3-b09d-eaad61179aa7_236a952a-6aef-4f31-9700-c340fd2db49c.mp3"
+  },
+  "forge_monster_chitin_v1": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Arthropod and plant creature attack voice.",
+    "duration_secs": 1.3,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KF31DQV59G3NY256P86RV_17399ad2-ed7d-46f3-ace9-4cf4bd1c282a_810c816e-e779-48fd-9635-a8ef01f01e53.ogg",
+    "prompt": "Single isolated short crystalline insect creature attack chirr, rapid dry mandible clicks leading into a raspy sharp chitter with a subtle glass chime, quick decay. Playful fantasy action game, no music, no ambience, no words.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KF31DQV59G3NY256P86RV_17399ad2-ed7d-46f3-ace9-4cf4bd1c282a_810c816e-e779-48fd-9635-a8ef01f01e53.mp3"
+  },
+  "forge_monster_boss_v1": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Boss signature attack roar.",
+    "duration_secs": 1.95,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KF3V39FCDY2YPQ4D21Z8Y_9ec9c581-c934-475e-8367-6028ee4ad778_46ee5a22-00d1-45cc-bf6f-2ee9241edacb.ogg",
+    "prompt": "One powerful short fantasy titan attack roar: deep layered stone rumble and organic dragon growl with bright metallic furnace resonance, strong attack onset, trailing breath fading cleanly. Isolated arcade fantasy game effect, no music, no speech, no ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M56KF3V39FCDY2YPQ4D21Z8Y_9ec9c581-c934-475e-8367-6028ee4ad778_46ee5a22-00d1-45cc-bf6f-2ee9241edacb.mp3"
+  },
+  "forge_bgm_lofi_town_v2": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "A modern cozy instrumental lo-fi funk game loop, 92 BPM, relaxed confident head-nod groove. Warm Rhodes electric piano playing jazzy major 7th and 9th chords, clean muted funky guitar chops, rounded melodic electric bass with tasteful syncopation, dry soft hip-hop kick and snare, lightly swung crisp hi-hats, subtle tape warmth. Stylish sunny workshop hangout, playful and welcoming, catchy restrained melody, spacious clean contemporary mix for phone speakers. Steady understated energy throughout, seamless 30 second loop. No vocals, no orchestral or medieval instruments, no epic fantasy, no tension or ominous pads, no dramatic intro or build, no drops, no loud vinyl hiss.",
+    "duration_secs": 30,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M576R2BQ727HRTJS46KW6YN8_93247cb2-cb02-4296-80b0-dfc792d498d2_3cb3dba8-feba-449f-a3a8-4307f9eb5c56.ogg",
+    "prompt": "A modern cozy instrumental lo-fi funk game loop, 92 BPM, relaxed confident head-nod groove. Warm Rhodes electric piano playing jazzy major 7th and 9th chords, clean muted funky guitar chops, rounded melodic electric bass with tasteful syncopation, dry soft hip-hop kick and snare, lightly swung crisp hi-hats, subtle tape warmth. Stylish sunny workshop hangout, playful and welcoming, catchy restrained melody, spacious clean contemporary mix for phone speakers. Steady understated energy throughout, seamless 30 second loop. No vocals, no orchestral or medieval instruments, no epic fantasy, no tension or ominous pads, no dramatic intro or build, no drops, no loud vinyl hiss.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M576R2BQ727HRTJS46KW6YN8_93247cb2-cb02-4296-80b0-dfc792d498d2_3cb3dba8-feba-449f-a3a8-4307f9eb5c56.mp3"
+  },
+  "forge_bgm_lofi_battle_v2": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "A modern chill funky lo-fi instrumental loop for cheerful casual game exploration and light combat, 100 BPM. Bouncy warm electric bass riff, pocket hip-hop drum groove with soft punchy kick and snappy laid-back snare, swung hi-hats, short clean wah guitar chords, mellow Rhodes jazz chords, tiny playful synth-pluck hook. More rhythmic than a cozy town track but still relaxed and feel-good, cool smooth modern production, airy uncluttered mix with space for game sound effects. Consistent groove, seamless 30 second loop. No vocals, no aggressive percussion, no epic battle music, no orchestral strings or brass, no suspense, no danger, no dramatic buildup, no EDM drop, no harsh distortion.",
+    "duration_secs": 30,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M576R376GAXRFFZQ8Q1KTPPK_d0d2272a-cda4-475d-bfea-dd2053bf295a_d43d4aa0-2c86-4575-93f3-44b789d0c948.ogg",
+    "prompt": "A modern chill funky lo-fi instrumental loop for cheerful casual game exploration and light combat, 100 BPM. Bouncy warm electric bass riff, pocket hip-hop drum groove with soft punchy kick and snappy laid-back snare, swung hi-hats, short clean wah guitar chords, mellow Rhodes jazz chords, tiny playful synth-pluck hook. More rhythmic than a cozy town track but still relaxed and feel-good, cool smooth modern production, airy uncluttered mix with space for game sound effects. Consistent groove, seamless 30 second loop. No vocals, no aggressive percussion, no epic battle music, no orchestral strings or brass, no suspense, no danger, no dramatic buildup, no EDM drop, no harsh distortion.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M576R376GAXRFFZQ8Q1KTPPK_d0d2272a-cda4-475d-bfea-dd2053bf295a_d43d4aa0-2c86-4575-93f3-44b789d0c948.mp3"
+  },
+  "forge_spin_ratchet_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792317913683_01M577HYJK8BC4R9MYVJ9QE5AF.mp3",
+    "type": "audio"
+  },
+  "forge_rewards_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792369461599_01M58RQ2AZC6N610BJERJY5CQX.webp",
+    "type": "image"
+  },
+  "forge_final_knight_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395248251_01M59HA0KV9F6MXST6WJBDMGQT.glb",
+    "type": "model_3d"
+  },
+  "forge_final_void_reaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395250087_01M59HA2D7PSYB017NX2SYMVA7.glb",
+    "type": "model_3d"
+  },
+  "forge_final_wooden_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395249153_01M59HA1G1PC4VEEDJTEAXJ9VM.glb",
+    "type": "model_3d"
+  },
+  "forge_final_stone_cutter": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395256390_01M59HA8J6WX7S0Y38K30Z9AKS.glb",
+    "type": "model_3d"
+  },
+  "forge_final_venom_katana": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395255386_01M59HA7JTX6EG6484WKMB7F9X.glb",
+    "type": "model_3d"
+  },
+  "forge_final_serpent_king": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395257406_01M59HA9HYCE7GC6YR0S3510H3.glb",
+    "type": "model_3d"
+  },
+  "forge_final_astral_testament": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395264683_01M59HAGNBQKE48YGCWZKTSASG.glb",
+    "type": "model_3d"
+  },
+  "forge_final_thunder_needle": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395263717_01M59HAFQ56AKFSS8WXTNW11YE.glb",
+    "type": "model_3d"
+  },
+  "forge_final_astral_monarch": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395262710_01M59HAEQP2TW80AAX09GG1GG6.glb",
+    "type": "model_3d"
+  },
+  "forge_final_ragnarok": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395272744_01M59HARH83CYD6GJ1QWYMDSVE.glb",
+    "type": "model_3d"
+  },
+  "forge_final_absolute_zero": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395271824_01M59HAQMG2BNJEKTWJSC1VG70.glb",
+    "type": "model_3d"
+  },
+  "forge_final_heavens_judgment": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395270765_01M59HAPKD6Y8XJ3BE75XY6BZE.glb",
+    "type": "model_3d"
+  },
+  "forge_final_tempest_eternal": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395278849_01M59HAYG1MTMSPH9NWM3ZDXM2.glb",
+    "type": "model_3d"
+  },
+  "forge_final_aether_rapier": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395277959_01M59HAXM778MWN7BT9N7SWDH3.glb",
+    "type": "model_3d"
+  },
+  "forge_final_oathkeeper": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395279702_01M59HAZAPJMGD83MC6BFQE0EP.glb",
+    "type": "model_3d"
+  },
+  "forge_final_aether_sunder": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395285740_01M59HB57CFF066R7FYXTJ6DRK.glb",
+    "type": "model_3d"
+  },
+  "forge_final_moon_reaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395284903_01M59HB4D7PH2ZSDSH4HRZACZ1.glb",
+    "type": "model_3d"
+  },
+  "forge_final_null_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395286585_01M59HB61SKQA6E17J109AC8PV.glb",
+    "type": "model_3d"
+  },
+  "forge_final_blood_covenant": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395293006_01M59HBCAEEQN3YBCR5EADAY1K.glb",
+    "type": "model_3d"
+  },
+  "forge_final_nightfall": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395292107_01M59HBBEBMHYPXEEQYTQWWKK1.glb",
+    "type": "model_3d"
+  },
+  "forge_final_jade_emperor": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395294082_01M59HBDC2VSDHKNW5D40RT4GK.glb",
+    "type": "model_3d"
+  },
+  "forge_final_relic_fang": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395300334_01M59HBKFE4EFDDHABJHJXGSBC.glb",
+    "type": "model_3d"
+  },
+  "forge_final_titan_edict": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395299426_01M59HBJK21E5293D7ZQC8HA47.glb",
+    "type": "model_3d"
+  },
+  "forge_final_genesis": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395301225_01M59HBMB96MV77Q7H3Y8M4BF3.glb",
+    "type": "model_3d"
+  },
+  "forge_final_celestial_splitter": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395340997_01M59HCV650RQB9KG6FSMQ2WAR.glb",
+    "type": "model_3d"
+  },
+  "forge_final_gale_rapier": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395339985_01M59HCT6H37DGH0KARDY1NTSX.glb",
+    "type": "model_3d"
+  },
+  "forge_final_moss_guard": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395338941_01M59HCS5XSDV9HXJJ1BX38C9Q.glb",
+    "type": "model_3d"
+  },
+  "forge_final_glacial_requiem": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395348342_01M59HD2BPJSGHZVTG9C08Y63X.glb",
+    "type": "model_3d"
+  },
+  "forge_final_rift_runner": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395346442_01M59HD0GATDE5PYEA1KMVM2HJ.glb",
+    "type": "model_3d"
+  },
+  "forge_final_ancient_oath": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395347376_01M59HD1DGHFA5QQYBX8ZPM5PB.glb",
+    "type": "model_3d"
+  },
+  "forge_final_sky_serpent": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395355637_01M59HD9FNAYSYXPJE15WJAADV.glb",
+    "type": "model_3d"
+  },
+  "forge_final_crownbreaker": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395353839_01M59HD7QFVHXNEF02JRNM5179.glb",
+    "type": "model_3d"
+  },
+  "forge_final_apex_sovereign": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395354780_01M59HD8MWVSVD3CVGG50F35V2.glb",
+    "type": "model_3d"
+  },
+  "forge_final_boreal_sovereign": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395360858_01M59HDEJTCS1DGZJ45DWQHHP3.glb",
+    "type": "model_3d"
+  },
+  "forge_final_viridian_comet": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395361751_01M59HDFEQ9XSTAE4450GYSNBS.glb",
+    "type": "model_3d"
+  },
+  "forge_final_void_lotus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395362642_01M59HDGAJPTHV80TRMKG8X40Z.glb",
+    "type": "model_3d"
+  },
+  "forge_final_event_horizon": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395369705_01M59HDQ790K34B832YMAKCQEJ.glb",
+    "type": "model_3d"
+  },
+  "forge_final_astral_ruin": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395367811_01M59HDNC3917FDDEF6X7WR8D1.glb",
+    "type": "model_3d"
+  },
+  "forge_final_chrono_cleaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395368771_01M59HDPA3AHD7R6JK4F814TFD.glb",
+    "type": "model_3d"
+  },
+  "forge_final_amethyst_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395377261_01M59HDYKDC8N7A3GBJAKCJ9KA.glb",
+    "type": "model_3d"
+  },
+  "forge_final_steel_cleaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395376348_01M59HDXPWFY31Z18G1EFNAWY1.glb",
+    "type": "model_3d"
+  },
+  "forge_final_glacier_fang": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395375309_01M59HDWPDT62JNRT56P921M88.glb",
+    "type": "model_3d"
+  },
+  "forge_final_dark_blade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395384666_01M59HE5TTE25TH5KZ6KBZTVWR.glb",
+    "type": "model_3d"
+  },
+  "forge_final_infernal_crown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395382842_01M59HE41TBXS4X2BKJ145PDGX.glb",
+    "type": "model_3d"
+  },
+  "forge_final_prism_reaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395383766_01M59HE4YQ8DS2PGHAQM20WGC9.glb",
+    "type": "model_3d"
+  },
+  "forge_final_dawnbringer": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395392114_01M59HED3JYZAKTX4EG4RZDHQ0.glb",
+    "type": "model_3d"
+  },
+  "forge_final_storm_herald": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395391223_01M59HEC7QCR0YX0ASY3KJNER6.glb",
+    "type": "model_3d"
+  },
+  "forge_final_chronicle_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395390246_01M59HEB969WQ8J2NME4F9BFX0.glb",
+    "type": "model_3d"
+  },
+  "forge_final_dragon_sovereign": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395420251_01M59HF8JV0PG5AAY0NABRCQTW.glb",
+    "type": "model_3d"
+  },
+  "forge_final_omega": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395419280_01M59HF7MGGYADDA6MNGTR6PYZ.glb",
+    "type": "model_3d"
+  },
+  "forge_final_brainrot_excalibur": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395421151_01M59HF9EZDJFMWYRFNVD595V8.glb",
+    "type": "model_3d"
+  },
+  "forge_final_solar_tempest": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395427153_01M59HFFAH756VQJ8EJW3GP9WB.glb",
+    "type": "model_3d"
+  },
+  "forge_final_jade_crescent": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395426128_01M59HFEAG7V8RSJWG6C55BDR0.glb",
+    "type": "model_3d"
+  },
+  "forge_final_frostbrand": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395428068_01M59HFG74W13NR8V1WWMPWQ0N.glb",
+    "type": "model_3d"
+  },
+  "forge_final_nebula_fang": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395434987_01M59HFPZBN78JWRA7WB98PXTX.glb",
+    "type": "model_3d"
+  },
+  "forge_final_iron_fang": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395434122_01M59HFP4APPJDB5P4RX3SP44J.glb",
+    "type": "model_3d"
+  },
+  "forge_final_frostfire_reaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395433172_01M59HFN6MXFQ1E4501ZYGMEXQ.glb",
+    "type": "model_3d"
+  },
+  "forge_final_infinity_brand": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395440925_01M59HFWRX13DVGCMD6WJMJJGA.glb",
+    "type": "model_3d"
+  },
+  "forge_final_thunder_executioner": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395441849_01M59HFXNS9MDAGP8DKPP5MY9D.glb",
+    "type": "model_3d"
+  },
+  "forge_final_copper_runner": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395440043_01M59HFVXBYTC7YSA0Z59WTRMK.glb",
+    "type": "model_3d"
+  },
+  "forge_final_storm_saber": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395447781_01M59HG3F5SYQ537S1CVY89152.glb",
+    "type": "model_3d"
+  },
+  "forge_final_tide_runner": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395446901_01M59HG2KNYG8DHP0FQ22GHKEP.glb",
+    "type": "model_3d"
+  },
+  "forge_final_phoenix_wing": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395448632_01M59HG49RQQ0F4D6TC6Z974TY.glb",
+    "type": "model_3d"
+  },
+  "forge_final_serpent_cleaver": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395455383_01M59HGAWQ8BCBW8MV72QPN5E0.glb",
+    "type": "model_3d"
+  },
+  "forge_final_sunflare_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395453706_01M59HG98AKF3RJKT3DK6N204E.glb",
+    "type": "model_3d"
+  },
+  "forge_final_cinder_fang": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395454512_01M59HGA1GBDAT9DWN736KHP3P.glb",
+    "type": "model_3d"
+  },
+  "forge_final_eclipse_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395460988_01M59HGGBWBKX9S8V1FZ119YTF.glb",
+    "type": "model_3d"
+  },
+  "forge_final_sunbreaker": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395462990_01M59HGJAEA92ERFX0N1HZZ433.glb",
+    "type": "model_3d"
+  },
+  "forge_final_world_eater": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395461961_01M59HGHA914WSFD83B8M1X7EW.glb",
+    "type": "model_3d"
+  },
+  "forge_final_moonlit_verdict": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395469190_01M59HGRC6RABA4S3E4V3TWGC2.glb",
+    "type": "model_3d"
+  },
+  "forge_final_ember_blade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395470695_01M59HGSV7MK86ZHKA7RY9Y702.glb",
+    "type": "model_3d"
+  },
+  "forge_final_toxic_eclipse": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395468065_01M59HGQ91V1GPDNHT0H7TK33Y.glb",
+    "type": "model_3d"
+  },
+  "forge_final_voltaic_halo": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395493199_01M59HHFTFA01ATXMB6CMSCEYH.glb",
+    "type": "model_3d"
+  },
+  "forge_final_ascendant_edge": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395495028_01M59HHHKME6HYBMTF76VWVZMZ.glb",
+    "type": "model_3d"
+  },
+  "forge_final_nightfall_saber": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792395494146_01M59HHGR2YCEFDVD454VBX7HD.glb",
+    "type": "model_3d"
+  },
+  "forge_equipment_cards_v11": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792530631873_01M5DJDK617BDVR7N6H2N4ZPKH.webp",
+    "type": "image"
+  },
+  "forge_skill_sfx_wave": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Wind blade sword slash",
+    "duration_secs": 1.3,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5DTEMJXRMQK5F95689Q5_8dd3365e-4faa-4935-ae65-b49b23ce483a_fc7eab0d-a283-4861-b1ec-9824e14f9b1e.ogg",
+    "prompt": "Skill cue: Wind blade sword slash",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5DTEMJXRMQK5F95689Q5_8dd3365e-4faa-4935-ae65-b49b23ce483a_fc7eab0d-a283-4861-b1ec-9824e14f9b1e.mp3"
+  },
+  "forge_skill_sfx_returnBlade": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Void boomerang blade spin",
+    "duration_secs": 1.02,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5F130XF0EZDV07RRJA7B_963b8d42-aaca-4830-bcef-411c470bbfb8_4f086b15-bfb9-40a2-b628-2518a59fd9ff.ogg",
+    "prompt": "Skill cue: Void boomerang blade spin",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5F130XF0EZDV07RRJA7B_963b8d42-aaca-4830-bcef-411c470bbfb8_4f086b15-bfb9-40a2-b628-2518a59fd9ff.mp3"
+  },
+  "forge_skill_sfx_dashStrike": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Lightning flash dash",
+    "duration_secs": 1.32,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5GF7104YNX0HJ4HKGWNR_699d787a-0a34-430d-b60f-5f5bd8532c99_473e3eea-ebd2-47f0-99b2-8754bfe490dc.ogg",
+    "prompt": "Skill cue: Lightning flash dash",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5GF7104YNX0HJ4HKGWNR_699d787a-0a34-430d-b60f-5f5bd8532c99_473e3eea-ebd2-47f0-99b2-8754bfe490dc.mp3"
+  },
+  "forge_skill_sfx_recoilStep": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Backflip moon crescent",
+    "duration_secs": 1.61,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5J07WXWJNVZYG0AZJERK_81eaab79-083b-4edb-9289-17eb1508cdc9_6b66fb5d-011f-4c82-9504-a7c33ca0e276.ogg",
+    "prompt": "Skill cue: Backflip moon crescent",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5J07WXWJNVZYG0AZJERK_81eaab79-083b-4edb-9289-17eb1508cdc9_6b66fb5d-011f-4c82-9504-a7c33ca0e276.mp3"
+  },
+  "forge_skill_sfx_lance": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Jade piercing thrusts",
+    "duration_secs": 1.27,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5KPZ66XXPTKS1M00KC9H_191682dd-445b-40bf-90f3-f5e46e35ef39_a10bd343-6357-4266-8862-a862889d70bd.ogg",
+    "prompt": "Skill cue: Jade piercing thrusts",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5KPZ66XXPTKS1M00KC9H_191682dd-445b-40bf-90f3-f5e46e35ef39_a10bd343-6357-4266-8862-a862889d70bd.mp3"
+  },
+  "forge_skill_sfx_fan": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Prism triple wave",
+    "duration_secs": 1.25,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5MXBAR253DRP57PRCXAN_1ca31f4f-b408-4739-8b00-b450c88edbeb_e8130482-2cfb-40b2-8c00-ca83a0ad9499.ogg",
+    "prompt": "Skill cue: Prism triple wave",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5MXBAR253DRP57PRCXAN_1ca31f4f-b408-4739-8b00-b450c88edbeb_e8130482-2cfb-40b2-8c00-ca83a0ad9499.mp3"
+  },
+  "forge_skill_sfx_crossRift": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Cross rift tear",
+    "duration_secs": 1.38,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5RGX5D63X0ZTK1WBTAQ2_48936b06-7468-496a-bc85-dd7e1f3f8f83_d29ba571-4459-4a3c-93e7-d947e879c77b.ogg",
+    "prompt": "Skill cue: Cross rift tear",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5RGX5D63X0ZTK1WBTAQ2_48936b06-7468-496a-bc85-dd7e1f3f8f83_d29ba571-4459-4a3c-93e7-d947e879c77b.mp3"
+  },
+  "forge_skill_sfx_timeEcho": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Time echo slashes",
+    "duration_secs": 1.61,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5T7WPWZJ8P5DT3V2B4YW_bd022de0-ffdc-40f6-8119-dab5ffab3484_8b21f443-33f0-40cd-a2aa-b0ee78e125c3.ogg",
+    "prompt": "Skill cue: Time echo slashes",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5T7WPWZJ8P5DT3V2B4YW_bd022de0-ffdc-40f6-8119-dab5ffab3484_8b21f443-33f0-40cd-a2aa-b0ee78e125c3.mp3"
+  },
+  "forge_skill_sfx_venomField": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Venom pool splash",
+    "duration_secs": 1.12,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5VDBPE5AQ0P5FERA162C_3a75ef32-ae06-424f-add1-f24bcf36f818_4b31cbd4-7b9f-4d57-a926-e14cc14443ae.ogg",
+    "prompt": "Skill cue: Venom pool splash",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5VDBPE5AQ0P5FERA162C_3a75ef32-ae06-424f-add1-f24bcf36f818_4b31cbd4-7b9f-4d57-a926-e14cc14443ae.mp3"
+  },
+  "forge_skill_sfx_whirlwind": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Whirlwind spin",
+    "duration_secs": 2.07,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5X2RB1SQW250J7RRAPRZ_25ab05f0-03aa-46ca-bdf4-2b78904e69d9_59d29e62-a0d8-4d2f-9b1e-730b663b4cec.ogg",
+    "prompt": "Skill cue: Whirlwind spin",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5X2RB1SQW250J7RRAPRZ_25ab05f0-03aa-46ca-bdf4-2b78904e69d9_59d29e62-a0d8-4d2f-9b1e-730b663b4cec.mp3"
+  },
+  "forge_skill_sfx_bladeOrbit": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Holy orbiting swords",
+    "duration_secs": 2.48,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5YT60G77V0T8MZYW3MBK_be5c9264-213a-45e2-a16e-5a36f531fa93_01cec177-c38e-4daa-a0ab-de805842f722.ogg",
+    "prompt": "Skill cue: Holy orbiting swords",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N5YT60G77V0T8MZYW3MBK_be5c9264-213a-45e2-a16e-5a36f531fa93_01cec177-c38e-4daa-a0ab-de805842f722.mp3"
+  },
+  "forge_skill_sfx_heavy": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Leaping fire smash",
+    "duration_secs": 1.28,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N60E0TET4G86VK7MWD7RQ_e0a08ca1-41ae-479b-8585-595fafe12d39_d1d6e98b-8fab-41af-ac9d-7a70ab460e88.ogg",
+    "prompt": "Skill cue: Leaping fire smash",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N60E0TET4G86VK7MWD7RQ_e0a08ca1-41ae-479b-8585-595fafe12d39_d1d6e98b-8fab-41af-ac9d-7a70ab460e88.mp3"
+  },
+  "forge_skill_sfx_frostNova": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Frost nova burst",
+    "duration_secs": 1.76,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N63X5SMJYTTS342ZD8JJX_ca7d05f9-d38e-461b-9dd1-e6c36f8bc275_5df905f0-c25d-4244-be51-fa45780d902f.ogg",
+    "prompt": "Skill cue: Frost nova burst",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N63X5SMJYTTS342ZD8JJX_ca7d05f9-d38e-461b-9dd1-e6c36f8bc275_5df905f0-c25d-4244-be51-fa45780d902f.mp3"
+  },
+  "forge_skill_sfx_delayedSigil": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Holy sigil detonation",
+    "duration_secs": 1.78,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N65G7HJNFXNPGDVBXSTRD_8c2d54ef-a5f4-4dd5-8cc7-07b0dc55b3f3_fb81eb48-60c4-432a-b9d1-c51ccc05fdfd.ogg",
+    "prompt": "Skill cue: Holy sigil detonation",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N65G7HJNFXNPGDVBXSTRD_8c2d54ef-a5f4-4dd5-8cc7-07b0dc55b3f3_fb81eb48-60c4-432a-b9d1-c51ccc05fdfd.mp3"
+  },
+  "forge_skill_sfx_flameVortex": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Fire tornado",
+    "duration_secs": 2.05,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N66QJ9YK0X7ZGERSMBVX5_2f3cb47a-1620-42d0-baf2-367fa07b94cc_3a2f8b98-0446-448a-a4d7-1e00e4dad5f3.ogg",
+    "prompt": "Skill cue: Fire tornado",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N66QJ9YK0X7ZGERSMBVX5_2f3cb47a-1620-42d0-baf2-367fa07b94cc_3a2f8b98-0446-448a-a4d7-1e00e4dad5f3.mp3"
+  },
+  "forge_skill_sfx_stormChain": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Chain lightning",
+    "duration_secs": 1.58,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N67ZSDWNWM6ZXT15YN2M2_27edad1f-d4c6-45f6-bab4-2b2769dba442_cdd6ffcd-363f-40f0-914e-917663b78f5a.ogg",
+    "prompt": "Skill cue: Chain lightning",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N67ZSDWNWM6ZXT15YN2M2_27edad1f-d4c6-45f6-bab4-2b2769dba442_cdd6ffcd-363f-40f0-914e-917663b78f5a.mp3"
+  },
+  "forge_skill_sfx_rageCombo": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Berserker combo",
+    "duration_secs": 1.31,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N69GF0XF8WMV69S4DPJB1_36f58d94-636e-472f-96d2-f87f97f2a7dc_455c7d3f-623b-45a8-9451-c1c8d21cde33.ogg",
+    "prompt": "Skill cue: Berserker combo",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N69GF0XF8WMV69S4DPJB1_36f58d94-636e-472f-96d2-f87f97f2a7dc_455c7d3f-623b-45a8-9451-c1c8d21cde33.mp3"
+  },
+  "forge_skill_sfx_swordRain": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Sword rain",
+    "duration_secs": 2.48,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6AY7P5VY686ECWR68CHB_46b8fc20-9f59-4f58-bd07-65840710ca0b_1f18d810-f3df-466c-8a6a-975cf2e11b22.ogg",
+    "prompt": "Skill cue: Sword rain",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6AY7P5VY686ECWR68CHB_46b8fc20-9f59-4f58-bd07-65840710ca0b_1f18d810-f3df-466c-8a6a-975cf2e11b22.mp3"
+  },
+  "forge_skill_sfx_starfall": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Starfall",
+    "duration_secs": 1.55,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6ENFCA96WMADWE9G7ZPK_f86e57e9-c278-40e5-a2fd-0202965b784d_84bf3f27-12f9-4ae8-86fb-7a3bae243316.ogg",
+    "prompt": "Skill cue: Starfall",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6ENFCA96WMADWE9G7ZPK_f86e57e9-c278-40e5-a2fd-0202965b784d_84bf3f27-12f9-4ae8-86fb-7a3bae243316.mp3"
+  },
+  "forge_skill_sfx_abyssCleave": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Abyss cleave slam",
+    "duration_secs": 1.56,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6G2ENWWD7CK91RH8S283_5a89f946-eccc-455f-9808-52acf2acf14c_3fb82b97-3b4e-4494-ad73-f0e8aba76106.ogg",
+    "prompt": "Skill cue: Abyss cleave slam",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6G2ENWWD7CK91RH8S283_5a89f946-eccc-455f-9808-52acf2acf14c_3fb82b97-3b4e-4494-ad73-f0e8aba76106.mp3"
+  },
+  "forge_skill_sfx_flameDash": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Blazing dash",
+    "duration_secs": 1.53,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6HEV7XJVTYSDW9E59XRX_282e3862-59a0-4d34-9ade-af19db82e472_4e3bc50b-c877-4ab9-b58b-e0af7fe48899.ogg",
+    "prompt": "Skill cue: Blazing dash",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6HEV7XJVTYSDW9E59XRX_282e3862-59a0-4d34-9ade-af19db82e472_4e3bc50b-c877-4ab9-b58b-e0af7fe48899.mp3"
+  },
+  "forge_skill_sfx_judgment": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Skill cue: Divine judgment pillar",
+    "duration_secs": 2.09,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6JNF4RCMVP87RZ961A8Q_aff8d297-9168-435f-9f60-9d017b3538b5_f32c6533-f810-4256-bdc5-cff8b1d7dc36.ogg",
+    "prompt": "Skill cue: Divine judgment pillar",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M59N6JNF4RCMVP87RZ961A8Q_aff8d297-9168-435f-9f60-9d017b3538b5_f32c6533-f810-4256-bdc5-cff8b1d7dc36.mp3"
+  },
+  "forge_town_icon_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792431835079_01M5AM6HY7THDN0H1X9YAPVX72.webp",
+    "type": "image",
+    "subtype": "ui",
+    "description": "Cartoon outlined town icon (dungeon TOWN button); 256px WebP from Astrocade generation 01M5AM1M7B9725AKG28YB9AY17"
+  },
+  "forge_elemental_magma_regalia": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523923155_01M5DC0VPKMXPJX54FRR1HKXSZ.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_glacial_oath": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523231354_01M5DBBR3T8Y1XQP9K643KH09T.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_bloodthorn": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523224597_01M5DBBHGN69ZWG3BE52K9Q4T7.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_astral_lance": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523221241_01M5DBBE7S9F841Y077FNFJ64C.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_solar_apotheosis": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523241404_01M5DBC1XW02KEZF12WXA86G3Q.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_meteor_dominion": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523238144_01M5DBBYR0GJJ53GSDBT27WG9Y.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_void_spire": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523244623_01M5DBC52FEPD5T104YR4RPVK6.glb",
+    "type": "model_3d"
+  },
+  "forge_elemental_cards_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792523926511_01M5DC0YZFBG9Y7Y0SADRJC92Y.webp",
+    "type": "image",
+    "aspect_ratio": [
+      1024,
+      512
+    ]
+  },
+  "forge_animated_thumbnail": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792532604468_01M5DM9SHMVT7Y5C0WC8YDC3W9.gif",
+    "type": "image",
+    "aspect_ratio": [
+      400,
+      600
+    ]
+  },
+  "forge_elemental_lava_sovereign": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792590316120_01M5FBB0JR45B60Q2G0HE0TZNA.glb",
+    "type": "model_3d"
+  },
+  "forge_lava_sovereign_card_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792590319471_01M5FBB3VF9S7FQD3V0HBNF38X.webp",
+    "type": "image",
+    "aspect_ratio": [
+      256,
+      256
+    ]
+  },
+  "forge_arena_medal_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792760684542_01M5MDT7ZY9NKB802F81SBCW8B.webp",
+    "type": "image"
+  },
+  "forge_skill_icons_compact_v2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792771512131_01M5MR4NT3Q386ZENAHX5J60H8.webp",
+    "type": "image"
+  },
+  "forge_world_core_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793057222927_01M5X8KW8F9B9FX3CYRZQ17DK5.glb",
+    "type": "model_3d",
+    "prompt": null,
+    "description": "World Core singularity (black hole) loot model, Blender tools/core_v1/singularity.py",
+    "subtype": "glb",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wr_hammer_t10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080221363_01M5XYHQNKGZTBCB7F6TZ9B06W.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080245344_01M5XYJF30A4GQ3Y8R83H9P4KD.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_review_hammer_attack_1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080248575_01M5XYJJ7ZF8X64W7DKG2G9G12.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_review_hammer_attack_2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080251452_01M5XYJN1WF8S42AG9VGH2TDCD.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_review_hammer_attack_3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080254429_01M5XYJQYX400126XN5HJWGD4P.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_combo_fast": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080257429_01M5XYJTWN70ARB9ESWBHBPTEC.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_spin_low": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080260439_01M5XYJXTQ8EEXNGQQ5WHD9C1G.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_idle_relaxed": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080263472_01M5XYK0SG4BM1WN2225RMD3DA.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_idle_chest_thump": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080266616_01M5XYK3VRTYV3DQVYERWN71EC.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_idle_relaxed": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080269774_01M5XYK6YEKJB2YY7FVSQVD9FP.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_idle_offensive": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080273113_01M5XYKA6SS6YE7WQ1HD80WJXY.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_run": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080275971_01M5XYKD03ZRD37V7331T8GHNM.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_jump_attack": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080279186_01M5XYKG4JS8284ZCAHB74S1H5.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_dash_spin_high": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080282183_01M5XYKK27T4W869EKJ3FQBZHF.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_cross_punch": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080285281_01M5XYKP31F6VB9ZZ9777R3PN4.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_attack_1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080288228_01M5XYKRZ47H81B4CB455KYBQG.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_attack_2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080291134_01M5XYKVSY5DPER9GSKVG9WZXN.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_attack_3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080294087_01M5XYKYP7HN7QFWHV20W13XSB.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_attack_4": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080297118_01M5XYM1MYDW1H2VEX8XZD00Y0.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_attack_5": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080300174_01M5XYM4MEKN7M8XT3NFSK0VR8.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_unarmed_attack_6": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793080303058_01M5XYM7EJRX6MZX7PN20J1C8W.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092668993_01M5YADKJ1J18QWE3M0HQW80D2.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092685271_01M5YAE3EQ96QPBQQ5KAXFF6D1.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092689319_01M5YAE7D7MVXZVYEGTT5ASK0J.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092693435_01M5YAEBDVFSPPD3QEKHB5TJYZ.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092697742_01M5YAEFMEYPRZCJ6DFQP7V9AQ.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092701949_01M5YAEKQXM7BRNRFWS6H4RFN1.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092706083_01M5YAEQS3FW9ZSW3GXBPR1F8C.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092710329_01M5YAEVXSGRCWH2HX940QDDGQ.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092714487_01M5YAEZZQ796TSCY755Q1BG72.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_sword_t10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092718807_01M5YAF46QQ8E96NC6KN9WATK5.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092764352_01M5YAGGP06PRNS3RAFSD9WQ61.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092768474_01M5YAGMPTY4Y5VRJ8A7T5QYTF.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092772645_01M5YAGRS507KY3B9ZVGNPCJGP.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092776742_01M5YAGWS6J03Q9HEY0QGB1196.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092781076_01M5YAH10MBYTZNX55V9MKJ0A6.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092785126_01M5YAH4Z64DSB9002P95CQTZN.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092789879_01M5YAH9KQ7D7A0XWSR92BBP3S.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092794281_01M5YAHDX93RKJJF86HY28VKRD.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_hammer_t09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092798973_01M5YAHJFXXNKYNTGNG61B9GMH.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092803317_01M5YAHPQN5E92BSS9Q8RDM3E5.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092937607_01M5YANSW7XA7D9YMPEE80D8PA.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092941637_01M5YANXT5XMV2YJKJQNJBFBBK.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092945880_01M5YAP1YRQ3KHBSGWVEQB6T0T.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092949997_01M5YAP5ZDFA9XVVS0TFDZ5VNE.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092955040_01M5YAPAX01HSW5F2SM1D59TVK.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092959345_01M5YAPF3HX6ZRYMBQVBCSZ85V.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092964271_01M5YAPKXFXPJMQ3E2E3VT2RP1.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_gauntlet_t09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092968359_01M5YAPQX7CFB4Q4C3FCB4TSW2.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092972628_01M5YAPW2MH9BPSSDYQC7C8XNV.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793092976885_01M5YAQ07NY6TKYVKYNK08V2Q6.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093227425_01M5YAYMX1PK95863DSA8TRD6C.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093231716_01M5YAYS34Z5M3MDEY65VNGPBW.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093236166_01M5YAYXE6YQ706WFCEEMMJ7DG.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093240641_01M5YAZ1T1WVAQRGS27TJVEWCG.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093244905_01M5YAZ5Z9187WSTWFNH5994MD.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093249156_01M5YAZA445FCT1HPE4K0V7CX5.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093253396_01M5YAZE8M83D1N76VAAZDFDPS.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "wr_mecha_armor_t10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093257478_01M5YAZJ8667D1ZGTNSE6GDNXV.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_world_gear_cards_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793093305725_01M5YB11BXWW0WCQB9W5SXXTDF.webp",
+    "type": "image"
+  },
+  "forge_sword_motions_pack_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793276185255_01M63SE2N7PTW4D18N19A1X59G.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_shared_motions_pack_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793276187515_01M63SE4VVY2EB75EXFZ4X80DK.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_male_motions_pack_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793282958457_01M63ZWS3SF2C959BK21H31Z7T.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_female_motions_pack_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793282962400_01M63ZWWZ0ZKCWZA7TF0AHPGCF.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_armor_bytes_pack_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793282966642_01M63ZX13JQMTNVJQ9TM94X7Z6.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h01_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793434139699_01M68G2F1KVG8874Z131FNFAQY.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h01_portrait_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793434935560_01M68GTR88QHG91CMN8842V0NQ.webp",
+    "type": "image",
+    "aspect_ratio": [
+      1,
+      1
+    ]
+  },
+  "forge_beyond_cover_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793434968643_01M68GVRJ3KMNDH2FNGWBD5V31.png",
+    "type": "image",
+    "aspect_ratio": [
+      2,
+      3
+    ]
+  },
+  "forge_asset_attributions_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793436141029_01M68HZHF5QX9G4YJQV3ZVZ07Z.txt",
+    "type": "other"
+  },
+  "forge_owner_original_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793453788159_01M692T2ZZX49J0FFKGA2H6F8E.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_roster_portraits_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458105128_01M696XTS8Y7VS0YJRMJGF1WCH.webp",
+    "type": "image"
+  },
+  "forge_h02_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458133284_01M696YP94FYVDX873PX2S5C2R.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h03_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458137010_01M696YSXJN59672HK7JRWSQGF.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h05_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458140338_01M696YX5JZVCAA1XJ1HYN4ADY.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h04_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458143983_01M696Z0QFJE1GW32K4WRR876D.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h06_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458147900_01M696Z4HWEDV1J7T2DDY02RRE.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_spark_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458152019_01M696Z8JKFX2T2S48456B4PQM.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_boy_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793459778396_01M698GWTWQ2ZX1AJEYQNZ96YR.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h07_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458159541_01M696ZFXNGM69Z5N2R6AHQBNF.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h09_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458163501_01M696ZKSD8YG4NQX9V74W0TCT.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h08_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458167315_01M696ZQGKXGF8KDZEKVFHCB5S.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h11_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458170990_01M696ZV3E8GCEASW6834YAQDV.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h10_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458174466_01M696ZYG2T1HJBXGQJSFXH469.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h12_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458178168_01M697023R4CPVNQWJC9TCJQKF.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h14_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458182398_01M697067YSPCNXBZY5SRAPEC0.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_h13_body_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793458186925_01M6970ANDHGEHD1Z1BN0VMAJJ.glb",
+    "type": "model_3d",
+    "compression_suggestion": "original"
+  },
+  "forge_beyond_animated_thumbnail_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793460812399_01M699GEKF02M3CX9J75854TCZ.gif",
+    "type": "image",
+    "aspect_ratio": [
+      400,
+      600
+    ]
+  },
+  "forge_skin_block_m01_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808361584_01M6KMYT3G8BB1XDXTN53BJASY.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m02_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808363181_01M6KMYVNDPJF1EJPQRE1TG1WR.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m03_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808370761_01M6KMZ3296P2NPNTBYMQ29BD2.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m04_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808374379_01M6KMZ6KBCRFF9M05YRDPQ5DZ.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m05_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808379621_01M6KMZBQ552ZC6VKGY17BCG0H.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m06_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808378765_01M6KMZAWDSXSPQ0FC94DA60W3.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m07_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808385464_01M6KMZHDRC3R4HCAEZGB46SJW.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_m08_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808379708_01M6KMZBSW9DVK9YKKYP8TKAV0.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f01_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793807715468_01M6KMB34CD626VQ2C5419WQY9.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f02_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808392085_01M6KMZQWNWQYA3XWZCP6GAFM8.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f03_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808390041_01M6KMZNWS72TMVM4R6M893TES.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f04_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808391218_01M6KMZQ1JDM0M2F4VXJSVGA5D.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f05_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793807714531_01M6KMB273EDQSJX0P960W69E5.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f06_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808390424_01M6KMZP8R7TYJWA3Z8MPQ09P8.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f07_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793807716337_01M6KMB3ZH0VG6HKS7J3SK3MC4.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_f08_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808394810_01M6KMZTHTTQZBHDWPX3Z202A6.glb",
+    "type": "model_3d"
+  },
+  "forge_skin_block_portraits_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793808395690_01M6KMZVDA8QQ3HNCXNMJRR74A.webp",
+    "type": "image",
+    "aspect_ratio": [
+      768,
+      1024
+    ]
+  },
+  "forge_beyond_animated_thumbnail_v2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793664073504_01M6FBBFS0K8177APXH5TYZGVF.gif",
+    "type": "image",
+    "aspect_ratio": [
+      400,
+      600
+    ]
+  },
+  "creator_supplied_thumbnail_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793761738574_01M6J8FZTEYP0EPM9WAD4X34FB.jpg",
+    "type": "image",
+    "aspect_ratio": [
+      400,
+      600
+    ]
+  },
+  "forge_beyond_animated_thumbnail_v3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793762496683_01M6J9745BT2BD2QSB0N94YMXG.gif",
+    "type": "image",
+    "aspect_ratio": [
+      400,
+      600
+    ]
+  },
+  "forge_shop_toon_enhance_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793810672681_01M6KQ5B197XCAWJ0GHHG7Z0CF.glb",
+    "type": "model_3d"
+  },
+  "forge_shop_toon_sell_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793810676825_01M6KQ5F2SVXGMNR6AJQMS42JC.glb",
+    "type": "model_3d"
+  },
+  "forge_shop_toon_upgrades_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793810675037_01M6KQ5DAXNDRPBRXPBPFQM6DX.glb",
+    "type": "model_3d"
+  },
+  "forge_shop_toon_enchant_v1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1793810675888_01M6KQ5E5GTGT3EY7RW22A7Z5C.glb",
+    "type": "model_3d"
+  }
+}

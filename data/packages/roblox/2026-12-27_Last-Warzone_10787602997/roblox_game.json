@@ -1,0 +1,41 @@
+{
+  "id": 10787602997,
+  "rootPlaceId": 93424865142343,
+  "name": "Last Warzone",
+  "description": "🧟 Welcome to Last Warzone!\n\nThe world is falling apart, but you refuse to give up!\n\nHow to Play:\n🔫 Fight through waves of enemies\n➕ Choose gates to grow your army\n💥 Shoot obstacles in your path\n💰 Collect coins to upgrade your weapons",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 1054548040,
+    "name": "Last Warzone Group",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 23215,
+  "visits": 2791271,
+  "maxPlayers": 30,
+  "created": "2026-12-14T19:03:08.051Z",
+  "updated": "2026-12-26T20:44:34.229Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Shooter",
+  "genre_l2": "PvE Shooter",
+  "untranslated_genre_l1": "shooter",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 9180,
+  "canonicalUrlPath": "/games/93424865142343/Last-Warzone",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

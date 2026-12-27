@@ -1,0 +1,10 @@
+{
+  "settings": {
+    "sky": "#8fd3ff",
+    "grass": "#6cc04a",
+    "wall": "#c4733a",
+    "moveSpeed": 14,
+    "mapSize": 72,
+    "buddies": true
+  }
+}

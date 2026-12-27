@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8272GH2XQ41W0SZVNJ8N966",
+  "title": "Escape the Monster",
+  "url": "https://www.astrocade.com/games/escape-the-monster/01M8272GH2XQ41W0SZVNJ8N966",
+  "rank": 4,
+  "creator": "shadoww",
+  "category": "trending",
+  "description": "Race 5 rivals across 1000 m of floating tiles while a giant petal-faced monster hunts the water! Don't fall in, dodge the hazards, punch your rivals and top the leaderboard.",
+  "metrics": {
+    "plays": 513881
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fbac79f3ccfa46d2be611c5755edc1af.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_Escape-the-Monster_01M8272GH2XQ/bundle",
+    "downloaded_assets": 14,
+    "failed_assets": 0,
+    "total_bytes": 1211064
+  },
+  "errors": []
+}

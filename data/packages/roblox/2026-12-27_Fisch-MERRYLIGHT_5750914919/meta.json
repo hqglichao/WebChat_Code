@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "5750914919",
+  "title": "Fisch🎄[✨MERRYLIGHT]",
+  "url": "https://www.roblox.com/games/16732694052",
+  "rank": 2,
+  "creator": "Fisching",
+  "category": "Adventure",
+  "description": "🦈 Welcome to Fisch 🦈\n\nDive into Fisch, the ultimate fishing adventure where exploration and progression are yours to control. Cast your line to catch rare and unique fish, each with 400,000+ possible variations. Explore a growing world with your trusty rod, and maybe even reel in some new friends along the way!\n\n[How To Fish]\n• Hold down to cast your bobber\n• Await a bite. You can \"shake\" your rod to attract fish faster\n• When you have a bite, hold down or click to pull the white bar. Follow the blue line to the best of your ability; it's okay to mess up a few times!\n• When the progress bar on the bottom is full, you'll reel in your catch!",
+  "metrics": {
+    "playing": 285169,
+    "visits": 5415444911,
+    "favorites": 3872996,
+    "up_votes": 3240578,
+    "down_votes": 313330,
+    "like_ratio_pct": 91.2
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

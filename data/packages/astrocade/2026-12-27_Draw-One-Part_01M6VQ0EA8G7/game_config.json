@@ -1,0 +1,8 @@
+{
+  "puzzle": {
+    "tolerance": 2.5,
+    "hintCost": 25,
+    "coinsPerStar": 10,
+    "startCoins": 60
+  }
+}

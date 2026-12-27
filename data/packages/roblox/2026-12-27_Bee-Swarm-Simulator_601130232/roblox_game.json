@@ -1,0 +1,41 @@
+{
+  "id": 601130232,
+  "rootPlaceId": 1537690962,
+  "name": "Bee Swarm Simulator",
+  "description": "Grow your own swarm of bees, collect pollen, and make honey in Bee Swarm Simulator! Meet friendly bears, complete their quests and get rewards! As your hive grows larger and larger, you can explore further up the mountain. Use your bees to defeat dangerous bugs and monsters. Look for treasures hidden around the map. Discover new types of bees, all with their own traits and personalities!\n\nBee Swarm Simulator Club:\nhttps://www.roblox.com/groups/3982592",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 1912490,
+    "name": "Onett",
+    "type": "User",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": true
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "Adventure"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 193204,
+  "visits": 4870520008,
+  "maxPlayers": 6,
+  "created": "2018-03-21T15:59:58.777Z",
+  "updated": "2026-12-26T22:57:04.1Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "Adventure",
+  "genre_l1": "Simulation",
+  "genre_l2": "Incremental Simulator",
+  "untranslated_genre_l1": "simulation",
+  "isAllGenre": false,
+  "isFavoritedByUser": false,
+  "favoritedCount": 6655633,
+  "canonicalUrlPath": "/games/1537690962/Bee-Swarm-Simulator",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

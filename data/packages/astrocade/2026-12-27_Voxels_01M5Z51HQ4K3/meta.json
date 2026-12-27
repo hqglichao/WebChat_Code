@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M5Z51HQ4K3D8K0H8ZF3DZBDD",
+  "title": "Voxels",
+  "url": "https://www.astrocade.com/games/voxels/01M5Z51HQ4K3D8K0H8ZF3DZBDD",
+  "rank": 3,
+  "creator": "Voxels",
+  "category": "top_picks",
+  "description": "Mine, craft and build in a blocky world! Play Survival worlds, join servers full of players, go Creative, find the Inferno and the Void.",
+  "metrics": {
+    "plays": 639729
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1793550178217_01M6BYQNX93C61Z1YGD4J6HHZC.jpg",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_Voxels_01M5Z51HQ4K3/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 7708858
+  },
+  "errors": []
+}

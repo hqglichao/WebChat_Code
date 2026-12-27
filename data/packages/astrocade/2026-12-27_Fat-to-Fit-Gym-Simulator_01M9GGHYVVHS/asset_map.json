@@ -1,0 +1,31 @@
+{
+  "loading_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/be5704b586e6474fa996a9e9e64e999b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "FAT TO FIT GYM SIMULATOR cover art (creator upload): BEFORE chubby hero with dumbbell and junk food vs AFTER shredded hero with towel, big FAT TO FIT / GYM SIMULATOR logo. Fitted to 720x1280 (art on top, blurred extension below). Loading screen background.",
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bgm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/38e67ddca6a84c639dc2ea76679a2338.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "High-energy 128 BPM trap/hip-hop gym workout anthem loop (heavy 808s, brass stabs, synth hook), instrumental.",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/38e67ddca6a84c639dc2ea76679a2338.ogg",
+    "animation": null
+  }
+}

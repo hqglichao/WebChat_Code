@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAD27DBD85Z2CY76BDYWG8T4",
+  "title": "Rampage City: POV",
+  "url": "https://www.astrocade.com/games/rampage-city-pov/01MAD27DBD85Z2CY76BDYWG8T4",
+  "rank": 5,
+  "creator": "Krashout",
+  "category": "trending",
+  "description": "See Rampage City through your own eyes. Kick a barrel, send a taxi flying and drive through a burger joint. Chain the chaos, dodge the cops and chase your best score.",
+  "metrics": {
+    "plays": 482941
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/68a1d3b0-a0a1-7070-58a9-1f593012c5bb/1797882418149_01MAD294Z50PS3X146FVY6D6RQ.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_Rampage-City-POV_01MAD27DBD85/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 1516680
+  },
+  "errors": []
+}

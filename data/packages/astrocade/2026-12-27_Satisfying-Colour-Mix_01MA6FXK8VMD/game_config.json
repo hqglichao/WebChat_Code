@@ -1,0 +1,11 @@
+{
+  "paints": [
+    "#fffdf7",
+    "#ff1a2e",
+    "#1a4dff",
+    "#ffea00"
+  ],
+  "thickness": 0.5,
+  "stirStrength": 1,
+  "background": "#f5f4f0"
+}

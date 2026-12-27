@@ -1,0 +1,95 @@
+{
+  "loading_cover": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_120a8903-92d1-4492-938d-67690953ab44.webp",
+    "type": "image",
+    "aspect_ratio": [
+      2,
+      3
+    ]
+  },
+  "monster_adventure_music": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Seamless instrumental loop for a bright 3D monster egg heist adventure. Playful mysterious orchestral marimba, pizzicato strings, warm bass, light hand percussion, subtle jungle texture. 100 BPM, catchy but spacious, friendly adventurous tension. No vocals, no speech, no harsh horror or piercing sounds. Consistent comfortable game background mix.",
+    "duration_secs": 19.202902494331067,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M6VGA7DRHWVFAG2FP8Q3DQ8D_42fba88c-1770-4049-9d29-0ef4491048b5_8d7b5693-697a-41fd-a7f1-65a90ffc04c8.ogg",
+    "prompt": "Seamless instrumental loop for a bright 3D monster egg heist adventure. Playful mysterious orchestral marimba, pizzicato strings, warm bass, light hand percussion, subtle jungle texture. 100 BPM, catchy but spacious, friendly adventurous tension. No vocals, no speech, no harsh horror or piercing sounds. Consistent comfortable game background mix.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M6VGA7DRHWVFAG2FP8Q3DQ8D_42fba88c-1770-4049-9d29-0ef4491048b5_8d7b5693-697a-41fd-a7f1-65a90ffc04c8.mp3"
+  },
+  "monster_chase_music": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Seamless instrumental chase loop for escaping giant monster guardians while carrying a stolen egg. Fast energetic 150 BPM tribal tom drums, rhythmic staccato strings, low brass pulses, driving bass, tense arcade adventure. Exciting danger and urgency, no vocals or speech, no screaming, no deafening hits. Immediately rhythmic, consistent loop energy.",
+    "duration_secs": 15.998548752834466,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M6VGAK26EJPT62QGG1PKCFZ4_61e0e620-29a5-40a1-a87f-0949ef967a95_6e8261df-55c5-4701-896e-ff7b88589665.ogg",
+    "prompt": "Seamless instrumental chase loop for escaping giant monster guardians while carrying a stolen egg. Fast energetic 150 BPM tribal tom drums, rhythmic staccato strings, low brass pulses, driving bass, tense arcade adventure. Exciting danger and urgency, no vocals or speech, no screaming, no deafening hits. Immediately rhythmic, consistent loop energy.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M6VGAK26EJPT62QGG1PKCFZ4_61e0e620-29a5-40a1-a87f-0949ef967a95_6e8261df-55c5-4701-896e-ff7b88589665.mp3"
+  },
+  "monster_guardian_roar": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One short powerful fantasy T-Rex guardian wake-up roar with a low growl rising to an aggressive roar, clean isolated game sound effect, no music, no speech, not overly loud, clear short tail.",
+    "duration_secs": 1.96,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGAWX7N4Q2TKTG95TAPQP7_02076d9d-9c16-4a6b-8d8e-4b1a7dbf94e1_85fd3e2f-21af-4d35-af54-febb216a26f3.ogg",
+    "prompt": "One short powerful fantasy T-Rex guardian wake-up roar with a low growl rising to an aggressive roar, clean isolated game sound effect, no music, no speech, not overly loud, clear short tail.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGAWX7N4Q2TKTG95TAPQP7_02076d9d-9c16-4a6b-8d8e-4b1a7dbf94e1_85fd3e2f-21af-4d35-af54-febb216a26f3.mp3"
+  },
+  "monster_egg_hatch": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Fantasy monster egg hatching game sound: crisp shell crack, tiny debris, magical crystalline shimmer and satisfying warm ascending reward chime. One compact isolated event, no voice, no background music.",
+    "duration_secs": 1.72,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGB6PAVF16Y947TEDD4N4M_a66e4831-73e4-49f0-8514-d6ad80f73c57_ddbaf9d3-c208-4b38-a3b5-9a92af46abbc.ogg",
+    "prompt": "Fantasy monster egg hatching game sound: crisp shell crack, tiny debris, magical crystalline shimmer and satisfying warm ascending reward chime. One compact isolated event, no voice, no background music.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGB6PAVF16Y947TEDD4N4M_a66e4831-73e4-49f0-8514-d6ad80f73c57_ddbaf9d3-c208-4b38-a3b5-9a92af46abbc.mp3"
+  },
+  "monster_axe_hit": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One cartoon fantasy axe strike game effect, quick airy swoosh then solid wooden thwack and short low impact thump. Snappy polished arcade action. No gore, no screams, no voices, no background music. Single isolated hit with short tail.",
+    "duration_secs": 1.54,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGCH8AA7X4J0GGWSRNJJ5K_fa6039e8-a2c2-4ca8-8717-6d07026015e4_954ed75c-c0a7-411e-8dca-20fe1fb7ddc8.ogg",
+    "prompt": "One cartoon fantasy axe strike game effect, quick airy swoosh then solid wooden thwack and short low impact thump. Snappy polished arcade action. No gore, no screams, no voices, no background music. Single isolated hit with short tail.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGCH8AA7X4J0GGWSRNJJ5K_fa6039e8-a2c2-4ca8-8717-6d07026015e4_954ed75c-c0a7-411e-8dca-20fe1fb7ddc8.mp3"
+  },
+  "monster_egg_pickup": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One polished treasure egg pickup game sound: soft tactile pop, glassy sparkle and three very short bright ascending bell tones. Warm satisfying magical collectible, no voice, no music background, concise clean event.",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGCV2RSBNC69X66PHJH3YT_582d9dcf-6e92-4ba3-b65d-bf8303d475e1_2ad5157d-6700-4579-ad6b-f86c7180b9cc.ogg",
+    "prompt": "One polished treasure egg pickup game sound: soft tactile pop, glassy sparkle and three very short bright ascending bell tones. Warm satisfying magical collectible, no voice, no music background, concise clean event.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6VGCV2RSBNC69X66PHJH3YT_582d9dcf-6e92-4ba3-b65d-bf8303d475e1_2ad5157d-6700-4579-ad6b-f86c7180b9cc.mp3"
+  },
+  "monster_run_voice": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/7851b340-50e1-7011-5d85-4ed0dc72e770/1794072222458_01M6VGK6QT4YHGZ4ARYRH5JHTS.mp3",
+    "type": "audio",
+    "duration_secs": 2.32,
+    "loop": false,
+    "description": "ElevenLabs Peter: Run! The monster is coming!"
+  }
+}

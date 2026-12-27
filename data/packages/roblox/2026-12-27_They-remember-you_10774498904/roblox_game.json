@@ -1,0 +1,41 @@
+{
+  "id": 10774498904,
+  "rootPlaceId": 82741672823049,
+  "name": "They remember you",
+  "description": "They remember you.\n\nFive days. A research station. An endless, icy landscape.\n\n– Play solo or with up to 4 players\n– Blizzards, darkness, and deadly cold\n– Something is out there, and it never forgets\n\nSurvive until rescue arrives.\n\nThis game is still in development; bugs may occur.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 387970534,
+    "name": "Horror Birds",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 15319,
+  "visits": 11196561,
+  "maxPlayers": 24,
+  "created": "2026-11-03T12:41:30.421Z",
+  "updated": "2026-12-24T10:26:38.737Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Survival",
+  "genre_l2": "Escape",
+  "untranslated_genre_l1": "survival",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 166738,
+  "canonicalUrlPath": "/games/82741672823049/They-remember-you",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

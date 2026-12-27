@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10774498904",
+  "title": "They remember you",
+  "url": "https://www.roblox.com/games/82741672823049",
+  "rank": 10,
+  "creator": "Horror Birds",
+  "category": "All",
+  "description": "They remember you.\n\nFive days. A research station. An endless, icy landscape.\n\n– Play solo or with up to 4 players\n– Blizzards, darkness, and deadly cold\n– Something is out there, and it never forgets\n\nSurvive until rescue arrives.\n\nThis game is still in development; bugs may occur.",
+  "metrics": {
+    "playing": 15300,
+    "visits": 11196561,
+    "favorites": 166738,
+    "up_votes": 20890,
+    "down_votes": 4280,
+    "like_ratio_pct": 83.0
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

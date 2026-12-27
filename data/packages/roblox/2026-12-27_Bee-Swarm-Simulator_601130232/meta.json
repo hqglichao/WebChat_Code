@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "601130232",
+  "title": "Bee Swarm Simulator",
+  "url": "https://www.roblox.com/games/1537690962",
+  "rank": 4,
+  "creator": "Onett",
+  "category": "Adventure",
+  "description": "Grow your own swarm of bees, collect pollen, and make honey in Bee Swarm Simulator! Meet friendly bears, complete their quests and get rewards! As your hive grows larger and larger, you can explore further up the mountain. Use your bees to defeat dangerous bugs and monsters. Look for treasures hidden around the map. Discover new types of bees, all with their own traits and personalities!\n\nBee Swarm Simulator Club:\nhttps://www.roblox.com/groups/3982592",
+  "metrics": {
+    "playing": 193264,
+    "visits": 4870520008,
+    "favorites": 6655633,
+    "up_votes": 3104722,
+    "down_votes": 140497,
+    "like_ratio_pct": 95.7
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

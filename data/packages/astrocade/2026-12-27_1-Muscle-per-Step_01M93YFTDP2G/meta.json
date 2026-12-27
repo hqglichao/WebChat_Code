@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M93YFTDP2G209XFTS5TD8Q90",
+  "title": "1 Muscle per Step",
+  "url": "https://www.astrocade.com/games/1-muscle-per-step/01M93YFTDP2G209XFTS5TD8Q90",
+  "rank": 8,
+  "creator": "TABTABSTUDIOS",
+  "category": "top_picks",
+  "description": "Every step makes you stronger! Train in a comic Olympus gym, grow from skinny to a cosmic god, and box your way through zombie stages up to the boss.",
+  "metrics": {
+    "plays": 210877
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1d6aaa09c8cb4496bd9e60e60168ab95.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_1-Muscle-per-Step_01M93YFTDP2G/bundle",
+    "downloaded_assets": 20,
+    "failed_assets": 0,
+    "total_bytes": 2042864
+  },
+  "errors": []
+}

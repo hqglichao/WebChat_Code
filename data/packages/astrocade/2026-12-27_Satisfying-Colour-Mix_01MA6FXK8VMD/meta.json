@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA6FXK8VMDAEGVQ4JSZDY03W",
+  "title": "Satisfying Colour Mix",
+  "url": "https://www.astrocade.com/games/satisfying-colour-mix/01MA6FXK8VMDAEGVQ4JSZDY03W",
+  "rank": 7,
+  "creator": "zaryab007",
+  "category": "trending",
+  "description": "Pour glossy paints into a metal pan and swirl them with a wooden stick until the colors melt together. Pure ASMR mixing bliss.",
+  "metrics": {
+    "plays": 431863
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8e456c71f59b4866a54fa476c830d0d2.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_Satisfying-Colour-Mix_01MA6FXK8VMD/bundle",
+    "downloaded_assets": 12,
+    "failed_assets": 0,
+    "total_bytes": 625848
+  },
+  "errors": []
+}

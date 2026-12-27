@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M6VQ0EA8G7ACBG1NTN8E8DV5",
+  "title": "Draw One Part",
+  "url": "https://www.astrocade.com/games/draw-one-part/01M6VQ0EA8G7ACBG1NTN8E8DV5",
+  "rank": 1,
+  "creator": "CashFlowGames",
+  "category": "trending",
+  "description": "Draw the missing part to fix the picture! A bear needs a leg, a mug needs a handle, a bike needs a wheel. 105 cute puzzles.",
+  "metrics": {
+    "plays": 3400378
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ed467c411ad74619a331d5b65408d461.jpg",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_Draw-One-Part_01M6VQ0EA8G7/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 392577
+  },
+  "errors": []
+}

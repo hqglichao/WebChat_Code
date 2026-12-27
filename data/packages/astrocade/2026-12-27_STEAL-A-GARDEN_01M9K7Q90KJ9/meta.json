@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9K7Q90KJ95ZJV9KAGM4C1W1",
+  "title": "STEAL A GARDEN",
+  "url": "https://www.astrocade.com/games/steal-a-garden/01M9K7Q90KJ95ZJV9KAGM4C1W1",
+  "rank": 10,
+  "creator": "wcs",
+  "category": "top_picks",
+  "description": "Train your speed, sprint into the farms and steal seed sacks before the guards catch you! Plant them at home, earn cash, steal from rival gardeners and rebirth.",
+  "metrics": {
+    "plays": 65044
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_e7fadefc-739b-4f01-a996-4dabd7dc487d.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_STEAL-A-GARDEN_01M9K7Q90KJ9/bundle",
+    "downloaded_assets": 33,
+    "failed_assets": 0,
+    "total_bytes": 3679336
+  },
+  "errors": []
+}

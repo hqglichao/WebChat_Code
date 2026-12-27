@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9GGHYVVHSCZ8XABGMZMA4ZQ",
+  "title": "Fat to Fit Gym Simulator",
+  "url": "https://www.astrocade.com/games/fat-to-fit-gym-simulator/01M9GGHYVVHSCZ8XABGMZMA4ZQ",
+  "rank": 9,
+  "creator": "alquab_khan",
+  "category": "top_picks",
+  "description": "Start as a 160 kg chubby guy and burn it all off! Lift, run, swim and box until you're a shredded beast with huge biceps and a six-pack.",
+  "metrics": {
+    "plays": 120286
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/69145fbe1adb44169fda83364a5a9faf.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-27_Fat-to-Fit-Gym-Simulator_01M9GGHYVVHS/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 793215
+  },
+  "errors": []
+}
