@@ -1,0 +1,41 @@
+{
+  "id": 10786736060,
+  "rootPlaceId": 126076748899817,
+  "name": "[🎄] Superhero Sim",
+  "description": "Fly over the city, answer emergency calls and save everyone!\n\n🦸 Rip open your shirt and launch into the sky in your hero suit\n🚌 Hold up a bus on a collapsing bridge, lift a sinking ferry, stop a runaway train\n✈️ Catch a falling seaplane by the wing and bring it down safely\n🔥 Carry people off a burning tower\n👊 Punch muggers, throw thieves and stop a store robbery\n🔫 Break up a gang war in the alley: keep moving, they shoot where you were!\n⚡ Beat Surge, the villain who blacks out the city\n💥 Smash straight through skyscrapers at full speed\n💰 Earn cash for every rescue and upgrade punch, eye beams, flight and grip\n🎨 Unlock suits and glowing flight trails\n\nControls: Jump twice to fly · Left click to punch · Hold right click for eye beams · E to grab and lift\n\n👍 Like and favorite for new calls!",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 978388557,
+    "name": "GG Survive",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 16599,
+  "visits": 13326507,
+  "maxPlayers": 1,
+  "created": "2026-12-13T10:34:27.285Z",
+  "updated": "2026-12-27T21:07:37.951Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Simulation",
+  "genre_l2": "",
+  "untranslated_genre_l1": "simulation",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 471995,
+  "canonicalUrlPath": "/games/126076748899817/Superhero-Sim",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

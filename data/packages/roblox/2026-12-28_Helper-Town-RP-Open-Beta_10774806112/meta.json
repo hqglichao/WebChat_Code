@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10774806112",
+  "title": "Helper Town RP [Open Beta]",
+  "url": "https://www.roblox.com/games/99196191835729",
+  "rank": 7,
+  "creator": "おたすけタウン",
+  "category": "All",
+  "description": "Job roleplay in a Japanese town!\nFires break out in a town of 918 buildings. Put them out, rescue people, rebuild. One player's job becomes the next player's job!\n\n🚒 14 jobs: Fire, Paramedic, Police, Construction, Delivery, TV, SDF, Road Service, Bus & Taxi, Subway, Elevated Line, Pilot, Sanitation, Citizen\n🚗 90+ vehicles (fire trucks, police cars, ambulances, construction vehicles, garbage trucks and more)\n🚆 Ride the Elevated Line to the next town, Shinmachi\n🔥 All 918 buildings can burn and be rebuilt\n🏪 Convenience store shopping, fruit picking, real estate investing\n🏅 200+ medals\n⭐ Earn money & XP to level up\n🌏 12 languages (some new jobs are Japanese-only for now)\n📱 Mobile & PC",
+  "metrics": {
+    "playing": 1603,
+    "visits": 2191533,
+    "favorites": 6153,
+    "up_votes": 1491,
+    "down_votes": 282,
+    "like_ratio_pct": 84.1
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

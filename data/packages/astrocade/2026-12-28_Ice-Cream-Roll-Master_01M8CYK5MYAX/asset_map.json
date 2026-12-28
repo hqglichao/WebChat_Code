@@ -1,0 +1,1244 @@
+{
+  "garden_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e3a9016a6ca84ade887bd7b4574a8e5e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "tomato": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e7ff37c80e4b455396dc39d14d5083f6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      802,
+      830
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "carrot": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8f59d2d83e094ed3b4aff4bd549a11db.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      470,
+      1343
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "cabbage": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5c9eb581b759403ea495dbf4ff24946a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      788,
+      787
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "onion": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/51a30bea88da4b4d877acfc6fb9a1091.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      482,
+      1300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "basket": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/be68ab0929e74d12a7562a6d5d75cd1c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      962,
+      896
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "tomato_bush": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a3f43d06b2174059b42ec666acd94f97.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      776,
+      1264
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sfx_pop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/5d36d26fdb984b2086e2ccaa94e4e74c.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/5d36d26fdb984b2086e2ccaa94e4e74c.ogg",
+    "animation": null
+  },
+  "sfx_plop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f1b1ed73e69d47219864e4379342bcca.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f1b1ed73e69d47219864e4379342bcca.ogg",
+    "animation": null
+  },
+  "sfx_win": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/11a6ad84cecb48a7af4bed9cc571a7b2.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/11a6ad84cecb48a7af4bed9cc571a7b2.ogg",
+    "animation": null
+  },
+  "music_garden": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a1a8fa084bfc446ca0f50fcc02b25aa7.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a1a8fa084bfc446ca0f50fcc02b25aa7.ogg",
+    "animation": null
+  },
+  "kitchen_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b00218aeb99644daa9b3e77705cc3289.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "faucet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/90ff98031f854ba2baeb11d35f56f7b7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      816,
+      955
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "side-view"
+  },
+  "clean_basket": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0679057012dc4d8497529dfa02bb6b84.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1243,
+      799
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sfx_water": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9d8292d80a314b2d808e6825a8cf884e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9d8292d80a314b2d808e6825a8cf884e.ogg",
+    "animation": null
+  },
+  "sfx_splash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/7f90302216a043e9ba8181ad38a5d733.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/7f90302216a043e9ba8181ad38a5d733.ogg",
+    "animation": null
+  },
+  "sfx_sparkle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9929d479b6144849b1006c7414275828.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9929d479b6144849b1006c7414275828.ogg",
+    "animation": null
+  },
+  "sfx_scrub": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/d5873c64477945129850db17c771a5e2.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/d5873c64477945129850db17c771a5e2.ogg",
+    "animation": null
+  },
+  "music_kitchen": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/265abb85df3b4285b8f770f815fbcdc8.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/265abb85df3b4285b8f770f815fbcdc8.ogg",
+    "animation": null
+  },
+  "counter_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0c8da5f4c95c4784b5631e8d190ffe06.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "cutting_board": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a2895c5f26bc4faebca97e8553b017e0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1328,
+      754
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "knife": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7b56e98d6e2c4198abb64bc661787155.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      427,
+      1379
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "bowl": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/94a9dd6a93c249a691993bb091dd7dd0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1162,
+      905
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sfx_chop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/afb9250ce1ee4a578026b12311292335.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/afb9250ce1ee4a578026b12311292335.ogg",
+    "animation": null
+  },
+  "sfx_swoosh": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/11b478e0c0b045048fa6866c24500f96.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/11b478e0c0b045048fa6866c24500f96.ogg",
+    "animation": null
+  },
+  "piece_tomato_0": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/32a37061f5bb446e9372eed5a81988a5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_tomato_1": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b23ba291d01b4325af4e78e8309ea2af.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_tomato_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dcbf3d2f33c74574ae899991fe4ef12f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_tomato_3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0d058789b19441c780a28a4c70bc9549.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_carrot_0": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/24cf3d3bb5c941aaa038bf0a410b85e8.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_carrot_1": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/67f7ab7197c142baa3376f44307ca038.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_carrot_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4945cc04135145648c00df2fa9604df6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_carrot_3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/17ba2af771de41e79f2e072babf1f8e5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_cabbage_0": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/95a918f40f4148f7b770686bb2eae6df.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_cabbage_1": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b54b8177f040422f828161ff33315346.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_cabbage_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/25bc7fe265ab4ecd86fe051b63fdd3c7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_cabbage_3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b856086cdfc048a4975c22c10ec35208.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_onion_0": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/43897b802554423bb249226f95b0faf4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_onion_1": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c021f1a9436c4d378d331431b6c14fba.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_onion_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b7e62c92ed0b46e2ba2d7d3fef241b7b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "piece_onion_3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d662010c6c7540e79d92b22fcb31bd7e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      300,
+      300
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "mixing_bowl": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/95bcbe6876644c3bb1103e4a517ab52e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1101,
+      930
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "spoon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4d07ec1f32dc4547a5bc3ff581b5e214.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      400,
+      1200
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "soy_sauce": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/87a0ed171ebb463aae760ff82832a365.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      500,
+      1000
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sesame_oil": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fd3a736d34c4d65b2cb45b35432449d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      500,
+      1000
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "salt_shaker": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/897a81cd74d3415f8fee96ad51cf961a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      600,
+      900
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "pepper_shaker": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3ba3dc79e1954076b4776cb65a347981.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      600,
+      900
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "filling_done": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4b24c31a6dab46b883d50b3c036be6fa.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1000,
+      800
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "sfx_shake": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e86fea40360943b1b440e582a0df424e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e86fea40360943b1b440e582a0df424e.ogg",
+    "animation": null
+  },
+  "sfx_pour": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/57aba9583e524af590a9679389533157.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/57aba9583e524af590a9679389533157.ogg",
+    "animation": null
+  },
+  "sfx_stir": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/7afe45053fb544658e94e17509351024.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/7afe45053fb544658e94e17509351024.ogg",
+    "animation": null
+  },
+  "filling_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d4411e9504fe4693b0830cff8eebdaba.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      771,
+      766
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "serving_bowl": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4b24c31a6dab46b883d50b3c036be6fa.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      957,
+      883
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "dumpling": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/319fc5d383764fa38fba6a71c76a602b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1198,
+      922
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "dumpling_cooked": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/319fc5d383764fa38fba6a71c76a602b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      878,
+      818
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "serving_plate": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/276c0f682a0e425d81a4898d67d4c5d4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1228,
+      877
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sfx_ding": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/02fe2836126b4ad68e6102deba76c03d.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/02fe2836126b4ad68e6102deba76c03d.ogg",
+    "animation": null
+  },
+  "mini_sauce_bowl": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/50c5c86d14e641d1b515e14927a8d0f0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1200,
+      800
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "vinegar": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3de78ce7db514514afd5faf54ec67e0b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      500,
+      1000
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "chili_oil": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9c83c6cc0c3341c69d41d28c50824850.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      500,
+      1000
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "creamy_sauce": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/387b68c2d58b415bbf6477939d1290af.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      500,
+      1000
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sesame_shaker": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5779dec16137456894a99156e643c3bc.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      500,
+      900
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "scallion_dish": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9b782721d3964f1783aa8dd0abdaa128.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      800,
+      800
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "chili_dish": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/39494b8fcaff4dbea3a8b50d74c6b7f8.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      800,
+      800
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "tutorial_hand": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3c368c60664c4232949d5d452784b1d0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      513,
+      878
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "restaurant_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bfaf78c9c488416faf15d0f6315ba843.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "customer_cat": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fd98559f9ee34ef38beea71084cf7a0d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      820,
+      947
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "customer_bunny": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/afeb12b1350146acb2a526b821c332bd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      768,
+      949
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "customer_panda": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b97fff0f744a4bb681733683c2cd7305.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      835,
+      900
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "camera_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8c9a9efddd754b11947d75a33b0f2734.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      867,
+      767
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "album_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/723aa2aea556400981c0e58ebc495dea.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      939,
+      848
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "sfx_shutter": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/11bfcff859b8457e9dba1c299d96bf3f.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/11bfcff859b8457e9dba1c299d96bf3f.ogg",
+    "animation": null
+  },
+  "sfx_yay": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8333fe4a240d425dab6cbc41b4bb57ca.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8333fe4a240d425dab6cbc41b4bb57ca.ogg",
+    "animation": null
+  },
+  "sfx_nom": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2788b802c53a4e0b9efe62c61822de85.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/2788b802c53a4e0b9efe62c61822de85.ogg",
+    "animation": null
+  },
+  "recipe_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9c799369cb9248918d01f0a9e81962b1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "music_song": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a283df087d404cb780a7d0631ee34cd7.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a283df087d404cb780a7d0631ee34cd7.ogg",
+    "animation": null
+  },
+  "spatula": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/53473b65ee2349458e630fef28f3e37f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "roll_cup": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/66bf3ce7229341168282b91624882f67.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

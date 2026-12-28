@@ -1,0 +1,41 @@
+{
+  "id": 10779831424,
+  "rootPlaceId": 139630962641651,
+  "name": "💧Water Minigames!",
+  "description": "💧 Take turns pouring into ONE glass. Every drop counts… make it overflow and YOU get slapped! 👋\n\n🎮 HOW TO PLAY\n🪑 Sit at a table to duel another player (or a bot)\n🫗 Hold to pour – let go before it's too late\n💥 Overflow the glass and you lose a heart\n🏆 Lose all 3 hearts and you lose the match!\n\n⭐ FEATURES\n⚡ Charge your slap and land an ULTRA SLAP!\n🪑 Collect chairs and rare water skins\n🎁 Daily rewards, quests, a spin wheel and a Season Pass\n🍅 Troll your opponent: tomato, frost, quake, stink bomb, tsunami…\n🔥 Build win streaks and climb the leaderboards\n\n👍 Like & ⭐ Favorite to see new updates!",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 666064660,
+    "name": "Building & Fun",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 16926,
+  "visits": 9991415,
+  "maxPlayers": 12,
+  "created": "2026-11-29T17:22:08.473Z",
+  "updated": "2026-12-27T11:54:06.918Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Party & Casual",
+  "genre_l2": "",
+  "untranslated_genre_l1": "party_and_casual",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 223577,
+  "canonicalUrlPath": "/games/139630962641651/Water-Minigames",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

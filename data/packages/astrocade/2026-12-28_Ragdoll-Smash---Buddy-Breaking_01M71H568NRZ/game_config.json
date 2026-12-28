@@ -1,0 +1,7 @@
+{
+  "gravity": 2200,
+  "hp": 100,
+  "coinMult": 1,
+  "startCoins": 250,
+  "dmgMul": 1
+}

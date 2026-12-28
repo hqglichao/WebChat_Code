@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M0JF7N7FGPBW03CYRWEBRCFW",
+  "title": "Fly for Brainrots",
+  "url": "https://www.astrocade.com/games/fly-for-brainrots/01M0JF7N7FGPBW03CYRWEBRCFW",
+  "rank": 1,
+  "creator": "VibeCreAI",
+  "category": "top_picks",
+  "description": "Fly higher, go farther, and collect as many Brainrots as you can! Use your growing flight speed to reach insane heights and discover new areas! 🌌",
+  "metrics": {
+    "plays": 2405684
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792538539071_01M5DSYX1ZMNXGE3K23M2FFV2C.gif",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Fly-for-Brainrots_01M0JF7N7FGP/bundle",
+    "downloaded_assets": 79,
+    "failed_assets": 1,
+    "total_bytes": 10017888
+  },
+  "errors": []
+}

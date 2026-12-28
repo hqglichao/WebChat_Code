@@ -1,0 +1,41 @@
+{
+  "id": 10774806112,
+  "rootPlaceId": 99196191835729,
+  "name": "Helper Town RP [Open Beta]",
+  "description": "Job roleplay in a Japanese town!\nFires break out in a town of 918 buildings. Put them out, rescue people, rebuild. One player's job becomes the next player's job!\n\n🚒 14 jobs: Fire, Paramedic, Police, Construction, Delivery, TV, SDF, Road Service, Bus & Taxi, Subway, Elevated Line, Pilot, Sanitation, Citizen\n🚗 90+ vehicles (fire trucks, police cars, ambulances, construction vehicles, garbage trucks and more)\n🚆 Ride the Elevated Line to the next town, Shinmachi\n🔥 All 918 buildings can burn and be rebuilt\n🏪 Convenience store shopping, fruit picking, real estate investing\n🏅 200+ medals\n⭐ Earn money & XP to level up\n🌏 12 languages (some new jobs are Japanese-only for now)\n📱 Mobile & PC",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 957452141,
+    "name": "おたすけタウン",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 1621,
+  "visits": 2191533,
+  "maxPlayers": 50,
+  "created": "2026-11-05T13:49:23.656Z",
+  "updated": "2026-12-28T00:08:16.943Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Roleplay & Avatar Sim",
+  "genre_l2": "",
+  "untranslated_genre_l1": "roleplay_and_avatar_sim",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 6153,
+  "canonicalUrlPath": "/games/99196191835729/unnamed",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

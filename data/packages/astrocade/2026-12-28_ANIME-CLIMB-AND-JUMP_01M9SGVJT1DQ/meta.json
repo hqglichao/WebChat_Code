@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9SGVJT1DQ73RRSHYZS89RVR",
+  "title": "[ANIME] CLIMB AND JUMP",
+  "url": "https://www.astrocade.com/games/anime-climb-and-jump/01M9SGVJT1DQ73RRSHYZS89RVR",
+  "rank": 7,
+  "creator": "wcs",
+  "category": "top_picks",
+  "description": "How high can you climb before you get tired? Jump for coins, unlock wings and hatch pets. Reach the top in Paris, New York and Pisa!",
+  "metrics": {
+    "plays": 303097
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f759a8c3b2a04234bc7fa4f0cd858591.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_ANIME-CLIMB-AND-JUMP_01M9SGVJT1DQ/bundle",
+    "downloaded_assets": 13,
+    "failed_assets": 0,
+    "total_bytes": 2399198
+  },
+  "errors": []
+}

@@ -1,0 +1,2181 @@
+{
+  "viewport": {
+    "width": 720,
+    "height": 1280
+  },
+  "starting_coins": 0,
+  "starting_hearts": 5,
+  "max_hearts": 5,
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Steak",
+      "playable": true
+    },
+    {
+      "id": 2,
+      "name": "Sandwich",
+      "playable": false
+    },
+    {
+      "id": 3,
+      "name": "Goose Salad",
+      "playable": true
+    },
+    {
+      "id": 4,
+      "name": "Spaghetti",
+      "playable": true
+    }
+  ],
+  "steak_level": {
+    "global_timer_seconds": 300,
+    "heat_pan_seconds": 15,
+    "cook_steak_seconds": 15,
+    "required_seasonings": [
+      "salt",
+      "pepper"
+    ],
+    "required_pan_additions": [
+      "rosemary",
+      "garlic_peppercorn",
+      "butter"
+    ],
+    "cook_dial": {
+      "perfect_start_seconds": 10,
+      "perfect_end_seconds": 14,
+      "danger_start_seconds": 18,
+      "burn_at_seconds": 22
+    },
+    "first_clear_coins": 20,
+    "one_time_bonus_coins": 200
+  },
+  "garden_level": {
+    "global_timer_seconds": 300,
+    "lettuce_count": 3,
+    "tomato_count": 4,
+    "cucumber_count": 3,
+    "cuts_required": 5,
+    "wash_seconds": 4,
+    "sink_fill_seconds": 5,
+    "require_washing": true,
+    "veg_dirt": 1,
+    "clear_coins": 30
+  },
+  "egg_level": {
+    "global_timer_seconds": 300,
+    "egg_count": 2,
+    "cook_seconds": 10,
+    "clear_coins": 20
+  },
+  "toast_level": {
+    "global_timer_seconds": 300,
+    "bread_count": 4,
+    "toast_seconds": 10,
+    "clear_coins": 15
+  },
+  "assembly_level": {
+    "global_timer_seconds": 300,
+    "clear_coins": 25
+  },
+  "salad_level": {
+    "global_timer_seconds": 300,
+    "cuts_required": 8,
+    "clear_coins": 35
+  },
+  "spaghetti_level": {
+    "global_timer_seconds": 240,
+    "soften_seconds": 15,
+    "boil_seconds": 15,
+    "oil_heat_seconds": 15,
+    "sauce_simmer_seconds": 15,
+    "clear_coins": 40
+  },
+  "layout": {
+    "spoon": {
+      "x": 371,
+      "y": 941,
+      "w": 339,
+      "h": 80,
+      "angle": 0,
+      "scale_pct": 147
+    },
+    "spoon_salt": {
+      "x": 279,
+      "y": 940,
+      "w": 83,
+      "h": 52,
+      "angle": 0,
+      "scale_pct": 115
+    },
+    "cutting_board": {
+      "x": 351,
+      "y": 701,
+      "w": 524,
+      "h": 352,
+      "angle": 0,
+      "scale_pct": 119
+    },
+    "meat": {
+      "x": 345,
+      "y": 692,
+      "w": 335,
+      "h": 260,
+      "angle": 0,
+      "scale_pct": 134
+    },
+    "pepper": {
+      "x": 495,
+      "y": 410,
+      "w": 91,
+      "h": 167,
+      "angle": 0,
+      "scale_pct": 111
+    },
+    "salt": {
+      "x": 226,
+      "y": 409,
+      "w": 145,
+      "h": 171,
+      "angle": 0,
+      "scale_pct": 117
+    },
+    "heat_stove": {
+      "x": 229,
+      "y": 582,
+      "w": 360,
+      "h": 510,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_pan": {
+      "x": 226,
+      "y": 500,
+      "w": 234,
+      "h": 234,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "oil": {
+      "x": 563,
+      "y": 536,
+      "w": 115,
+      "h": 295,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "power_btn": {
+      "x": 330,
+      "y": 677,
+      "w": 72,
+      "h": 72,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "power_glow": {
+      "x": 330,
+      "y": 677,
+      "w": 72,
+      "h": 72,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_plate": {
+      "x": 570,
+      "y": 476,
+      "w": 285,
+      "h": 267,
+      "angle": 0,
+      "scale_pct": 116
+    },
+    "serve_plate": {
+      "x": 372,
+      "y": 757,
+      "w": 229,
+      "h": 213,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "serve_sandwich": {
+      "x": 372,
+      "y": 757,
+      "w": 192,
+      "h": 200,
+      "angle": 0,
+      "scale_pct": 128
+    },
+    "serve_salad": {
+      "x": 372,
+      "y": 755,
+      "w": 180,
+      "h": 140,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "serve_salad_lemon": {
+      "x": 430,
+      "y": 720,
+      "w": 76,
+      "h": 76,
+      "angle": -12,
+      "scale_pct": 100
+    },
+    "plate_meat": {
+      "x": 554,
+      "y": 460,
+      "w": 206,
+      "h": 171,
+      "angle": 3,
+      "scale_pct": 116
+    },
+    "plate_rosemary": {
+      "x": 624,
+      "y": 514,
+      "w": 152,
+      "h": 76,
+      "angle": -18,
+      "scale_pct": 141
+    },
+    "heat_board": {
+      "x": 364,
+      "y": 909,
+      "w": 430,
+      "h": 290,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_meat": {
+      "x": 364,
+      "y": 901,
+      "w": 240,
+      "h": 195,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_rosemary_dish": {
+      "x": 580,
+      "y": 408,
+      "w": 204,
+      "h": 104,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_rosemary": {
+      "x": 580,
+      "y": 408,
+      "w": 170,
+      "h": 86,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_garlic_dish": {
+      "x": 580,
+      "y": 532,
+      "w": 134,
+      "h": 134,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_garlic": {
+      "x": 580,
+      "y": 532,
+      "w": 94,
+      "h": 84,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "heat_butter_dish": {
+      "x": 580,
+      "y": 668,
+      "w": 127,
+      "h": 127,
+      "angle": 0,
+      "scale_pct": 95
+    },
+    "heat_butter": {
+      "x": 580,
+      "y": 672,
+      "w": 84,
+      "h": 78,
+      "angle": 0,
+      "scale_pct": 95
+    },
+    "cook_stove": {
+      "x": 310,
+      "y": 610,
+      "w": 360,
+      "h": 360,
+      "scale_pct": 100
+    },
+    "cook_pan": {
+      "x": 310,
+      "y": 600,
+      "w": 260,
+      "h": 260,
+      "scale_pct": 100
+    },
+    "raw_steak": {
+      "x": 160,
+      "y": 400,
+      "w": 160,
+      "h": 130,
+      "scale_pct": 100
+    },
+    "pan_steak": {
+      "x": 210,
+      "y": 480,
+      "w": 201,
+      "h": 164,
+      "angle": -7,
+      "scale_pct": 100
+    },
+    "pan_rosemary": {
+      "x": 274,
+      "y": 543,
+      "w": 145,
+      "h": 70,
+      "angle": -22,
+      "scale_pct": 100
+    },
+    "dial": {
+      "x": 310,
+      "y": 380,
+      "w": 280,
+      "h": 40,
+      "scale_pct": 100
+    },
+    "tray": {
+      "x": 610,
+      "y": 570,
+      "w": 140,
+      "h": 300,
+      "scale_pct": 100
+    },
+    "rosemary": {
+      "x": 600,
+      "y": 380,
+      "w": 90,
+      "h": 70,
+      "scale_pct": 100
+    },
+    "garlic": {
+      "x": 600,
+      "y": 490,
+      "w": 90,
+      "h": 80,
+      "scale_pct": 100
+    },
+    "butter": {
+      "x": 600,
+      "y": 600,
+      "w": 80,
+      "h": 70,
+      "scale_pct": 100
+    },
+    "plate": {
+      "x": 360,
+      "y": 960,
+      "w": 240,
+      "h": 200,
+      "scale_pct": 100
+    },
+    "tongs": {
+      "x": 175,
+      "y": 565,
+      "w": 70,
+      "h": 70,
+      "scale_pct": 100
+    },
+    "pause": {
+      "x": 65,
+      "y": 78,
+      "w": 68,
+      "h": 68,
+      "scale_pct": 100
+    },
+    "heat_clock": {
+      "x": 230,
+      "y": 288,
+      "w": 90,
+      "h": 90,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "serve_fork_spot": {
+      "x": 214,
+      "y": 790,
+      "w": 44,
+      "h": 170,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "serve_knife_spot": {
+      "x": 520,
+      "y": 792,
+      "w": 44,
+      "h": 191,
+      "angle": 0,
+      "scale_pct": 116
+    },
+    "serve_glass": {
+      "x": 596,
+      "y": 716,
+      "w": 80,
+      "h": 140,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "serve_customer": {
+      "x": 360,
+      "y": 484,
+      "w": 310,
+      "h": 384,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "serve_bottle": {
+      "x": 468,
+      "y": 976,
+      "w": 62,
+      "h": 184,
+      "angle": 0,
+      "scale_pct": 86
+    },
+    "serve_board": {
+      "x": 360,
+      "y": 1012,
+      "w": 470,
+      "h": 236,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "serve_fork": {
+      "x": 316,
+      "y": 1004,
+      "w": 40,
+      "h": 154,
+      "angle": 0,
+      "scale_pct": 91
+    },
+    "serve_knife": {
+      "x": 222,
+      "y": 1004,
+      "w": 42,
+      "h": 188,
+      "angle": 0,
+      "scale_pct": 111
+    },
+    "garden_sack_lettuce": {
+      "x": 550,
+      "y": 1003,
+      "w": 238,
+      "h": 242,
+      "angle": 0,
+      "scale_pct": 95
+    },
+    "garden_lettuce_0": {
+      "x": 113,
+      "y": 796,
+      "w": 222,
+      "h": 200,
+      "angle": 0,
+      "scale_pct": 148
+    },
+    "garden_lettuce_1": {
+      "x": 370,
+      "y": 785,
+      "w": 222,
+      "h": 200,
+      "angle": 0,
+      "scale_pct": 148
+    },
+    "garden_lettuce_2": {
+      "x": 604,
+      "y": 782,
+      "w": 222,
+      "h": 200,
+      "angle": 0,
+      "scale_pct": 148
+    },
+    "garden_sack_tomato": {
+      "x": 595,
+      "y": 965,
+      "w": 215,
+      "h": 225,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_sack_cucumber": {
+      "x": 442,
+      "y": 1056,
+      "w": 215,
+      "h": 225,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_tomato_0": {
+      "x": 221,
+      "y": 989,
+      "w": 82,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_tomato_1": {
+      "x": 39,
+      "y": 756,
+      "w": 82,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_tomato_2": {
+      "x": 238,
+      "y": 727,
+      "w": 82,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_tomato_3": {
+      "x": 169,
+      "y": 893,
+      "w": 82,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_tomato_4": {
+      "x": 150,
+      "y": 775,
+      "w": 82,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_tomato_5": {
+      "x": 250,
+      "y": 430,
+      "w": 82,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_cucumber_0": {
+      "x": 407,
+      "y": 435,
+      "w": 80,
+      "h": 159,
+      "angle": 0,
+      "scale_pct": 148
+    },
+    "garden_cucumber_1": {
+      "x": 567,
+      "y": 611,
+      "w": 80,
+      "h": 178,
+      "angle": 0,
+      "scale_pct": 148
+    },
+    "garden_cucumber_2": {
+      "x": 398,
+      "y": 687,
+      "w": 82,
+      "h": 132,
+      "angle": 0,
+      "scale_pct": 152
+    },
+    "garden_cucumber_3": {
+      "x": 596,
+      "y": 725,
+      "w": 54,
+      "h": 132,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_cucumber_4": {
+      "x": 536,
+      "y": 805,
+      "w": 54,
+      "h": 132,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "garden_sackitem_cucumber_1": {
+      "x": 384,
+      "y": 1006,
+      "w": 79,
+      "h": 142,
+      "angle": -23,
+      "scale_pct": 247
+    },
+    "garden_sackitem_cucumber_0": {
+      "x": 436,
+      "y": 1000,
+      "w": 75,
+      "h": 144,
+      "angle": -18,
+      "scale_pct": 221
+    },
+    "garden_sackitem_cucumber_2": {
+      "x": 486,
+      "y": 1000,
+      "w": 75,
+      "h": 162,
+      "angle": -11,
+      "scale_pct": 234
+    },
+    "garden_sackitem_tomato_3": {
+      "x": 597,
+      "y": 882,
+      "w": 62,
+      "h": 65,
+      "angle": -3,
+      "scale_pct": 111
+    },
+    "garden_sackitem_tomato_0": {
+      "x": 595,
+      "y": 904,
+      "w": 65,
+      "h": 62,
+      "angle": 3,
+      "scale_pct": 100
+    },
+    "garden_sackitem_tomato_1": {
+      "x": 553,
+      "y": 904,
+      "w": 63,
+      "h": 60,
+      "angle": -8,
+      "scale_pct": 105
+    },
+    "garden_sackitem_tomato_2": {
+      "x": 637,
+      "y": 904,
+      "w": 63,
+      "h": 60,
+      "angle": 9,
+      "scale_pct": 105
+    },
+    "garden_sackitem_cucumber_3": {
+      "x": 417,
+      "y": 994,
+      "w": 30,
+      "h": 80,
+      "angle": -6,
+      "scale_pct": 100
+    },
+    "garden_sackitem_cucumber_4": {
+      "x": 451,
+      "y": 994,
+      "w": 30,
+      "h": 80,
+      "angle": 7,
+      "scale_pct": 100
+    },
+    "kitchen_bg": {
+      "x": 360,
+      "y": 640,
+      "w": 718,
+      "h": 1277,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_sink_target": {
+      "x": 448,
+      "y": 358,
+      "w": 350,
+      "h": 240,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_board_target": {
+      "x": 245,
+      "y": 735,
+      "w": 410,
+      "h": 279,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_faucet": {
+      "x": 570,
+      "y": 211,
+      "w": 51,
+      "h": 51,
+      "angle": 0,
+      "scale_pct": 134
+    },
+    "kitchen_rack_lettuce": {
+      "x": 164,
+      "y": 332,
+      "w": 171,
+      "h": 161,
+      "angle": 89,
+      "scale_pct": 95
+    },
+    "kitchen_rack_tomato": {
+      "x": 145,
+      "y": 404,
+      "w": 95,
+      "h": 90,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_rack_cucumber": {
+      "x": 150,
+      "y": 474,
+      "w": 96,
+      "h": 190,
+      "angle": 66,
+      "scale_pct": 135
+    },
+    "kitchen_wash_veg": {
+      "x": 448,
+      "y": 358,
+      "w": 120,
+      "h": 115,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_board_cucumber": {
+      "x": 238,
+      "y": 731,
+      "w": 342,
+      "h": 148,
+      "angle": 0,
+      "scale_pct": 137
+    },
+    "kitchen_board_tomato": {
+      "x": 245,
+      "y": 730,
+      "w": 137,
+      "h": 137,
+      "angle": 0,
+      "scale_pct": 105
+    },
+    "kitchen_board_lettuce": {
+      "x": 240,
+      "y": 733,
+      "w": 240,
+      "h": 180,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_board_veg": {
+      "x": 245,
+      "y": 730,
+      "w": 190,
+      "h": 170,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_knife": {
+      "x": 590,
+      "y": 735,
+      "w": 66,
+      "h": 236,
+      "angle": 0,
+      "scale_pct": 122
+    },
+    "kitchen_plate_lettuce": {
+      "x": 106,
+      "y": 1040,
+      "w": 172,
+      "h": 161,
+      "angle": 0,
+      "scale_pct": 127
+    },
+    "kitchen_plate_tomato": {
+      "x": 374,
+      "y": 1040,
+      "w": 172,
+      "h": 161,
+      "angle": 0,
+      "scale_pct": 127
+    },
+    "kitchen_plate_cucumber": {
+      "x": 605,
+      "y": 1040,
+      "w": 172,
+      "h": 161,
+      "angle": 0,
+      "scale_pct": 127
+    },
+    "kitchen_slices_lettuce": {
+      "x": 106,
+      "y": 1040,
+      "w": 134,
+      "h": 134,
+      "angle": 0,
+      "scale_pct": 128
+    },
+    "kitchen_slices_tomato": {
+      "x": 374,
+      "y": 1040,
+      "w": 89,
+      "h": 78,
+      "angle": 0,
+      "scale_pct": 89
+    },
+    "kitchen_slices_cucumber": {
+      "x": 604,
+      "y": 1040,
+      "w": 90,
+      "h": 78,
+      "angle": 0,
+      "scale_pct": 90
+    },
+    "kitchen_stopper": {
+      "x": 668,
+      "y": 504,
+      "w": 67,
+      "h": 59,
+      "angle": 0,
+      "scale_pct": 91
+    },
+    "kitchen_knob": {
+      "x": 669,
+      "y": 431,
+      "w": 66,
+      "h": 66,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "kitchen_soak_cucumber": {
+      "x": 513,
+      "y": 332,
+      "w": 98,
+      "h": 227,
+      "angle": 62,
+      "scale_pct": 175
+    },
+    "kitchen_water": {
+      "x": 444,
+      "y": 397,
+      "w": 375,
+      "h": 310,
+      "angle": 0,
+      "scale_pct": 109,
+      "corners": {
+        "tl": [
+          0,
+          0
+        ],
+        "tr": [
+          0,
+          0
+        ],
+        "br": [
+          0,
+          0
+        ],
+        "bl": [
+          0,
+          0
+        ]
+      }
+    },
+    "kitchen_stopper_seated": {
+      "x": 448,
+      "y": 438,
+      "w": 84,
+      "h": 71,
+      "angle": 0,
+      "scale_pct": 117
+    },
+    "kitchen_drain": {
+      "x": 448,
+      "y": 438,
+      "w": 67,
+      "h": 59,
+      "angle": 0,
+      "scale_pct": 105
+    },
+    "kitchen_soak_lettuce": {
+      "x": 353,
+      "y": 391,
+      "w": 168,
+      "h": 151,
+      "angle": 2,
+      "scale_pct": 134
+    },
+    "kitchen_soak_tomato": {
+      "x": 541,
+      "y": 466,
+      "w": 100,
+      "h": 100,
+      "angle": 0,
+      "scale_pct": 122
+    },
+    "egg_tray": {
+      "x": 360,
+      "y": 262,
+      "w": 340,
+      "h": 170,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "egg_tray_egg_0": {
+      "x": 298,
+      "y": 259,
+      "w": 110,
+      "h": 97,
+      "angle": 0,
+      "scale_pct": 122
+    },
+    "egg_tray_egg_1": {
+      "x": 422,
+      "y": 259,
+      "w": 105,
+      "h": 92,
+      "angle": 179,
+      "scale_pct": 117
+    },
+    "egg_pan_egg": {
+      "x": 357,
+      "y": 578,
+      "w": 150,
+      "h": 130,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "egg_holder": {
+      "x": 363,
+      "y": 1020,
+      "w": 222,
+      "h": 106,
+      "angle": 0,
+      "scale_pct": 89
+    },
+    "egg_spatula": {
+      "x": 632,
+      "y": 599,
+      "w": 96,
+      "h": 250,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "toast_bread_2": {
+      "x": 251,
+      "y": 930,
+      "w": 116,
+      "h": 120,
+      "angle": -2,
+      "scale_pct": 100
+    },
+    "toast_plate": {
+      "x": 360,
+      "y": 939,
+      "w": 430,
+      "h": 320,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "toast_toaster": {
+      "x": 360,
+      "y": 550,
+      "w": 375,
+      "h": 364,
+      "angle": 0,
+      "scale_pct": 110
+    },
+    "toast_slot": {
+      "x": 360,
+      "y": 454,
+      "w": 225,
+      "h": 46,
+      "angle": 0,
+      "scale_pct": 110
+    },
+    "toast_slot2": {
+      "x": 360,
+      "y": 526,
+      "w": 225,
+      "h": 44,
+      "angle": 0,
+      "scale_pct": 110
+    },
+    "toast_button": {
+      "x": 360,
+      "y": 612,
+      "w": 102,
+      "h": 102,
+      "angle": 0,
+      "scale_pct": 111
+    },
+    "toast_bread_0": {
+      "x": 472,
+      "y": 937,
+      "w": 116,
+      "h": 117,
+      "angle": 2,
+      "scale_pct": 100
+    },
+    "toast_bread_1": {
+      "x": 390,
+      "y": 934,
+      "w": 116,
+      "h": 120,
+      "angle": 2,
+      "scale_pct": 100
+    },
+    "toast_bread_3": {
+      "x": 320,
+      "y": 930,
+      "w": 116,
+      "h": 120,
+      "angle": -2,
+      "scale_pct": 100
+    },
+    "toast_clock": {
+      "x": 360,
+      "y": 271,
+      "w": 96,
+      "h": 96,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_toast_tray": {
+      "x": 360,
+      "y": 182,
+      "w": 520,
+      "h": 240,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_egg_tray": {
+      "x": 360,
+      "y": 411,
+      "w": 310,
+      "h": 150,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_lettuce": {
+      "x": 138,
+      "y": 611,
+      "w": 180,
+      "h": 180,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_cucumber": {
+      "x": 360,
+      "y": 610,
+      "w": 180,
+      "h": 180,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_tomato": {
+      "x": 580,
+      "y": 610,
+      "w": 180,
+      "h": 180,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_plate_0": {
+      "x": 189,
+      "y": 902,
+      "w": 310,
+      "h": 310,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_plate_1": {
+      "x": 531,
+      "y": 902,
+      "w": 310,
+      "h": 310,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_cucumber_slice_2": {
+      "x": 375,
+      "y": 611,
+      "w": 58,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 73
+    },
+    "asm_cucumber_slice_1": {
+      "x": 345,
+      "y": 611,
+      "w": 58,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 73
+    },
+    "asm_sandwich_bread": {
+      "x": 189,
+      "y": 903,
+      "w": 221,
+      "h": 226,
+      "angle": 0,
+      "scale_pct": 103
+    },
+    "asm_sandwich_bread_1": {
+      "x": 535,
+      "y": 906,
+      "w": 226,
+      "h": 236,
+      "angle": 0,
+      "scale_pct": 105
+    },
+    "asm_toast_bread_0": {
+      "x": 258,
+      "y": 180,
+      "w": 185,
+      "h": 192,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_toast_bread_1": {
+      "x": 326,
+      "y": 180,
+      "w": 185,
+      "h": 192,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_toast_bread_2": {
+      "x": 394,
+      "y": 180,
+      "w": 185,
+      "h": 192,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_toast_bread_3": {
+      "x": 462,
+      "y": 180,
+      "w": 185,
+      "h": 192,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "asm_cucumber_slice_3": {
+      "x": 405,
+      "y": 612,
+      "w": 52,
+      "h": 52,
+      "angle": 0,
+      "scale_pct": 66
+    },
+    "asm_cucumber_slice_0": {
+      "x": 317,
+      "y": 612,
+      "w": 55,
+      "h": 55,
+      "angle": 0,
+      "scale_pct": 70
+    },
+    "asm_tomato_slice_2": {
+      "x": 595,
+      "y": 611,
+      "w": 57,
+      "h": 57,
+      "angle": 0,
+      "scale_pct": 72
+    },
+    "asm_tomato_slice_1": {
+      "x": 565,
+      "y": 611,
+      "w": 58,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 73
+    },
+    "asm_tomato_slice_0": {
+      "x": 535,
+      "y": 612,
+      "w": 58,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 73
+    },
+    "asm_tomato_slice_3": {
+      "x": 625,
+      "y": 612,
+      "w": 58,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 73
+    },
+    "asm_stack_top": {
+      "x": 191,
+      "y": 900,
+      "w": 200,
+      "h": 204,
+      "angle": 0,
+      "scale_pct": 90
+    },
+    "asm_stack_egg": {
+      "x": 184,
+      "y": 895,
+      "w": 217,
+      "h": 182,
+      "angle": 0,
+      "scale_pct": 114
+    },
+    "asm_tower": {
+      "x": 189,
+      "y": 883,
+      "w": 273,
+      "h": 297,
+      "angle": 0,
+      "scale_pct": 101
+    },
+    "asm_tower_1": {
+      "x": 535,
+      "y": 885,
+      "w": 278,
+      "h": 309,
+      "angle": 0,
+      "scale_pct": 101
+    },
+    "asm_stack_lettuce": {
+      "x": 190,
+      "y": 898,
+      "w": 265,
+      "h": 265,
+      "angle": 0,
+      "scale_pct": 107
+    },
+    "asm_stack_cuc1": {
+      "x": 138,
+      "y": 853,
+      "w": 100,
+      "h": 98,
+      "angle": 0,
+      "scale_pct": 139
+    },
+    "asm_stack_cuc2": {
+      "x": 236,
+      "y": 945,
+      "w": 100,
+      "h": 98,
+      "angle": 0,
+      "scale_pct": 139
+    },
+    "asm_stack_tom1": {
+      "x": 133,
+      "y": 969,
+      "w": 100,
+      "h": 98,
+      "angle": 0,
+      "scale_pct": 132
+    },
+    "asm_stack_tom2": {
+      "x": 246,
+      "y": 844,
+      "w": 100,
+      "h": 98,
+      "angle": 0,
+      "scale_pct": 132
+    },
+    "salad_bg": {
+      "x": 360,
+      "y": 642,
+      "w": 720,
+      "h": 1280,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_tomato": {
+      "x": 89,
+      "y": 314,
+      "w": 93,
+      "h": 88,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_onion": {
+      "x": 196,
+      "y": 316,
+      "w": 96,
+      "h": 158,
+      "angle": 1,
+      "scale_pct": 81
+    },
+    "salad_cucumber": {
+      "x": 167,
+      "y": 397,
+      "w": 88,
+      "h": 172,
+      "angle": 65,
+      "scale_pct": 122
+    },
+    "salad_pepper": {
+      "x": 194,
+      "y": 479,
+      "w": 105,
+      "h": 122,
+      "angle": 0,
+      "scale_pct": 105
+    },
+    "salad_parsley": {
+      "x": 94,
+      "y": 466,
+      "w": 128,
+      "h": 100,
+      "angle": 45,
+      "scale_pct": 100
+    },
+    "salad_soak_tomato": {
+      "x": 343,
+      "y": 326,
+      "w": 105,
+      "h": 105,
+      "angle": 0,
+      "scale_pct": 128
+    },
+    "salad_soak_onion": {
+      "x": 555,
+      "y": 325,
+      "w": 110,
+      "h": 123,
+      "angle": 0,
+      "scale_pct": 125
+    },
+    "salad_soak_cucumber": {
+      "x": 450,
+      "y": 408,
+      "w": 103,
+      "h": 118,
+      "angle": 69,
+      "scale_pct": 161
+    },
+    "salad_soak_pepper": {
+      "x": 334,
+      "y": 475,
+      "w": 110,
+      "h": 120,
+      "angle": 0,
+      "scale_pct": 134
+    },
+    "salad_soak_parsley": {
+      "x": 548,
+      "y": 474,
+      "w": 187,
+      "h": 183,
+      "angle": 0,
+      "scale_pct": 180
+    },
+    "salad_board_tomato": {
+      "x": 245,
+      "y": 730,
+      "w": 147,
+      "h": 147,
+      "angle": 0,
+      "scale_pct": 105
+    },
+    "salad_board_onion": {
+      "x": 245,
+      "y": 730,
+      "w": 156,
+      "h": 156,
+      "angle": 0,
+      "scale_pct": 116
+    },
+    "salad_board_cucumber": {
+      "x": 245,
+      "y": 730,
+      "w": 122,
+      "h": 281,
+      "angle": 70,
+      "scale_pct": 128
+    },
+    "salad_board_pepper": {
+      "x": 245,
+      "y": 730,
+      "w": 146,
+      "h": 158,
+      "angle": 0,
+      "scale_pct": 104
+    },
+    "salad_board_parsley": {
+      "x": 245,
+      "y": 730,
+      "w": 191,
+      "h": 151,
+      "angle": 0,
+      "scale_pct": 116
+    },
+    "salad_board": {
+      "x": 245,
+      "y": 735,
+      "w": 410,
+      "h": 280,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_knife": {
+      "x": 590,
+      "y": 735,
+      "w": 66,
+      "h": 236,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_plate_pepper": {
+      "x": 214,
+      "y": 1028,
+      "w": 175,
+      "h": 167,
+      "angle": 0,
+      "scale_pct": 83
+    },
+    "salad_plate_cucumber": {
+      "x": 608,
+      "y": 1172,
+      "w": 175,
+      "h": 167,
+      "angle": 0,
+      "scale_pct": 83
+    },
+    "salad_plate_tomato": {
+      "x": 370,
+      "y": 1164,
+      "w": 175,
+      "h": 167,
+      "angle": 0,
+      "scale_pct": 83
+    },
+    "salad_plate_onion": {
+      "x": 101,
+      "y": 1170,
+      "w": 175,
+      "h": 167,
+      "angle": 0,
+      "scale_pct": 83
+    },
+    "salad_plate_parsley": {
+      "x": 506,
+      "y": 1021,
+      "w": 175,
+      "h": 167,
+      "angle": 0,
+      "scale_pct": 83
+    },
+    "salad_served_pepper": {
+      "x": 214,
+      "y": 1028,
+      "w": 132,
+      "h": 132,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_served_cucumber": {
+      "x": 608,
+      "y": 1172,
+      "w": 142,
+      "h": 116,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_served_tomato": {
+      "x": 370,
+      "y": 1164,
+      "w": 142,
+      "h": 128,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_served_onion": {
+      "x": 101,
+      "y": 1170,
+      "w": 110,
+      "h": 105,
+      "angle": 0,
+      "scale_pct": 83
+    },
+    "salad_served_parsley": {
+      "x": 506,
+      "y": 1021,
+      "w": 156,
+      "h": 118,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_dressing_bg": {
+      "x": 360,
+      "y": 640,
+      "w": 720,
+      "h": 1280,
+      "angle": 0
+    },
+    "salad_dress_plate_pepper": {
+      "x": 100,
+      "y": 786,
+      "w": 170,
+      "h": 155,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_dress_food_pepper": {
+      "x": 100,
+      "y": 784,
+      "w": 107,
+      "h": 91,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "salad_dress_plate_cucumber": {
+      "x": 104,
+      "y": 1002,
+      "w": 170,
+      "h": 155,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_dress_food_cucumber": {
+      "x": 104,
+      "y": 1000,
+      "w": 114,
+      "h": 82,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "salad_dress_plate_tomato": {
+      "x": 532,
+      "y": 1002,
+      "w": 170,
+      "h": 154,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_dress_food_tomato": {
+      "x": 532,
+      "y": 1000,
+      "w": 103,
+      "h": 92,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_dress_plate_onion": {
+      "x": 318,
+      "y": 787,
+      "w": 170,
+      "h": 154,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_dress_food_onion": {
+      "x": 318,
+      "y": 785,
+      "w": 107,
+      "h": 92,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "salad_dress_plate_parsley": {
+      "x": 322,
+      "y": 1003,
+      "w": 170,
+      "h": 154,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "salad_dress_food_parsley": {
+      "x": 322,
+      "y": 1001,
+      "w": 113,
+      "h": 85,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "salad_dress_salt": {
+      "x": 474,
+      "y": 766,
+      "w": 82,
+      "h": 128,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_dress_pepper": {
+      "x": 566,
+      "y": 756,
+      "w": 92,
+      "h": 136,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "salad_dress_spoon": {
+      "x": 560,
+      "y": 844,
+      "w": 58,
+      "h": 192,
+      "angle": -90,
+      "scale_pct": 63
+    },
+    "salad_dress_bowl": {
+      "x": 367,
+      "y": 480,
+      "w": 353,
+      "h": 285,
+      "angle": 0,
+      "scale_pct": 110
+    },
+    "salad_dress_bowl_limit": {
+      "x": 368,
+      "y": 458,
+      "w": 335,
+      "h": 192,
+      "angle": 0,
+      "scale_pct": 129
+    },
+    "salad_dress_bowl_pepper": {
+      "x": 377,
+      "y": 510,
+      "w": 150,
+      "h": 93,
+      "angle": 0,
+      "scale_pct": 130
+    },
+    "salad_dress_bowl_cucumber": {
+      "x": 314,
+      "y": 445,
+      "w": 161,
+      "h": 97,
+      "angle": 0,
+      "scale_pct": 140
+    },
+    "salad_dress_bowl_tomato": {
+      "x": 429,
+      "y": 505,
+      "w": 120,
+      "h": 98,
+      "angle": 0,
+      "scale_pct": 104
+    },
+    "salad_dress_bowl_onion": {
+      "x": 305,
+      "y": 501,
+      "w": 118,
+      "h": 95,
+      "angle": 0,
+      "scale_pct": 103
+    },
+    "salad_dress_bowl_parsley": {
+      "x": 415,
+      "y": 433,
+      "w": 126,
+      "h": 126,
+      "angle": 0,
+      "scale_pct": 110
+    },
+    "salad_dress_corn": {
+      "x": 659,
+      "y": 760,
+      "w": 73,
+      "h": 142,
+      "angle": 0,
+      "scale_pct": 51
+    },
+    "salad_dress_corn_top": {
+      "x": 659,
+      "y": 726,
+      "w": 76,
+      "h": 52,
+      "angle": 0,
+      "scale_pct": 69
+    },
+    "salad_dress_empty_plate": {
+      "x": 95,
+      "y": 624,
+      "w": 146,
+      "h": 117,
+      "angle": 0,
+      "scale_pct": 64
+    },
+    "salad_dress_lemon": {
+      "x": 94,
+      "y": 622,
+      "w": 79,
+      "h": 83,
+      "angle": 3,
+      "scale_pct": 96
+    },
+    "salad_dress_wooden_spoon": {
+      "x": 627,
+      "y": 483,
+      "w": 97,
+      "h": 295,
+      "angle": 0,
+      "scale_pct": 135
+    },
+    "salad_dress_mix": {
+      "x": 369,
+      "y": 463,
+      "w": 339,
+      "h": 217,
+      "angle": 0,
+      "scale_pct": 141
+    },
+    "salad_dress_mix_clock": {
+      "x": 113,
+      "y": 436,
+      "w": 104,
+      "h": 104,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spaghetti_clock": {
+      "x": 356,
+      "y": 365,
+      "w": 96,
+      "h": 96,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spaghetti_pan": {
+      "x": 357,
+      "y": 571,
+      "w": 185,
+      "h": 174,
+      "angle": 0,
+      "scale_pct": 88
+    },
+    "spaghetti_water": {
+      "x": 357,
+      "y": 571,
+      "w": 183,
+      "h": 169,
+      "angle": 0,
+      "scale_pct": 109
+    },
+    "spaghetti_heat_circle": {
+      "x": 357,
+      "y": 571,
+      "w": 171,
+      "h": 159,
+      "angle": 0,
+      "scale_pct": 93
+    },
+    "spaghetti_stove": {
+      "x": 358,
+      "y": 636,
+      "w": 278,
+      "h": 366,
+      "angle": 0,
+      "scale_pct": 93
+    },
+    "spaghetti_power": {
+      "x": 433,
+      "y": 701,
+      "w": 67,
+      "h": 63,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spaghetti_noodles": {
+      "x": 357,
+      "y": 571,
+      "w": 167,
+      "h": 159,
+      "angle": 0,
+      "scale_pct": 88
+    },
+    "spaghetti_pan_bundle": {
+      "x": 342,
+      "y": 568,
+      "w": 153,
+      "h": 92,
+      "angle": 87,
+      "scale_pct": 130
+    },
+    "spaghetti_pan_bundle_2": {
+      "x": 374,
+      "y": 566,
+      "w": 153,
+      "h": 92,
+      "angle": 85,
+      "scale_pct": 130
+    },
+    "spaghetti_pitcher": {
+      "x": 604,
+      "y": 555,
+      "w": 203,
+      "h": 222,
+      "angle": 0,
+      "scale_pct": 99
+    },
+    "spaghetti_tray": {
+      "x": 352,
+      "y": 914,
+      "w": 248,
+      "h": 143,
+      "angle": 180,
+      "scale_pct": 62
+    },
+    "spaghetti_bundle": {
+      "x": 353,
+      "y": 932,
+      "w": 213,
+      "h": 144,
+      "angle": 0,
+      "scale_pct": 118
+    },
+    "spaghetti_bundle_2": {
+      "x": 354,
+      "y": 890,
+      "w": 213,
+      "h": 144,
+      "angle": 0,
+      "scale_pct": 118
+    },
+    "spaghetti_bowl_noodles": {
+      "x": 601,
+      "y": 825,
+      "w": 218,
+      "h": 119,
+      "angle": 0,
+      "scale_pct": 109
+    },
+    "spaghetti_bowl": {
+      "x": 601,
+      "y": 833,
+      "w": 220,
+      "h": 297,
+      "angle": 0,
+      "scale_pct": 88
+    },
+    "spaghetti_salt": {
+      "x": 55,
+      "y": 525,
+      "w": 88,
+      "h": 226,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spaghetti_pepper": {
+      "x": 155,
+      "y": 522,
+      "w": 74,
+      "h": 158,
+      "angle": 0,
+      "scale_pct": 112
+    },
+    "spaghetti_serving_spoon": {
+      "x": 111,
+      "y": 820,
+      "w": 143,
+      "h": 294,
+      "angle": 0,
+      "scale_pct": 128
+    },
+    "spaghetti_spoon_noodles": {
+      "x": 107,
+      "y": 742,
+      "w": 159,
+      "h": 92,
+      "angle": -1,
+      "scale_pct": 173
+    },
+    "spag2_stove": {
+      "x": 351,
+      "y": 635,
+      "w": 300,
+      "h": 380,
+      "scale_pct": 100
+    },
+    "spag2_pan": {
+      "x": 351,
+      "y": 569,
+      "w": 197,
+      "h": 203,
+      "angle": 0,
+      "scale_pct": 79
+    },
+    "spag2_power": {
+      "x": 432,
+      "y": 706,
+      "w": 70,
+      "h": 70,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spag2_clock": {
+      "x": 351,
+      "y": 386,
+      "w": 90,
+      "h": 90,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spag2_oil": {
+      "x": 151,
+      "y": 601,
+      "w": 102,
+      "h": 274,
+      "angle": 0,
+      "scale_pct": 134
+    },
+    "spag2_salt": {
+      "x": 50,
+      "y": 535,
+      "w": 84,
+      "h": 120,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spag2_pepper": {
+      "x": 50,
+      "y": 678,
+      "w": 72,
+      "h": 126,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spag2_board": {
+      "x": 355,
+      "y": 925,
+      "w": 307,
+      "h": 199,
+      "angle": 0,
+      "scale_pct": 90
+    },
+    "spag2_knife": {
+      "x": 465,
+      "y": 927,
+      "w": 59,
+      "h": 212,
+      "angle": 0,
+      "scale_pct": 123
+    },
+    "spag2_board_onion": {
+      "x": 350,
+      "y": 925,
+      "w": 124,
+      "h": 88,
+      "angle": 0,
+      "scale_pct": 94
+    },
+    "spag2_board_garlic": {
+      "x": 362,
+      "y": 921,
+      "w": 124,
+      "h": 88,
+      "angle": 0,
+      "scale_pct": 94
+    },
+    "spag2_sharpening_steel": {
+      "x": 306,
+      "y": 949,
+      "w": 48,
+      "h": 220,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spag2_bowl": {
+      "x": 102,
+      "y": 915,
+      "w": 223,
+      "h": 178,
+      "angle": 0,
+      "scale_pct": 102
+    },
+    "spag2_pasta": {
+      "x": 100,
+      "y": 903,
+      "w": 223,
+      "h": 115,
+      "angle": 0,
+      "scale_pct": 141
+    },
+    "spag2_onion": {
+      "x": 554,
+      "y": 735,
+      "w": 74,
+      "h": 74,
+      "angle": 0,
+      "scale_pct": 77
+    },
+    "spag2_garlic": {
+      "x": 551,
+      "y": 646,
+      "w": 78,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 74
+    },
+    "spag2_plate": {
+      "x": 553,
+      "y": 735,
+      "w": 98,
+      "h": 88,
+      "angle": 0,
+      "scale_pct": 55
+    },
+    "spag2_plate_2": {
+      "x": 551,
+      "y": 642,
+      "w": 99,
+      "h": 90,
+      "angle": 0,
+      "scale_pct": 56
+    },
+    "spag2_onion_slices": {
+      "x": 551,
+      "y": 735,
+      "w": 72,
+      "h": 56,
+      "angle": 0,
+      "scale_pct": 64
+    },
+    "spag2_garlic_slices": {
+      "x": 551,
+      "y": 642,
+      "w": 72,
+      "h": 56,
+      "angle": 0,
+      "scale_pct": 64
+    },
+    "spag2_board_garlic_chopped": {
+      "x": 362,
+      "y": 921,
+      "w": 124,
+      "h": 88,
+      "angle": 0,
+      "scale_pct": 100
+    },
+    "spag2_crushed_tomatoes": {
+      "x": 559,
+      "y": 519,
+      "w": 103,
+      "h": 136,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "spag2_spatula": {
+      "x": 664,
+      "y": 584,
+      "w": 95,
+      "h": 255,
+      "angle": 180,
+      "scale_pct": 116
+    },
+    "spag2_serve_pasta": {
+      "x": 474,
+      "y": 889,
+      "w": 188,
+      "h": 169,
+      "angle": 0,
+      "scale_pct": 89
+    },
+    "spag2_serve_plate": {
+      "x": 471,
+      "y": 889,
+      "w": 253,
+      "h": 236,
+      "angle": 0,
+      "scale_pct": 77
+    },
+    "menu_dish_2": {
+      "x": 241,
+      "y": 1089,
+      "w": 243,
+      "h": 162,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "menu_badge_2": {
+      "x": 157,
+      "y": 1021,
+      "w": 90,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "menu_dish_4": {
+      "x": 509,
+      "y": 1094,
+      "w": 243,
+      "h": 162,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "menu_badge_4": {
+      "x": 425,
+      "y": 1026,
+      "w": 90,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "menu_dish_1": {
+      "x": 161,
+      "y": 918,
+      "w": 243,
+      "h": 162,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "menu_badge_1": {
+      "x": 77,
+      "y": 850,
+      "w": 90,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "menu_dish_3": {
+      "x": 574,
+      "y": 926,
+      "w": 243,
+      "h": 162,
+      "angle": 0,
+      "scale_pct": 81
+    },
+    "menu_badge_3": {
+      "x": 490,
+      "y": 858,
+      "w": 90,
+      "h": 58,
+      "angle": 0,
+      "scale_pct": 82
+    },
+    "menu_logo": {
+      "x": 356,
+      "y": 141,
+      "w": 638,
+      "h": 263,
+      "angle": 0,
+      "scale_pct": 142
+    }
+  },
+  "restaurant_mat": {
+    "enabled": true,
+    "interactive_slide": true,
+    "x": 0,
+    "y": 642,
+    "width": 720,
+    "height": 240,
+    "roll_radius": 36,
+    "check_size": 30,
+    "color_light": "#FBE4E7",
+    "color_mid": "#EEA2A6",
+    "color_dark": "#DC7E85",
+    "outline_color": "#85363B",
+    "animate_unroll": true,
+    "unroll_delay": 0.15,
+    "unroll_seconds": 0.9,
+    "table_top": {
+      "x": 0,
+      "y": 595,
+      "w": 720,
+      "h": 310
+    }
+  },
+  "appearance": {
+    "palette": "warm_cream_orange_red",
+    "table_pattern": "beige_grid",
+    "table_cutlery_right": "spoon"
+  },
+  "settings": {
+    "sound_enabled": true,
+    "tutorial_enabled": true
+  }
+}

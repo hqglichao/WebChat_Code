@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAEF43A76XMTFC7SA154EBS3",
+  "title": "Minecraft Earth 616",
+  "url": "https://www.astrocade.com/games/minecraft-earth-616/01MAEF43A76XMTFC7SA154EBS3",
+  "rank": 10,
+  "creator": "Karas10",
+  "category": "trending",
+  "description": "Build, mine and craft on Earth 616, then launch the giant rocket to a detailed low-gravity Moon with its own Artemis Base, rover and craters!",
+  "metrics": {
+    "plays": 36050
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/97b55e65ba934b60a3ab2f6d9cefefe2.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Minecraft-Earth-616_01MAEF43A76X/bundle",
+    "downloaded_assets": 61,
+    "failed_assets": 0,
+    "total_bytes": 2839330
+  },
+  "errors": []
+}

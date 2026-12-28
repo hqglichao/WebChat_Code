@@ -1,0 +1,18 @@
+{
+  "physics": {
+    "gravity": 1,
+    "damageMultiplier": 1
+  },
+  "steve": {
+    "maxHealth": 100,
+    "spawnX": 360,
+    "talkative": true,
+    "voice": true
+  },
+  "box": {
+    "woodColor": "#8a5a2b"
+  },
+  "audio": {
+    "music": true
+  }
+}

@@ -1,0 +1,897 @@
+{
+  "grass_block_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/grass_block_top_07ecc93a-7475-4d35-a9b7-ceff66f5c0fe.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the top face of a grass block, classic Minecraft style. Use bright, vibrant green (#7CBD6B) with subtle darker green pixel variations for grass blades. Professional game-ready texture, 16-bit aesthetic, seamless tiling in all directions.",
+    "description": "32x32 pixel art texture for the top face of a grass block, vibrant green tiling texture.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "grass_block_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/grass_block_side_3618afa0-6495-48d6-96ec-df74e17d9614.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the side face of a grass block. Top half is bright green grass (#7CBD6B), bottom half is rich brown dirt (#8B6F47) with a clear horizontal division. Pixelated low-resolution aesthetic, seamless horizontal tiling.",
+    "description": "32x32 pixel art texture for the side of a grass block, split between green grass and brown dirt.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "dirt_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dirt_block_16a1d0a3-9787-48fc-9068-8fffe85e89e7.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a dirt block, classic Minecraft style. Rich, warm brown (#8B6F47) with darker and lighter brown pixel variations and small pebbles. Seamlessly tileable in all directions, pixelated texture.",
+    "description": "32x32 pixel art texture for a dirt block, rich warm brown with soil variations.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "stone_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/stone_block_3ece74ca-6f5f-4103-9408-5998594b7f39.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a stone block, classic Minecraft style. Medium gray (#7F7F7F) with rocky texture, subtle cracks, and pixelated shading. Seamlessly tileable in all directions.",
+    "description": "32x32 pixel art texture for a stone block, medium gray with rocky variations.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wood_planks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wood_planks_7b466938-b356-42f1-a3f2-bf4d924cb0ac.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for wood planks, classic Minecraft style. Warm oak brown (#9C7F4E) with horizontal plank lines and wood grain details. Seamlessly tileable in all directions, pixelated aesthetic.",
+    "description": "32x32 pixel art texture for wooden planks, warm oak brown with grain lines.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wood_log_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wood_log_top_83d9205f-23a0-4bfd-96f5-55f0e330e64d.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the top face of a wood log. Circular tree ring pattern in warm browns (#9C7F4E) with darker concentric rings. Classic pixelated voxel game aesthetic.",
+    "description": "32x32 pixel art texture for the top face of a tree log showing concentric rings.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wood_log_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wood_log_side_99ead251-5dbd-43ca-8a1d-0e9515cbcc89.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the side face of a wood log. Vertical bark texture in warm brown (#9C7F4E) with darker vertical lines and rough bark details. Seamlessly tiling vertically.",
+    "description": "32x32 pixel art texture for the bark side of a tree log, tiling vertically.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sand_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/sand_block_8113a60a-06da-4b6f-ba58-cfd9fa3e94e4.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a sand block. Light yellow-tan (#E0D8A7) with grainy pixel variations. Seamlessly tileable in all directions, low-resolution pixel art style.",
+    "description": "32x32 pixel art texture for a sand block, light yellow-tan and grainy.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "glass_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/glass_block_a839a446-7322-4d3f-b5d1-c2d4e26698a6.webp",
+    "type": "image",
+    "prompt": "Modify the existing glass block texture to be highly transparent. Create a 32x32 pixel art glass tile with a crisp 1-2 pixel cyan border frame. The center should be a very faint, semi-transparent light cyan tint. Add bright white diagonal reflection glare streaks across the face. The final result must be see-through and match the classic voxel game aesthetic of image 1.",
+    "description": "A transparent, see-through glass block texture with a cyan frame and white glare streaks.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      832,
+      801
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "leaves_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/leaves_block_b4a976d1-ff49-4e08-839c-4b015163e7f0.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for tree leaves. Vibrant green with dark green pixel clusters suggesting dense foliage. Seamlessly tileable in all directions, pixelated game-ready texture.",
+    "description": "32x32 pixel art texture for tree foliage, dense green and tiling.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_1": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_1_0eb71250-c625-4ce2-b680-e207595c324d.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art sprite for early-stage wheat growth. Small, light green sprouts emerging from the ground. Transparent background, low-resolution, clean pixel art.",
+    "description": "Transparent pixel art texture for newly sprouted wheat seeds.",
+    "subtype": "object",
+    "aspect_ratio": [
+      634,
+      637
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_2": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_2_e0050566-4d56-4416-8ef7-91e4d5ac6485.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art sprite for mid-stage wheat growth. Medium-height bright green stalks, more developed than stage 1. Transparent background, clean pixel edges.",
+    "description": "Transparent pixel art texture for mid-growth green wheat stalks.",
+    "subtype": "object",
+    "aspect_ratio": [
+      574,
+      901
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wheat_stage_3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wheat_stage_3_cb991d5a-4884-42bb-be1a-18254616e7fc.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art sprite for fully grown wheat. Tall, golden-yellow stalks (#E5C100) with wheat heads at the top. Transparent background, vibrant pixel art.",
+    "description": "Transparent pixel art texture for fully grown golden-yellow wheat.",
+    "subtype": "object",
+    "aspect_ratio": [
+      548,
+      802
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cow_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cow_texture_81007909-cb2d-4aff-9329-89879dc3a002.webp",
+    "type": "image",
+    "prompt": "Generate a character texture sheet for a blocky 3D cow. Classic Minecraft layout featuring front, back, sides, top, and bottom faces. White body with black spots, friendly pixelated face with big eyes. 64x64 pixel layout resolution.",
+    "description": "Voxel-style texture map for a cow, featuring black and white spots.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1024,
+      1536
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pig_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/pig_texture_1d3ed277-f489-4b9f-9934-c1c74f7d3f87.webp",
+    "type": "image",
+    "prompt": "Generate a character texture sheet for a blocky 3D pig. Classic Minecraft layout showing all body/head faces. Bright pink color (#FFB6C1), simple cute pixelated facial features, snout, and eyes. 64x64 pixel layout resolution.",
+    "description": "Voxel-style texture map for a cute pink pig character.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chicken_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/chicken_texture_c43dfaab-d0d8-4dff-a7cb-2bbdb670e812.webp",
+    "type": "image",
+    "prompt": "Generate a character texture sheet for a blocky 3D chicken. Classic Minecraft layout showing all faces. White body, red comb on head, yellow beak, simple black pixel eyes. 64x64 pixel layout resolution.",
+    "description": "Voxel-style texture map for a white chicken with red comb and yellow beak.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "block_break_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/block_break_sound_ba0a5f1a-8827-4db5-a91c-e190cb165cee.mp3",
+    "type": "audio",
+    "prompt": "A short, punchy 'thunk' or 'crack' sound effect for breaking a block of dirt or stone. Satisfying tactile feedback, organic and slightly muffled, Minecraft-inspired, 8-bit aesthetic, clean tail, no background noise.",
+    "description": "A satisfying, earthy thud sound for mining or breaking voxel blocks.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.33,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "block_place_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/block_place_sound_475a6a41-64c5-4194-8367-919e8f1caadd.mp3",
+    "type": "audio",
+    "prompt": "A brief, solid 'thud' sound effect for placing a heavy object on grass. Firm, satisfying, and low-frequency, with a crisp initial impact. Designed for frequent UI/gameplay feedback, pixel-art game style.",
+    "description": "A firm, confirming thud for placing blocks on the world grid.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.45,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "grass_step_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/grass_step_sound_d84f7293-e635-41dd-b968-f6bc5e4cbc8b.mp3",
+    "type": "audio",
+    "prompt": "A very short, soft footstep sound on dry grass. Light rustling, organic texture, non-repetitive feel, gentle and subtle. Suitable for frequent layering during player movement in a 3D sandbox.",
+    "description": "A subtle, organic rustling sound for player movement on grass.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.69,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "ambient_music": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/ambient_music_d0eb6a42-988b-464e-ad9f-1fdb00e67083.mp3",
+    "type": "audio",
+    "prompt": "Calm, minimalist ambient music for a creative sandbox game. Gentle, lonely piano melody accompanied by soft, ethereal synth pads. Slow tempo, 70 BPM, C Major, peaceful and meditative atmosphere. No drums, no bass, no vocals. Seamlessly loopable, reminiscent of C418 style.",
+    "description": "Peaceful, meditative background music with soft piano and pads.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 90.04408163265306,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "cow_moo_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/cow_moo_sound_9401da26-8862-4507-9c3b-efca9eb1f365.mp3",
+    "type": "audio",
+    "prompt": "A friendly, low-pitched cow moo sound effect. Warm and gentle, non-threatening. A slight 'blocky' or digital texture to the audio to match a voxel art style. Natural decay.",
+    "description": "A warm, friendly cow moo with a slight lo-fi voxel quality.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.22,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "pig_oink_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/pig_oink_sound_ab865fba-d997-4046-a910-adfe8358477a.mp3",
+    "type": "audio",
+    "prompt": "A cute, short pig oink or grunt. Playful and friendly tone. Clear, dry recording with a slight pixelated audio quality. Suitable for a peaceful farm animal.",
+    "description": "A short, playful pig oink for environmental atmosphere.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.69,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "chicken_cluck_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/chicken_cluck_sound_25f5e5d6-2cf0-47fb-8dea-a1cb1e2f4973.mp3",
+    "type": "audio",
+    "prompt": "A gentle chicken clucking sound. Soft, rhythmic bird vocalization. Friendly and domestic vibe, clean audio with a slight lo-fi aesthetic to match 16-bit textures.",
+    "description": "A soft, rhythmic chicken cluck sound effect.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.87,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/water_block_f71e94cb-f23a-444a-9655-9b8b4af18c7a.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for water, designed for a Minecraft-style voxel game. The texture must be fully tileable on both horizontal and vertical axes. Use a vibrant, saturated cobalt blue palette with subtle cyan wave highlights and darker blue dappled patches. Maintain a strict 32x32 grid with clear, sharp pixels and no anti-aliasing or gradients. The style must match the existing pixel art blocks like grass_block_top and stone_block. Flat top-down perspective, game-ready asset.",
+    "description": "A 32x32 pixel art water texture for a voxel game, tiling seamlessly in all directions.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cobblestone_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cobblestone_block_a5cbda12-8307-49f9-951f-eb323a1465a0.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a cobblestone block, designed to be seamlessly tileable in both horizontal and vertical directions. The texture should feature irregular clustered rounded stones in varying shades of light, medium, and dark gray with darker mortar gaps. Use a crisp pixel grid with no anti-aliasing or gradients, ensuring a flat and blocky look. Match the style, pixel scale, and color palette of image 1 while ensuring it is clearly distinguishable as cobblestone. Professional quality game asset.",
+    "description": "A 32x32 pixel art texture for a cobblestone block, featuring clustered gray stones with mortar gaps.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gravel_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/gravel_block_88e07c0f-aaef-4fab-98c2-ef96a73cc448.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a gravel block, designed to be fully tileable horizontally and vertically. The texture should feature scattered small pebbles in warm grayish-brown tones including light beige-gray, medium gray, and dark brown-gray speckles on a grainy base. Use a crisp pixel grid with no anti-aliasing or gradients. Maintain a cheerful saturated palette to match the style of image 1 and image 2. The output should be a single flat texture tile, fully opaque.",
+    "description": "A 32x32 pixel art gravel texture for lake beds and paths, designed to tile seamlessly.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "snow_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/snow_block_48d4d7be-50ba-4a62-a6ab-1d08bc939aa3.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a snow block, designed for a Minecraft-style voxel game. The texture must be a near-white surface with very subtle pale blue and light gray speckles suggesting powdery snow. Ensure a crisp 32x32 pixel grid with no anti-aliasing and no gradients. The image must be fully opaque and seamlessly tiling on both horizontal and vertical axes. Match the cheerful, vibrant pixel art style and scale of the existing 'grass_block_top' and 'stone_block'.",
+    "description": "A 32x32 pixel art texture for a snow block, tiling seamlessly in all directions.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tnt_block_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/tnt_block_side_41d7f1b4-aca8-4b1b-af59-406a81c502fc.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the side face of a TNT block. The design should feature a bright saturated red body with subtle pixel noise. A horizontal off-white band runs across the middle third with bold, blocky dark-red pixel letters reading 'TNT' centered on it. Include thin darker red borders above and below the band. The texture must tile horizontally. Style must be flat, crisp, and vibrant to match the chunky 32-bit pixel aesthetic of stone_block and wood_planks. No gradients, no anti-aliasing.",
+    "description": "A 32x32 pixel art texture for the side of a TNT block, featuring a red body and a TNT label on a white band.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tnt_block_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/tnt_block_top_62f5f54d-f1b5-4857-b2ea-5726197a065a.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the top face of a TNT block. Use a bright red and crimson base that matches the color of tnt_block_side, with subtle darker red pixel noise for texture. In the center, include a dark gray circular cap approximately 12x12 pixels wide with a small light gray fuse nub in the very center. The corners and edges should be plain red to ensure it tiles seamlessly in both directions. Flat top-down view, no perspective, crisp hard pixel edges, no anti-aliasing, vibrant and cheerful style consistent with stone_block and sand_block. Fully opaque.",
+    "description": "A 32x32 pixel art texture for the top face of a TNT block, matching the existing voxel style.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "flint_and_steel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/flint_and_steel_d5e5806d-684f-42f0-a0bd-adbbbe65d7e8.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art item icon of a flint and steel on a transparent background. The icon should feature a gray curved steel striker loop on the lower-left and a dark gray-blue flint stone shard on the upper-right, positioned diagonally. Add small bright yellow and orange spark pixels between the two parts. Use a chunky pixel art style with thin dark outlines, flat side view, no anti-aliasing, and crisp edges. Ensure the style matches the cheerful and vibrant aesthetic of wheat_stage_3.",
+    "description": "A 32x32 pixel art item icon of a flint and steel for the game hotbar.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      881,
+      912
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "explosion_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/explosion_sound_d49d39b1-93a9-4fd5-9d23-ee8784b3354c.mp3",
+    "type": "audio",
+    "prompt": "A short, punchy TNT explosion sound effect for a friendly voxel building game. Features a deep, rounded low-frequency boom followed by a quick, crunchy debris tail of tumbling blocks. The sound has a subtle 8-bit / retro lo-fi texture to make it feel playful and non-violent. Sharp attack, no leading silence, ending with a clean decay of falling block sounds. Consistent with a cartoonish, block-based aesthetic.",
+    "description": "A playful, blocky TNT explosion sound effect with a crunchy debris tail for a voxel-based game.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.7,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "fuse_light_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/fuse_light_sound_f528d4be-6f53-4bc0-8c1e-9474b67677df.mp3",
+    "type": "audio",
+    "prompt": "Short one-shot sound effect for a retro voxel game: a crisp metallic flint strike 'shink' scrape spark immediately followed by a soft, tiny sizzling fuse hiss. Light, playful, lo-fi 8-bit aesthetic, high-frequency sizzle, quick decay, immediate attack with no leading silence, consistent with a friendly block-building world.",
+    "description": "A short, retro-style sound of a flint strike followed by a brief fuse hiss, used for lighting TNT.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "villager_hmm_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f3d78e4630284546bc4bd9a0a717bc8a.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f3d78e4630284546bc4bd9a0a717bc8a.ogg",
+    "animation": null
+  },
+  "iron_sword_item": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/iron_sword_item_de1b4015-1cd9-4b26-bd23-f935b2ab0caf.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art icon of an iron sword for a voxel game hotbar, matching the style of image 1. The sword should be oriented diagonally with the blade pointing to the upper-right and the brown wooden handle at the lower-left. The blade is light gray silver steel with a bright highlight edge and a dark gray outline. Small dark gray crossguard. Crisp, chunky pixels, no anti-aliasing, transparent background. Clean, polished game-ready asset.",
+    "description": "A 32x32 pixel art iron sword item icon for the game hotbar, oriented diagonally.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      987,
+      956
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "iron_pickaxe_item": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/iron_pickaxe_item_4abacf8b-b4a2-457b-8dcd-53ddf3082e8d.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art icon of an iron pickaxe for a voxel game hotbar. The asset should feature a light gray/silver metal pick head with two pointed tips and a brown wooden handle. Positioned diagonally with the head at the top-right and handle at the bottom-left. Use crisp, chunky pixels, no anti-aliasing, and a cheerful saturated palette. Transparent background. Match the visual style and pixel density of the flint_and_steel asset.",
+    "description": "A 32x32 pixel art iron pickaxe icon for the game hotbar and first-person view.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      887,
+      922
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sword_swing_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sword_swing_sound_bae11180-a8ca-4ca9-9536-0dddfd49dee8.mp3",
+    "type": "audio",
+    "prompt": "Short, light sword swing sound effect, quick airy 'whoosh' with a subtle retro 8-bit aesthetic. Low-fidelity voxel game character, non-violent and playful tone. Dry signal, no reverb tail, crisp and responsive for frequent player input, similar in style to classic block-building games.",
+    "description": "A light, retro-style sword swing whoosh for a playful voxel sandbox game.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.35,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "villager_hurt_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/villager_hurt_sound_62b57b11-4b32-4396-82e3-a537d3c6f6cc.mp3",
+    "type": "audio",
+    "prompt": "A short, one-shot cartoonish 'oof' vocalization for a blocky sandbox game NPC. A brief, surprised 'ugh!' hum, friendly and non-graphic. The sound should have a slight lo-fi crunch and retro digital aesthetic to match a voxel world. Dry recording with no reverb, similar in tone and character to a friendly 'hmm' sound. Quick 0.5s duration, comedic and lighthearted.",
+    "description": "Short comedic vocal grunt for a voxel villager NPC taking damage.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.76,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "farmland_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/farmland_block_d8bafb4c-8b8b-4acf-b236-72eb1e36fd4c.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a tilled farmland block. The design should feature dark, rich, moist brown soil with 3 evenly spaced horizontal furrow rows. Use slightly darker grooves and lighter raised ridges to define the texture. The style must be a flat top-down view with crisp pixels and a saturated, cheerful palette that matches the 'dirt_block' asset. Ensure it tiles seamlessly in both horizontal and vertical directions. No shading gradients, clean game-ready asset.",
+    "description": "A 32x32 pixel art texture of tilled moist farmland soil with horizontal furrows for a voxel game.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "crafting_table_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/crafting_table_top_151a988b-4dfe-4fa8-92b7-338e1fb96348.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the TOP face of a crafting table block. The design should feature a warm oak wooden surface with a dark 3x3 grid of crafting squares inset in the middle, thin dark brown grid lines, and a light wood border frame. Style must match image 1. Crisp pixels, no anti-aliasing, saturated cheerful colors, flat top-down view, seamless texture.",
+    "description": "32x32 pixel art texture for the top face of a crafting table block, featuring a 3x3 crafting grid.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "crafting_table_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/crafting_table_side_693bd7be-dafe-42c0-9b72-c9c5d08fdd37.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the side face of a crafting table block. The texture should feature warm oak planks with visible horizontal grain, a darker wooden tabletop strip along the top edge, and a simple pixel-art saw and hammer tool silhouette on the lower portion. Match the artistic style and cheerful saturated palette of the existing 'wood_planks' asset. Crisp pixels, no anti-aliasing, clean game-ready asset.",
+    "description": "A 32x32 pixel art texture for the side of a crafting table block, featuring a saw and hammer tool silhouette.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bed_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bed_top_8983b92c-a4ba-46f1-bddd-d986138f227b.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the top face of a bed block in a Minecraft-style voxel game. The design should feature a bright red blanket covering most of the area with a white rectangular pillow section along the top edge. Include thin, darker red fold lines on the blanket and a subtle warm wood-brown frame edging. Use crisp pixels, no anti-aliasing, and a cozy, saturated color palette that matches the style of wood_planks and grass_block_top.",
+    "description": "32x32 pixel art texture for the top face of a bed block featuring a red blanket and white pillow.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bed_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bed_side_cf8bd568-480a-432c-b0f1-1e44b3b3284f.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for the side face of a voxel game bed block. The top two-thirds should feature a bright red blanket hanging over the edge, the bottom third should show a thin white mattress stripe sitting on a dark oak wood base plank. Use a crisp pixel art style with no anti-aliasing and a cheerful, saturated color palette. Match the style and red color of the bed_top asset.",
+    "description": "32x32 pixel art texture for the side face of a bed block showing the blanket, mattress, and frame.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "iron_golem_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/0813faefcce94946aab01d8935569aa6.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/0813faefcce94946aab01d8935569aa6.ogg",
+    "animation": null
+  },
+  "brick_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/brick_block_d72e4959-357c-4fd8-a46c-1a848f24b5b4.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a brick block in a voxel sandbox game. Staggered brick pattern with warm terracotta red-orange colors and light gray mortar lines. Must tile seamlessly in both horizontal and vertical directions. Match the vibrant, clean pixel art style and saturation of the cobblestone_block and wood_planks. No anti-aliasing, sharp pixel edges, fully opaque.",
+    "description": "A 32x32 pixel art texture for a brick block with staggered terracotta bricks and gray mortar.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "glowstone_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/glowstone_block_5c09e1db-8ebf-48be-afda-6ab6870bb1b7.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for a glowstone block. The design should feature a warm glowing yellow-gold speckled stone with clusters of bright pale-yellow luminous nodules on a slightly darker amber-brown base. It must be fully tileable and repeat seamlessly in both horizontal and vertical directions. Use a limited palette of 4-5 shades of yellow and amber, ensuring a crisp look with no anti-aliasing. The style should match existing voxel textures like stone_block and sand_block. High brightness to suggest light emission.",
+    "description": "A 32x32 pixel art glowstone texture with a warm yellow-gold glow for a voxel game.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "emerald_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/emerald_block_edb56fdd-f416-4597-8487-627055365771.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art texture for an emerald block, polished green crystal facets with lighter highlight edges and darker green shadow grooves, a few small white sparkle pixels, vibrant and saturated green palette, crisp pixel art with no anti-aliasing, seamless tiling in both directions, matching the style of cobblestone_block and stone_block.",
+    "description": "A 32x32 pixel art emerald block texture for a voxel sandbox game, featuring polished green facets and sparkles.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "flower_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/flower_block_69c93cde-cb5f-4c96-9274-8b8837d4f9a9.webp",
+    "type": "image",
+    "prompt": "Generate a 32x32 pixel art sprite of a decorative flower plant. The asset should feature a short green stem with small leaves, topped by one red-pink blossom with a yellow center and one small yellow bloom. The plant should be centered in the frame, occupying the lower two-thirds of the space. Use a crisp pixel art style with a limited vibrant palette and no anti-aliasing, matching the visual style of wheat_stage_3. The background must be transparent.",
+    "description": "A 32x32 pixel art decorative flower plant with red and yellow blossoms for a voxel world.",
+    "subtype": "object",
+    "aspect_ratio": [
+      533,
+      779
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "trade_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/trade_sound_3b9db856-4220-4f4e-af12-f3b7096817a2.mp3",
+    "type": "audio",
+    "prompt": "A bright, cheerful 'successful trade' sound effect for a cozy voxel sandbox game. Features a warm, ascending two-note chime with a subtle 8-bit retro aesthetic, followed by a soft, sparkling coin or gem-like shimmering tail. The sound should feel rewarding and pleasant, not harsh. Clean fade-out, high-fidelity but with a slight lo-fi warmth to match the existing voxel world assets.",
+    "description": "Short cheerful chime for successful shop transactions or unlocks.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.78,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "pickup_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/pickup_sound_6da044fb-ba84-43ef-b652-9ec629f2f67a.mp3",
+    "type": "audio",
+    "prompt": "A very short, soft 'item pickup' pop sound effect for a cozy voxel sandbox game. Create a gentle, tiny blip or 'plip' with a subtle upward pitch bend. It should have a warm lo-fi retro 8-bit aesthetic, feeling non-intrusive and satisfying for frequent repetitive use. Clean, minimalist, and light, similar to collecting a small gem or harvesting a crop. No harsh frequencies, ending with a quick, smooth decay.",
+    "description": "A very short, soft lo-fi pop sound for harvesting or picking up items in a cozy voxel game.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.18,
+    "loop": false,
+    "opus_url": null,
+    "animation": null
+  },
+  "villager_skin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/373d9654647841f193dc72377be0f5a3.png",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "iron_golem_skin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7b1e167824f14dd5b7f42dfd4cc79ae8.jpg",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sheep_baa_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/38f62aafd36a45d6881378987865caf9.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/38f62aafd36a45d6881378987865caf9.ogg",
+    "animation": null
+  },
+  "horse_neigh_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/96008d53b88d44359cae4fe0ee60dc06.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/96008d53b88d44359cae4fe0ee60dc06.ogg",
+    "animation": null
+  },
+  "wolf_bark_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/1b6a9758e6a8454a9311893d14bdf11c.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/1b6a9758e6a8454a9311893d14bdf11c.ogg",
+    "animation": null
+  },
+  "cat_meow_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/0a3f0537950546328d084083029f0e87.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/0a3f0537950546328d084083029f0e87.ogg",
+    "animation": null
+  },
+  "bee_buzz_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e3de926e89014556b8db1f746d386584.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e3de926e89014556b8db1f746d386584.ogg",
+    "animation": null
+  },
+  "frog_croak_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e5a4f4b0b17e424a9a2694a4ce3219d1.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e5a4f4b0b17e424a9a2694a4ce3219d1.ogg",
+    "animation": null
+  },
+  "moon_music": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M928Z0FVT8APQB5M1J0QS7VB_ebf03e84-040d-4d6c-ba97-84632b682e23_b8cb7e13-42f5-469e-b1dd-75a21815a8d7.mp3",
+    "type": "audio",
+    "prompt": "Dreamy, wonder-filled space exploration theme for a blocky moon adventure game: soft retro synth arpeggios, twinkling bells, gentle warm pads, slow floaty groove, hopeful and calm, chiptune touches",
+    "description": "Dreamy space exploration theme for the Moon dimension",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 51.432208333333335,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M928Z0FVT8APQB5M1J0QS7VB_ebf03e84-040d-4d6c-ba97-84632b682e23_b8cb7e13-42f5-469e-b1dd-75a21815a8d7.ogg",
+    "animation": null
+  },
+  "rocket_launch_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M92AYZTV8H42WJZVSXKNRA80_e4d00b45-f591-4912-9c7e-a0ba55ecfd6f_7244a5db-c791-43d4-9d8f-db06aaf3e06e.mp3",
+    "type": "audio",
+    "prompt": "Powerful rocket engine ignition and liftoff roar: a deep rumbling ignition burst that builds into a sustained thunderous crackling engine roar, then slowly fades as the rocket climbs away. Cinematic, punchy low end, no voices, no music.",
+    "description": "Powerful rocket engine ignition and liftoff roar: a deep rumbling ignition burst that builds into a sustained thunderous crackling engine roar, then slowly fades as the rocket climbs away. Cinematic, punchy low end, no voices, no music.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 7.01,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M92AYZTV8H42WJZVSXKNRA80_e4d00b45-f591-4912-9c7e-a0ba55ecfd6f_7244a5db-c791-43d4-9d8f-db06aaf3e06e.ogg",
+    "animation": null
+  },
+  "rocket_door_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/231da5b2933444d8b125c7dcc9a5a8d8.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sci-fi rocket automatic sliding door whoosh and pneumatic hiss",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/231da5b2933444d8b125c7dcc9a5a8d8.ogg",
+    "animation": null
+  },
+  "levelup_sound": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6b0a234b1cbc436e8e9b7b1f5d5fd8d1.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Cheerful level up chime",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6b0a234b1cbc436e8e9b7b1f5d5fd8d1.ogg",
+    "animation": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8CYK5MYAXSMVX955XVVS5E8",
+  "title": "Ice Cream Roll Master",
+  "url": "https://www.astrocade.com/games/ice-cream-roll-master/01M8CYK5MYAXSMVX955XVVS5E8",
+  "rank": 8,
+  "creator": "BimbiBoo",
+  "category": "top_picks",
+  "description": "Pick fruit, whip a sweet cream base, spread it on the frozen plate and scrape perfect ice cream rolls! Top with syrups & sprinkles and serve cute customers 🍦",
+  "metrics": {
+    "plays": 262735
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e5541d40ba3a4303b96854ca7e40e717.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Ice-Cream-Roll-Master_01M8CYK5MYAX/bundle",
+    "downloaded_assets": 78,
+    "failed_assets": 0,
+    "total_bytes": 2855426
+  },
+  "errors": []
+}

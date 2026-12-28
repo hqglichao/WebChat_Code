@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9PJ75FQPHC5638H8Z0T90FC",
+  "title": "Doll Dream House: Cozy Decor Game",
+  "url": "https://www.astrocade.com/games/doll-dream-house-cozy-decor-game/01M9PJ75FQPHC5638H8Z0T90FC",
+  "rank": 5,
+  "creator": "cheese.",
+  "category": "trending",
+  "description": "Relaxing casual house-decorating game with 18 rooms! Drag and drop cute furniture to design your dream dollhouse, from bedroom and laundry to pool, rooftop and karaoke. Collect stars.",
+  "metrics": {
+    "plays": 546905
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3c3e839bb95b483397d1363ca4e14024.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Doll-Dream-House-Cozy-Decor-Game_01M9PJ75FQPH/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 8121134
+  },
+  "errors": []
+}

@@ -1,0 +1,1583 @@
+{
+  "saveVersion": 6,
+  "flyRemix": true,
+  "worldEvents": {
+    "editorPreview": "auto",
+    "hacker": {
+      "enabled": true,
+      "intervalSeconds": 600,
+      "durationSeconds": 120
+    },
+    "godfall": {
+      "enabled": true,
+      "intervalSeconds": 1800,
+      "durationSeconds": 300,
+      "offsetSeconds": 300,
+      "godSpawnChance": 0.1,
+      "maxEventGods": 10,
+      "luckyNonAstraGodChance": 0.2
+    }
+  },
+  "luckyBlock": {
+    "waitSeconds": 300,
+    "staySeconds": 60,
+    "rarityWeights": [
+      30,
+      30,
+      22,
+      11,
+      6,
+      1
+    ],
+    "rarityBiasPerRebirth": 0.18
+  },
+  "flight": {
+    "staminaLevels": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      28,
+      33,
+      38,
+      44,
+      52,
+      60,
+      71,
+      82,
+      96,
+      112,
+      131,
+      152,
+      178,
+      207,
+      242
+    ],
+    "drainPerSecond": 1,
+    "glideDrainPerSecond": 0.28,
+    "regenPerSecond": 2.4,
+    "maxAltitude": 9,
+    "lavaY": -12,
+    "wingUpgradeCosts": [
+      0,
+      180,
+      18000,
+      250000,
+      6000000,
+      50000000,
+      90000000,
+      450000000,
+      700000000,
+      1200000000,
+      2300000000,
+      4600000000,
+      36000000000,
+      72000000000,
+      150000000000,
+      2200000000000,
+      4600000000000,
+      9300000000000,
+      20000000000000,
+      41000000000000,
+      82000000000000,
+      164000000000000,
+      328000000000000,
+      656000000000000,
+      1312000000000000
+    ],
+    "ceilingAltitude": 33,
+    "riseRate": 7.5,
+    "forwardSpeed": 12.5,
+    "lateralSpeed": 26,
+    "poseBlendSeconds": 0.22,
+    "bankMaxRadians": 0.38,
+    "cameraDistanceMultiplier": 1.15,
+    "cameraFovBonus": 5.5,
+    "cameraLookAheadZ": 3.2,
+    "gravity": 26,
+    "thrustAcceleration": 16,
+    "maxRiseSpeed": 4,
+    "terminalFallSpeed": 34,
+    "glideLift": 9,
+    "staminaOutGravityScale": 1.2,
+    "groundRegenPerSecond": 12,
+    "fallRecoveryAcceleration": 90,
+    "glideStaminaReserve": 0.4,
+    "maxSpeed": 110,
+    "maxSpeedPerRebirth": 9,
+    "wings": [
+      {
+        "name": "Tattered Bat",
+        "asset": "accessory_wing_01",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.3
+      },
+      {
+        "name": "Steamwright",
+        "asset": "accessory_wing_16",
+        "span": 5,
+        "rotX": 0.05,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.45
+      },
+      {
+        "name": "Glider",
+        "asset": "accessory_wing_03",
+        "span": 7,
+        "rotX": -1.45,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.05,
+        "offZ": -0.35
+      },
+      {
+        "name": "Shard",
+        "asset": "accessory_wing_02",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.9
+      },
+      {
+        "name": "Nightwing",
+        "asset": "accessory_wing_04",
+        "span": 5.5,
+        "rotX": -0.1,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.55,
+        "style": {
+          "color": "#23232b",
+          "metalness": 0.05,
+          "roughness": 0.88
+        }
+      },
+      {
+        "name": "Bonecrest",
+        "asset": "accessory_wing_13",
+        "span": 4,
+        "rotX": 3.4,
+        "rotY": 0,
+        "rotZ": 3.14,
+        "offX": 0,
+        "offY": -0.1,
+        "offZ": -1,
+        "style": {
+          "color": "#e9e1c8",
+          "metalness": 0,
+          "roughness": 0.96
+        }
+      },
+      {
+        "name": "Plume",
+        "asset": "accessory_wing_09",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.15,
+        "offZ": -0.25,
+        "style": {
+          "color": "#dce6ff",
+          "metalness": 0.35,
+          "roughness": 0.3,
+          "emissive": "#3b5cff",
+          "emissiveIntensity": 0.35
+        }
+      },
+      {
+        "name": "Shadowblade",
+        "asset": "accessory_wing_05",
+        "span": 3.5,
+        "rotX": 0.65,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.8,
+        "offZ": -1.3,
+        "style": {
+          "lit": true,
+          "color": "#4e4e63",
+          "metalness": 0.55,
+          "roughness": 0.22,
+          "emissive": "#171b2e",
+          "emissiveIntensity": 0.7
+        }
+      },
+      {
+        "name": "Carrion",
+        "asset": "accessory_wing_06",
+        "span": 3.5,
+        "rotX": 0.1,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": -0.1,
+        "offZ": -0.4
+      },
+      {
+        "name": "Raven",
+        "asset": "accessory_wing_12",
+        "span": 5,
+        "rotX": 3.2,
+        "rotY": 0,
+        "rotZ": 3.14,
+        "offX": 0,
+        "offY": 0.2,
+        "offZ": -0.8
+      },
+      {
+        "name": "Monarch",
+        "asset": "accessory_wing_10",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.45
+      },
+      {
+        "name": "Glass Monarch",
+        "asset": "accessory_wing_11",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.45
+      },
+      {
+        "name": "Mirrorblade",
+        "asset": "accessory_wing_20",
+        "span": 5,
+        "rotX": -0.4,
+        "rotY": 3.14,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 1.25,
+        "offZ": -0.7
+      },
+      {
+        "name": "Seraph",
+        "asset": "accessory_wing_07",
+        "span": 4.5,
+        "rotX": 0.35,
+        "rotY": 3.14,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": -0.4,
+        "offZ": -0.8
+      },
+      {
+        "name": "Feathered",
+        "asset": "accessory_wing_08",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.45,
+        "offZ": -0.75
+      },
+      {
+        "name": "Prototype",
+        "asset": "accessory_wing_15",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.35
+      },
+      {
+        "name": "Frostcore",
+        "asset": "accessory_wing_17",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.9
+      },
+      {
+        "name": "Glacier",
+        "asset": "accessory_wing_18",
+        "span": 5,
+        "rotX": 0,
+        "rotY": 0.35,
+        "rotZ": 0.08,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.25
+      },
+      {
+        "name": "Gridrunner",
+        "asset": "accessory_wing_19",
+        "span": 4.5,
+        "rotX": 0.15,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": -0.1,
+        "offZ": -0.8,
+        "style": {
+          "emissive": "#35f0ff",
+          "emissiveIntensity": 1,
+          "pulse": [
+            0.45,
+            2.1,
+            0.55
+          ]
+        }
+      },
+      {
+        "name": "Machinist",
+        "asset": "accessory_wing_14",
+        "span": 6,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.35,
+        "offZ": -0.35,
+        "style": {
+          "only": "#00e1ff",
+          "emissive": "#00e1ff",
+          "emissiveIntensity": 1,
+          "pulse": [
+            0.6,
+            2.6,
+            0.75
+          ]
+        }
+      },
+      {
+        "name": "Ionblade",
+        "asset": "accessory_wing_21",
+        "span": 6,
+        "rotX": 1.57,
+        "rotY": -0.05,
+        "rotZ": -0.28,
+        "offX": 0,
+        "offY": -0.8,
+        "offZ": -0.15
+      },
+      {
+        "name": "Crimson Striker",
+        "asset": "accessory_wing_22",
+        "span": 6,
+        "rotX": 3.14,
+        "rotY": 3.141592653589793,
+        "rotZ": 3.14,
+        "offX": 0,
+        "offY": 0,
+        "offZ": -1.05
+      },
+      {
+        "name": "Inferno Ascendant",
+        "asset": "accessory_wing_23",
+        "span": 6,
+        "rotX": 0,
+        "rotY": 3.141592653589793,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 1.5,
+        "offZ": -1.2
+      },
+      {
+        "name": "Reactor",
+        "asset": "accessory_wing_24",
+        "span": 7,
+        "rotX": 0,
+        "rotY": 3.141592653589793,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": 0.15,
+        "offZ": -1
+      },
+      {
+        "name": "Apex",
+        "asset": "accessory_wing_25",
+        "span": 7,
+        "rotX": 0,
+        "rotY": 3.141592653589793,
+        "rotZ": 0,
+        "offX": 0,
+        "offY": -0.35,
+        "offZ": -0.65
+      }
+    ],
+    "wingFitTier": 0,
+    "wingLevelCapBase": 10
+  },
+  "brainrots": {
+    "lifetimeSeconds": 45,
+    "respawnSeconds": 7,
+    "pickupRadius": 1.55,
+    "rarities": [
+      "Common",
+      "Uncommon",
+      "Rare",
+      "Epic",
+      "Legendary",
+      "Mythical",
+      "Secret",
+      "Celestial",
+      "Cosmic",
+      "Astra",
+      "God"
+    ],
+    "tierBase": [
+      1,
+      4,
+      15,
+      55,
+      200,
+      750,
+      2800,
+      10000,
+      38000,
+      140000,
+      1000000
+    ],
+    "sizeMultipliers": [
+      1,
+      1.35,
+      1.9
+    ],
+    "sizeHeights": [
+      2.4,
+      3.2,
+      4.4
+    ],
+    "sizeWeightsByTier": [
+      [
+        70,
+        25,
+        5
+      ],
+      [
+        64,
+        28,
+        8
+      ],
+      [
+        58,
+        30,
+        12
+      ],
+      [
+        50,
+        32,
+        18
+      ],
+      [
+        42,
+        34,
+        24
+      ],
+      [
+        34,
+        35,
+        31
+      ],
+      [
+        27,
+        35,
+        38
+      ],
+      [
+        20,
+        35,
+        45
+      ],
+      [
+        14,
+        35,
+        51
+      ],
+      [
+        10,
+        35,
+        55
+      ],
+      [
+        5,
+        30,
+        65
+      ]
+    ],
+    "modelVariance": [
+      1,
+      0.9,
+      1.1,
+      0.95,
+      1.05,
+      0.88,
+      1.12,
+      0.97,
+      1.03,
+      0.92,
+      1.08,
+      0.94,
+      1.06,
+      0.99,
+      1.01,
+      0.87,
+      1.13,
+      0.96,
+      1.04,
+      0.91
+    ],
+    "lifetimeJitter": 0.45,
+    "collectRadius": 6.5,
+    "rarityUpRatio": 0.25,
+    "rarityDownRatio": 0.45,
+    "mutations": [
+      {
+        "id": "gold",
+        "name": "Gold",
+        "hex": "#FFD24A",
+        "income": 2,
+        "chance": 0.08,
+        "maxChance": 0.4
+      },
+      {
+        "id": "diamond",
+        "name": "Diamond",
+        "hex": "#8FE9FF",
+        "income": 3,
+        "chance": 0.02,
+        "maxChance": 0.15
+      },
+      {
+        "id": "hacker",
+        "name": "Hacker",
+        "hex": "#B6FF00",
+        "income": 4,
+        "chance": 0.12,
+        "maxChance": 0.24,
+        "eventOnly": "hacker"
+      },
+      {
+        "id": "divine",
+        "name": "Divine",
+        "hex": "#FFF2B3",
+        "income": 10,
+        "chance": 0.05,
+        "maxChance": 0.05,
+        "eventOnly": "godfall"
+      }
+    ],
+    "vfxDistance": 46,
+    "drawDistance": 150,
+    "maxMotes": 5,
+    "maxFlares": 4
+  },
+  "display": {
+    "plazaCenterZ": 6,
+    "pedestalRadius": 1.9,
+    "wrapperScale": 1,
+    "floors": 3,
+    "pedestalsPerFloor": 10,
+    "floorHeight": 9,
+    "floorUnlockCosts": [
+      0,
+      3000,
+      60000
+    ],
+    "collectCapSeconds": 900,
+    "buildingHalfWidth": 13,
+    "buildingHalfDepth": 11.5,
+    "aisleHalfWidth": 3,
+    "pedestalOffsetX": 7.4,
+    "pedestalSpacingZ": 4.4,
+    "stairwellDepth": 6.4,
+    "collectPadOffset": 3.1,
+    "ladderClimbSpeed": 4.5,
+    "signPostX": -11,
+    "signPostZ": -7.5,
+    "signPostRadius": 4.2,
+    "trashBinX": 11,
+    "sellSeconds": 100,
+    "showAllFloors": true,
+    "signPostCollisionRadius": 0.78,
+    "sellStallCollisionRadius": 1.7,
+    "cargoHoverHeight": 3.45,
+    "cargoSpacing": 3.45
+  },
+  "movement": {
+    "walkSpeed": 6
+  },
+  "camera": {
+    "distance": 11.5,
+    "height": 5
+  },
+  "world": {
+    "groundColor": "#4CAF50",
+    "baseplateScale": 120,
+    "baseplateOffsetY": -0.41,
+    "townBaseplateColor": "#66EE35",
+    "baseplateSkirtTile": 8
+  },
+  "ragdoll": {
+    "wobbleIntensity": 0.7
+  },
+  "training": {
+    "attackRange": 2.5
+  },
+  "enemy": {
+    "baseRecommendedPower": 1,
+    "bandGrowth": 5,
+    "withinBandHpMultipliers": [
+      5,
+      7,
+      9,
+      11,
+      20
+    ],
+    "b8OffsetX": 0.4,
+    "b8Scale": 1.4,
+    "b18RotX": 0.26,
+    "b18RotY": 0,
+    "b18RotZ": 0,
+    "b19RotX": 0,
+    "b19RotY": 3.14,
+    "b19RotZ": 0,
+    "b19Scale": 2.5,
+    "b20RotX": 0,
+    "b20RotY": 3.14,
+    "b20RotZ": 0,
+    "b20Scale": 2,
+    "r0HpMultiplier": 0.95
+  },
+  "route": {
+    "enemyCount": 110,
+    "checkpointSize": 5,
+    "stationSpacing": 6,
+    "streamChunkRadius": 1,
+    "preloadChunksAhead": 1,
+    "padThickness": 11.7,
+    "padSpawnMargin": 3,
+    "laneClampHalf": 22.5,
+    "lavaHalfWidth": 23,
+    "cliffInnerX": 23,
+    "cliffThickness": 2.2,
+    "cliffHeight": 6,
+    "visibleChunksAhead": 2,
+    "cliffBottomBelowLava": 14,
+    "cliffTopThickness": 26,
+    "firstPadsBaseplateColor": "#66EE35",
+    "firstBrightPadCount": 3,
+    "areaNames": [
+      "Common",
+      "Uncommon",
+      "Rare",
+      "Epic",
+      "Legendary",
+      "Mythical",
+      "Secret",
+      "Celestial",
+      "Cosmic",
+      "Astra",
+      "God"
+    ],
+    "areaModels": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    ],
+    "areaGaps": [
+      55,
+      105,
+      145,
+      200,
+      285,
+      415,
+      620,
+      950,
+      1500,
+      2400,
+      3200
+    ],
+    "areaHalfExtent": 18,
+    "firstAreaHalfExtent": 20,
+    "spawnsPerArea": 10,
+    "enableOutboundTravel": false,
+    "lasersEnabled": true,
+    "laserFirstGapIndex": 4,
+    "laserBaseCount": 1,
+    "laserCountPerArea": 1,
+    "laserMaxCount": 9,
+    "laserBaseSpeed": 0.55,
+    "laserSpeedPerArea": 0.12,
+    "laserThickness": 0.45,
+    "laserThicknessPerArea": 0.12,
+    "laserMaxThickness": 2.2,
+    "laserBaseLength": 0.34,
+    "laserLengthPerArea": 0.05,
+    "laserMaxLength": 0.92,
+    "laserWidth": 1,
+    "laserWidthPerArea": 0.6,
+    "laserMaxWidth": 8,
+    "laserPulseAmp": 1,
+    "laserPulseAmpPerArea": 0.08,
+    "laserMaxPulseAmp": 2,
+    "laserPulseSpeed": 1.5,
+    "laserCrossLaneCoverage": 1,
+    "laserVisibilityDistance": 420,
+    "godSpawnSeconds": 300,
+    "godLifetimeSeconds": 90,
+    "laserLastGapIndex": 9,
+    "terminalCliffExtraHeight": 32
+  },
+  "checkpoints": {
+    "trophyRewards": [
+      1,
+      10,
+      50,
+      200,
+      500,
+      1000,
+      2500,
+      5000,
+      10000,
+      25000,
+      50000,
+      100000,
+      250000,
+      500000,
+      1000000,
+      2500000,
+      5000000,
+      10000000,
+      25000000,
+      50000000
+    ]
+  },
+  "skills": {
+    "heavySlash": {
+      "cooldown": 6,
+      "multiplier": 20,
+      "trainingGain": 8
+    },
+    "whirlwind": {
+      "cooldown": 10,
+      "multiplier": 2,
+      "trainingGain": 15,
+      "duration": 2.5
+    },
+    "rageMode": {
+      "cooldown": 20,
+      "multiplier": 2,
+      "duration": 8,
+      "attackSpeedMultiplier": 1.6
+    },
+    "dash": {
+      "multiplier": 3.5,
+      "speed": 35,
+      "duration": 0.25,
+      "trainingGain": 10,
+      "cooldown": 0.5
+    }
+  },
+  "arena": {
+    "enabled": false,
+    "editorDebugEnabled": true,
+    "editorDebugIgnoreRebirth": false,
+    "editorDebugIgnoreAssets": false,
+    "portal": {
+      "x": -8,
+      "z": -14.5,
+      "interactionRadius": 4
+    },
+    "world": {
+      "centerX": 90,
+      "centerZ": 55,
+      "playableRadius": 16,
+      "playerSpawnX": 90,
+      "playerSpawnZ": 45.5
+    },
+    "baseRecommendedPower": 1,
+    "levelGrowth": 2.3463091278952204,
+    "enemyHpMultipliers": {
+      "rusher": 4,
+      "caster": 5,
+      "spinner": 5,
+      "brute": 8,
+      "jumper": 8,
+      "boss": 35
+    },
+    "movementSpeedMultiplierCap": 1.3,
+    "attackPaceMultiplierCap": 1.6,
+    "normalTelegraphMinimum": 0.28,
+    "bossUltimateTelegraphMinimum": 0.75,
+    "spawnDelayMin": 0.3,
+    "spawnDelayMax": 0.6,
+    "interWaveDelay": 1.5,
+    "victorySlowMotionSeconds": 1.1,
+    "maxActiveEnemies": 10,
+    "playerMaxHp": 100,
+    "waveHeal": 20,
+    "hitInvulnerability": 0.5,
+    "attackingMovementMultiplier": 1,
+    "aimAssist": {
+      "range": 4.5,
+      "halfConeDegrees": 45
+    },
+    "archetypes": {
+      "rusher": {
+        "moveSpeed": 4.2,
+        "preferredRange": 1.35,
+        "windup": 0.55,
+        "active": 0.18,
+        "recovery": 0.65,
+        "cooldown": 0.85,
+        "damage": 10
+      },
+      "caster": {
+        "moveSpeed": 2.7,
+        "preferredRange": 7,
+        "windup": 0.8,
+        "active": 0.15,
+        "recovery": 0.65,
+        "cooldown": 1.5,
+        "projectileSpeed": 8.5,
+        "damage": 8
+      },
+      "spinner": {
+        "moveSpeed": 3.1,
+        "preferredRange": 2.1,
+        "windup": 0.7,
+        "active": 0.9,
+        "recovery": 0.75,
+        "cooldown": 1.45,
+        "damage": 6,
+        "activeTicks": 3,
+        "radius": 3.1
+      },
+      "brute": {
+        "moveSpeed": 2.15,
+        "preferredRange": 1.75,
+        "windup": 1,
+        "active": 0.2,
+        "recovery": 0.95,
+        "cooldown": 1.35,
+        "damage": 18,
+        "radius": 2.5
+      },
+      "jumper": {
+        "moveSpeed": 2.8,
+        "preferredRange": 4.5,
+        "windup": 0.85,
+        "active": 0.45,
+        "recovery": 0.8,
+        "cooldown": 1.55,
+        "damage": 20,
+        "radius": 2.35
+      },
+      "boss": {
+        "moveSpeed": 2.75,
+        "preferredRange": 3.5,
+        "windup": 0.85,
+        "active": 0.28,
+        "recovery": 0.85,
+        "cooldown": 1.2,
+        "damage": 22,
+        "ultimateDamage": 35,
+        "ultimateWindup": 1.6,
+        "ultimateRadius": 5.25
+      }
+    },
+    "assets": {},
+    "backItemFits": {},
+    "maxWaveEnemies": 10,
+    "extraEnemyEveryLevels": 2,
+    "bossEscortMax": 2,
+    "heavySlashRange": 13,
+    "heavySlashHalfConeDegrees": 100
+  },
+  "rebirth": {
+    "hpScalePerLevel": 10,
+    "trainEdge": 1.04,
+    "trophyEdge": 1.1,
+    "firstEnemyRequirement": 100,
+    "repeatEnemyRequirement": 70,
+    "astraBonusPerLevel": 5,
+    "astraMaxPercent": 100,
+    "baseElementDamagePerLevel": 0.1,
+    "fusionBase": 1.25,
+    "fusionPerLevel": 0.15,
+    "fusionPerMilestone": 0.15,
+    "townTintStrength": 0.72,
+    "monumentX": -20,
+    "monumentZ": -22,
+    "debugLevel": 0,
+    "debugElement": "none",
+    "debugElementLevel": 1,
+    "debugCombat": true,
+    "debugUnlock": false,
+    "debugCrash": false,
+    "debugLogMath": false,
+    "earningsMultiplierPerLevel": 10000,
+    "costMultiplierPerLevel": 5000,
+    "flyMaxLevel": 15,
+    "monumentCollisionRadius": 2.6
+  },
+  "pets": {
+    "rebirthUnlocks": {
+      "pet_cube_rainbow": 0,
+      "pet_cube_cosmos": 1,
+      "pet_cube_celestial": 2,
+      "pet_cube_titan": 3,
+      "pet_cube_dragon": 4,
+      "pet_astra_1": 0,
+      "pet_astra_2": 5,
+      "pet_astra_3": 6,
+      "pet_astra_4": 7,
+      "pet_astra_5": 8,
+      "pet_astra_6": 9
+    },
+    "eggCosts": {
+      "normal": 10,
+      "rare": 1000,
+      "legendary": 100000
+    },
+    "eggDropRates": {
+      "normal": {
+        "Common": 60,
+        "Uncommon": 25,
+        "Rare": 10,
+        "Epic": 4,
+        "Legendary": 1
+      },
+      "rare": {
+        "Common": 15,
+        "Uncommon": 30,
+        "Rare": 30,
+        "Epic": 20,
+        "Legendary": 5
+      },
+      "legendary": {
+        "Uncommon": 5,
+        "Rare": 17,
+        "Epic": 45,
+        "Legendary": 30,
+        "Astra": 3
+      }
+    },
+    "maxEquipped": 3,
+    "moveSpeedBonusCap": 8,
+    "orbitRadius": 1.5,
+    "orbitSpeed": 1.5,
+    "maxLevel": 10,
+    "levelCapGrowthStartRebirth": 10,
+    "levelCapGrowthPerRebirth": 3,
+    "maxLevelCeiling": 25,
+    "levelStep": 0.1,
+    "luckByRarity": {
+      "Common": 0.04,
+      "Uncommon": 0.08,
+      "Rare": 0.15,
+      "Epic": 0.26,
+      "Legendary": 0.45,
+      "Astra": 0.85
+    }
+  },
+  "skillButtons": {
+    "scale": 1.2,
+    "dash": {
+      "x": 104,
+      "y": 96
+    },
+    "whirlwind": {
+      "x": 43,
+      "y": 36
+    },
+    "heavy": {
+      "x": 136,
+      "y": 3
+    },
+    "rage": {
+      "x": 0,
+      "y": 126
+    },
+    "attack": {
+      "x": 99,
+      "y": 102
+    },
+    "flyBaseSize": 162
+  },
+  "face": {
+    "eyeSize": 1.2,
+    "mouthSize": 1,
+    "browSize": 1.3
+  },
+  "avatarHairFit": {
+    "rotX": 1.73,
+    "rotY": -3.14,
+    "rotZ": 0,
+    "offsetX": 0.74,
+    "offsetY": -0.4,
+    "offsetZ": -0.24,
+    "targetSize": 1
+  },
+  "hairPerStyle": {
+    "hair_0": {
+      "deltaX": 0,
+      "deltaY": 0,
+      "deltaZ": 0,
+      "deltaRotX": 0,
+      "deltaRotY": 0,
+      "deltaRotZ": 0,
+      "deltaSize": 0
+    },
+    "hair_1": {
+      "deltaX": -1.477,
+      "deltaY": -0.6,
+      "deltaZ": 0.1,
+      "deltaRotX": 0,
+      "deltaRotY": 0,
+      "deltaRotZ": 0,
+      "deltaSize": 0.25
+    },
+    "hair_3": {
+      "deltaX": -2.89,
+      "deltaY": 0.81,
+      "deltaZ": 0.24,
+      "deltaRotX": 0,
+      "deltaRotY": 0,
+      "deltaRotZ": 0,
+      "deltaSize": 0.26
+    },
+    "hair_4": {
+      "deltaX": 1.157,
+      "deltaY": 1.42,
+      "deltaZ": 0.53,
+      "deltaRotX": 0,
+      "deltaRotY": 0,
+      "deltaRotZ": 0,
+      "deltaSize": -0.18
+    },
+    "hair_5": {
+      "deltaX": -2.83,
+      "deltaY": -0.36,
+      "deltaZ": 0.15,
+      "deltaRotX": 0,
+      "deltaRotY": 0,
+      "deltaRotZ": 0,
+      "deltaSize": 0
+    },
+    "hair_6": {
+      "deltaX": -0.06,
+      "deltaY": 1.17,
+      "deltaZ": 0.18,
+      "deltaRotX": -0.2,
+      "deltaRotY": 0,
+      "deltaRotZ": 0.1,
+      "deltaSize": 0.05
+    },
+    "hair_7": {
+      "deltaX": -1.35,
+      "deltaY": 1.39,
+      "deltaZ": 0.55,
+      "deltaRotX": 0,
+      "deltaRotY": 0,
+      "deltaRotZ": 0,
+      "deltaSize": -0.12
+    }
+  },
+  "audio": {
+    "musicVolume": 0.4,
+    "sfxVolume": 0.4
+  },
+  "astraPetFit": {
+    "pet_2": {
+      "offsetY": 0,
+      "scale": 1.2,
+      "offsetZ": 0,
+      "offsetX": 0
+    },
+    "pet_4": {
+      "offsetX": 0,
+      "scale": 1,
+      "offsetZ": 0,
+      "offsetY": 0
+    },
+    "pet_5": {
+      "offsetZ": 0,
+      "offsetX": 0,
+      "offsetY": 0,
+      "scale": 1
+    },
+    "pet_3": {
+      "offsetY": 0,
+      "scale": 1,
+      "offsetZ": 0,
+      "offsetX": 0
+    },
+    "pet_0": {
+      "offsetZ": 0,
+      "offsetX": 0,
+      "scale": 1,
+      "offsetY": 0
+    },
+    "pet_1": {
+      "offsetY": 0,
+      "offsetZ": 0,
+      "scale": 1,
+      "offsetX": 0
+    }
+  },
+  "version": 3,
+  "dailyRewards": {
+    "rewards": [
+      {
+        "type": "money",
+        "amount": 1000,
+        "label": "$1,000",
+        "icon": "💵",
+        "skinId": "mc_bat",
+        "skinLabel": "Batman",
+        "skinPreview": "mc_prev_bat"
+      },
+      {
+        "type": "money",
+        "amount": 10000,
+        "label": "$10,000",
+        "icon": "💵",
+        "skinId": "mc_spider",
+        "skinLabel": "Spider",
+        "skinPreview": "mc_prev_spider"
+      },
+      {
+        "type": "pet",
+        "rarity": "Epic",
+        "label": "Epic",
+        "icon": "🥚",
+        "skinId": "mc_venom",
+        "skinLabel": "Venom",
+        "skinPreview": "mc_prev_venom"
+      },
+      {
+        "type": "pet",
+        "rarity": "Legendary",
+        "label": "Legend",
+        "icon": "🥚",
+        "skinId": "mc_hulk",
+        "skinLabel": "Hulk",
+        "skinPreview": "mc_prev_hulk"
+      },
+      {
+        "type": "pet",
+        "rarity": "Astra",
+        "label": "Astra",
+        "icon": "🥚",
+        "skinId": "mc_iron",
+        "skinLabel": "Iron",
+        "skinPreview": "mc_prev_iron"
+      },
+      {
+        "type": "money",
+        "amount": 100000,
+        "label": "$100,000",
+        "icon": "💵",
+        "skinId": "mc_doc",
+        "skinLabel": "Doctor",
+        "skinPreview": "mc_prev_doc"
+      },
+      {
+        "type": "money",
+        "amount": 1000000,
+        "label": "$1,000,000",
+        "icon": "💵",
+        "skinId": "mc_pool",
+        "skinLabel": "Pool",
+        "skinPreview": "mc_prev_pool"
+      },
+      {
+        "type": "pet",
+        "rarity": "Epic",
+        "label": "Epic",
+        "icon": "🥚",
+        "skinId": "mc_steverine",
+        "skinLabel": "Steverine",
+        "skinPreview": "mc_prev_steverine"
+      },
+      {
+        "type": "pet",
+        "rarity": "Legendary",
+        "label": "Legend",
+        "icon": "🥚",
+        "skinId": "mc_superman",
+        "skinLabel": "Superman",
+        "skinPreview": "mc_prev_superman"
+      },
+      {
+        "type": "pet",
+        "rarity": "Astra",
+        "label": "Astra",
+        "icon": "🥚",
+        "skinId": "mc_panther",
+        "skinLabel": "Panther",
+        "skinPreview": "mc_prev_panther"
+      }
+    ],
+    "cooldownHours": 24
+  },
+  "ui": {
+    "lookButtonTop": 168,
+    "dailyButtonTop": 376,
+    "rebirthButtonTop": 272,
+    "settingsButtonTop": 480
+  },
+  "fullBodySkins": [
+    {
+      "id": "ultimate_skin",
+      "label": "Ultimate Skin",
+      "assetId": "ultimate_skin_model",
+      "purchasePrice": 1e+51,
+      "free": false,
+      "fitToDefault": true,
+      "fit": {},
+      "backFit": {}
+    },
+    {
+      "id": "slash_dark_blade",
+      "label": "TV Man",
+      "assetId": "slash_dark_blade_skin",
+      "free": true,
+      "fitToDefault": true,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_bat",
+      "label": "Batman",
+      "assetId": "mc_skin_bat",
+      "previewAssetId": "mc_prev_bat",
+      "unlockDay": 1,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_spider",
+      "label": "Spider",
+      "assetId": "mc_skin_spider",
+      "previewAssetId": "mc_prev_spider",
+      "unlockDay": 2,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_venom",
+      "label": "Venom",
+      "assetId": "mc_skin_venom",
+      "previewAssetId": "mc_prev_venom",
+      "unlockDay": 3,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_hulk",
+      "label": "Hulk",
+      "assetId": "mc_skin_hulk",
+      "previewAssetId": "mc_prev_hulk",
+      "unlockDay": 4,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_iron",
+      "label": "Iron",
+      "assetId": "mc_skin_iron",
+      "previewAssetId": "mc_prev_iron",
+      "unlockDay": 5,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_doc",
+      "label": "Doctor",
+      "assetId": "mc_skin_doc",
+      "previewAssetId": "mc_prev_doc",
+      "unlockDay": 6,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_pool",
+      "label": "Pool",
+      "assetId": "mc_skin_pool",
+      "previewAssetId": "mc_prev_pool",
+      "unlockDay": 7,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_steverine",
+      "label": "Steverine",
+      "assetId": "mc_skin_steverine",
+      "previewAssetId": "mc_prev_steverine",
+      "unlockDay": 8,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_superman",
+      "label": "Superman",
+      "assetId": "mc_skin_superman",
+      "previewAssetId": "mc_prev_superman",
+      "unlockDay": 9,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    },
+    {
+      "id": "mc_panther",
+      "label": "Panther",
+      "assetId": "mc_skin_panther",
+      "previewAssetId": "mc_prev_panther",
+      "unlockDay": 10,
+      "fit": {
+        "scale": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "offsetZ": 0,
+        "rotX": 0,
+        "rotY": 0,
+        "rotZ": 0
+      },
+      "backFit": {
+        "offsetX": 0,
+        "offsetY": -0.13,
+        "offsetZ": -0.3
+      }
+    }
+  ],
+  "title": "Fly for Brainrots",
+  "creatorProvenance": {
+    "creator": "VibeCreAI",
+    "originGameId": "01M0JF7N7FGPBW03CYRWEBRCFW",
+    "marker": "VibeCreAI::fly-for-brainrots::01M0JF7N7FGPBW03CYRWEBRCFW",
+    "note": "VibeCreAI is the creator of this Fly for Brainrots game build on Astrocade (origin game ID 01M0JF7N7FGPBW03CYRWEBRCFW). This note records attribution only; gameplay does not read it."
+  },
+  "town": {
+    "halfWidth": 36,
+    "halfDepth": 29,
+    "gateHalfWidth": 15,
+    "wingShopX": -20,
+    "wingShopZ": -15,
+    "petShopX": 20,
+    "petShopZ": -15,
+    "swordShopX": -14,
+    "swordShopZ": 20,
+    "leaderboardX": 14,
+    "leaderboardZ": -22,
+    "wingPedestalWidth": 3.3,
+    "wingPedestalSpin": 0.25
+  }
+}

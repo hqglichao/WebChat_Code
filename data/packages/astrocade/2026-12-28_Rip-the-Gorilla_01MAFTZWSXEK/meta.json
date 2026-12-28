@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAFTZWSXEK7J1WVNTDBD1R60",
+  "title": "Rip the Gorilla",
+  "url": "https://www.astrocade.com/games/rip-the-gorilla/01MAFTZWSXEK7J1WVNTDBD1R60",
+  "rank": 9,
+  "creator": "abdalkaree",
+  "category": "trending",
+  "description": "Grab the gorilla with multiple fingers and rip his limbs off! Bruise him with 80+ cartoon weapons until his ribs and guts spill out. Pick from 9 colourful fur skins.",
+  "metrics": {
+    "plays": 164582
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c922e371e5874ece9ee09cbce9f5694c.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Rip-the-Gorilla_01MAFTZWSXEK/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 3465892
+  },
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M5AZ2X06G31N04W0YBPJ3NVQ",
+  "title": "Cookingo",
+  "url": "https://www.astrocade.com/games/cookingo/01M5AZ2X06G31N04W0YBPJ3NVQ",
+  "rank": 6,
+  "creator": "GameCenter",
+  "category": "top_picks",
+  "description": "**Description:** Help a capybara chef season, sear, and serve a perfect steak in this cozy, touch-first cooking game!",
+  "metrics": {
+    "plays": 407641
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/658621ea999147d6950f8a095f7b7d07.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Cookingo_01M5AZ2X06G3/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 9955431
+  },
+  "errors": []
+}

@@ -1,0 +1,119 @@
+{
+  "settings": {
+    "musicVolume": 0.45,
+    "musicStyle": "song",
+    "sfxVolume": 0.9,
+    "veggieScale": 1,
+    "showHints": true,
+    "startScreen": "recipes",
+    "recipe": "classic",
+    "scrubSpeed": 1,
+    "dumplingCount": 6
+  },
+  "basket": {
+    "x": 360,
+    "y": 1150
+  },
+  "bushes": [
+    {
+      "x": 175,
+      "y": 655
+    },
+    {
+      "x": 545,
+      "y": 655
+    }
+  ],
+  "veggies": [
+    {
+      "type": "tomato",
+      "x": 130,
+      "y": 445
+    },
+    {
+      "type": "tomato",
+      "x": 222,
+      "y": 545
+    },
+    {
+      "type": "tomato",
+      "x": 500,
+      "y": 445
+    },
+    {
+      "type": "tomato",
+      "x": 592,
+      "y": 545
+    },
+    {
+      "type": "carrot",
+      "x": 80,
+      "y": 735
+    },
+    {
+      "type": "carrot",
+      "x": 280,
+      "y": 735
+    },
+    {
+      "type": "carrot",
+      "x": 440,
+      "y": 735
+    },
+    {
+      "type": "carrot",
+      "x": 640,
+      "y": 735
+    },
+    {
+      "type": "cabbage",
+      "x": 130,
+      "y": 905
+    },
+    {
+      "type": "onion",
+      "x": 300,
+      "y": 905
+    },
+    {
+      "type": "onion",
+      "x": 420,
+      "y": 905
+    },
+    {
+      "type": "cabbage",
+      "x": 590,
+      "y": 905
+    }
+  ],
+  "wash": {
+    "cleanBasket": {
+      "x": 585,
+      "y": 1120
+    }
+  },
+  "chop": {
+    "bowls": [
+      {
+        "type": "tomato",
+        "x": 98,
+        "y": 640
+      },
+      {
+        "type": "carrot",
+        "x": 272,
+        "y": 640
+      },
+      {
+        "type": "cabbage",
+        "x": 448,
+        "y": 640
+      },
+      {
+        "type": "onion",
+        "x": 622,
+        "y": 640
+      }
+    ]
+  }
+}

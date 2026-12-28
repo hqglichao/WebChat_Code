@@ -1,0 +1,2179 @@
+{
+  "levels": [
+    {
+      "id": "bedroom",
+      "name": "Kamar",
+      "background": "bedroom_corner_bg",
+      "wallColor": "#e8457f",
+      "floorColor": "#fbd3df",
+      "items": [
+        {
+          "id": "heart_frame",
+          "label": "Bingkai Hati",
+          "image": "heart_frame",
+          "color": "#ffb3cc",
+          "x": 100,
+          "y": 300,
+          "w": 110,
+          "h": 127,
+          "z": 0
+        },
+        {
+          "id": "vanity",
+          "label": "Meja Rias",
+          "image": "vanity",
+          "color": "#ffb3cc",
+          "x": 100,
+          "y": 590,
+          "w": 170,
+          "h": 220,
+          "z": 1
+        },
+        {
+          "id": "nightstand",
+          "label": "Nakas",
+          "image": "nightstand",
+          "color": "#ffb3cc",
+          "x": 250,
+          "y": 628,
+          "w": 95,
+          "h": 125,
+          "z": 1
+        },
+        {
+          "id": "bed",
+          "label": "Kasur",
+          "image": "bed",
+          "color": "#ffb3cc",
+          "x": 450,
+          "y": 602,
+          "w": 300,
+          "h": 277,
+          "z": 1
+        },
+        {
+          "id": "lamp",
+          "label": "Lampu",
+          "image": "lamp",
+          "color": "#ffb3cc",
+          "x": 675,
+          "y": 620,
+          "w": 80,
+          "h": 173,
+          "z": 1
+        },
+        {
+          "id": "rug",
+          "label": "Karpet",
+          "image": "rug",
+          "color": "#ffb3cc",
+          "x": 420,
+          "y": 812,
+          "w": 300,
+          "h": 166,
+          "z": 0
+        },
+        {
+          "id": "bench_sofa",
+          "label": "Sofa Panjang",
+          "image": "bench_navy",
+          "color": "#ffb3cc",
+          "x": 450,
+          "y": 830,
+          "w": 260,
+          "h": 90,
+          "z": 1
+        },
+        {
+          "id": "teddy",
+          "label": "Boneka",
+          "image": "teddy",
+          "color": "#ffb3cc",
+          "x": 450,
+          "y": 595,
+          "w": 90,
+          "h": 111,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "wall_photo",
+          "label": "Foto Keluarga",
+          "image": "wall_photo",
+          "color": "#dd3d8a",
+          "x": 600,
+          "y": 288,
+          "w": 130,
+          "h": 144,
+          "z": 0
+        },
+        {
+          "id": "orchid",
+          "label": "Anggrek Ungu",
+          "image": "orchid",
+          "color": "#dd3d8a",
+          "x": 650,
+          "y": 810,
+          "w": 95,
+          "h": 141,
+          "z": 2
+        },
+        {
+          "id": "chandelier",
+          "label": "Lampu Kristal",
+          "image": "chandelier",
+          "color": "#ffb3cc",
+          "x": 180,
+          "y": 68,
+          "w": 120,
+          "h": 136,
+          "z": 0
+        },
+        {
+          "id": "wall_shelf",
+          "label": "Rak Dinding",
+          "image": "wall_shelf",
+          "color": "#ffb3cc",
+          "x": 600,
+          "y": 450,
+          "w": 170,
+          "h": 137,
+          "z": 0
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "window",
+          "image": "window",
+          "x": 360,
+          "y": 280,
+          "w": 260,
+          "h": 263
+        }
+      ]
+    },
+    {
+      "id": "bathroom",
+      "name": "Kamar Mandi",
+      "background": "bathroom_bg",
+      "wallColor": "#3fd6d0",
+      "floorColor": "#ff5fa8",
+      "items": [
+        {
+          "id": "towel_rack",
+          "label": "Rak Handuk",
+          "image": "towel_rack",
+          "color": "#dd3d8a",
+          "x": 355,
+          "y": 348,
+          "w": 150,
+          "h": 95,
+          "z": 0
+        },
+        {
+          "id": "sink_mirror_wall",
+          "label": "Wastafel & Cermin",
+          "image": "sink_mirror_wall",
+          "color": "#dd3d8a",
+          "x": 100,
+          "y": 578,
+          "w": 135,
+          "h": 243,
+          "z": 0
+        },
+        {
+          "id": "toilet",
+          "label": "Toilet",
+          "image": "toilet",
+          "color": "#ffb3cc",
+          "x": 240,
+          "y": 680,
+          "w": 125,
+          "h": 155,
+          "z": 1
+        },
+        {
+          "id": "shower",
+          "label": "Shower",
+          "image": "shower",
+          "color": "#ffb3cc",
+          "x": 648,
+          "y": 628,
+          "w": 140,
+          "h": 283,
+          "z": 1
+        },
+        {
+          "id": "bathtub",
+          "label": "Bathtub",
+          "image": "bathtub",
+          "color": "#ffb3cc",
+          "x": 430,
+          "y": 745,
+          "w": 270,
+          "h": 179,
+          "z": 1
+        },
+        {
+          "id": "bath_mat",
+          "label": "Keset",
+          "image": "bath_mat",
+          "color": "#ffb3cc",
+          "x": 330,
+          "y": 845,
+          "w": 190,
+          "h": 95,
+          "z": 0
+        },
+        {
+          "id": "fern",
+          "label": "Tanaman",
+          "image": "fern",
+          "color": "#ffb3cc",
+          "x": 665,
+          "y": 830,
+          "w": 90,
+          "h": 92,
+          "z": 2
+        },
+        {
+          "id": "duck",
+          "label": "Bebek",
+          "image": "duck",
+          "color": "#ffb3cc",
+          "x": 460,
+          "y": 640,
+          "w": 70,
+          "h": 83,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "soap_dispenser",
+          "label": "Tempat Sabun",
+          "image": "soap_dispenser",
+          "color": "#dd3d8a",
+          "x": 260,
+          "y": 408,
+          "w": 75,
+          "h": 94,
+          "z": 0
+        },
+        {
+          "id": "laundry",
+          "label": "Keranjang Cucian",
+          "image": "laundry",
+          "color": "#ffb3cc",
+          "x": 560,
+          "y": 836,
+          "w": 100,
+          "h": 99,
+          "z": 2
+        },
+        {
+          "id": "bath_shelf",
+          "label": "Rak Kamar Mandi",
+          "image": "bath_shelf",
+          "color": "#ffb3cc",
+          "x": 45,
+          "y": 767,
+          "w": 70,
+          "h": 242,
+          "z": 2
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "window",
+          "image": "bath_window",
+          "x": 580,
+          "y": 175,
+          "w": 155,
+          "h": 195
+        }
+      ]
+    },
+    {
+      "id": "laundryroom",
+      "name": "Ruang Laundry",
+      "background": "laundry_corner_bg",
+      "wallColor": "#bfe8e0",
+      "floorColor": "#f4e1cf",
+      "items": [
+        {
+          "id": "wall_shelf",
+          "label": "Rak Dinding",
+          "image": "laundry_empty_shelf",
+          "color": "#c8efe5",
+          "x": 530,
+          "y": 300,
+          "w": 240,
+          "h": 114,
+          "z": 0
+        },
+        {
+          "id": "towel_rack",
+          "label": "Rak Handuk",
+          "image": "towel_rack",
+          "color": "#c8efe5",
+          "x": 180,
+          "y": 320,
+          "w": 150,
+          "h": 95,
+          "z": 0
+        },
+        {
+          "id": "clothes_rack",
+          "label": "Rak Gantungan Baju",
+          "image": "clothes_rack",
+          "color": "#c8efe5",
+          "x": 565,
+          "y": 440,
+          "w": 210,
+          "h": 160,
+          "z": 1
+        },
+        {
+          "id": "washer",
+          "label": "Mesin Cuci",
+          "image": "washer",
+          "color": "#c8efe5",
+          "x": 140,
+          "y": 682,
+          "w": 160,
+          "h": 210,
+          "z": 1
+        },
+        {
+          "id": "dryer",
+          "label": "Pengering",
+          "image": "dryer",
+          "color": "#c8efe5",
+          "x": 330,
+          "y": 682,
+          "w": 160,
+          "h": 212,
+          "z": 1
+        },
+        {
+          "id": "drying_rack",
+          "label": "Jemuran Lipat",
+          "image": "drying_rack",
+          "color": "#c8efe5",
+          "x": 575,
+          "y": 630,
+          "w": 220,
+          "h": 196,
+          "z": 1
+        },
+        {
+          "id": "ironing_board",
+          "label": "Papan Setrika",
+          "image": "ironing_board",
+          "color": "#c8efe5",
+          "x": 430,
+          "y": 812,
+          "w": 210,
+          "h": 174,
+          "z": 1
+        },
+        {
+          "id": "detergent",
+          "label": "Sabun Cuci",
+          "image": "detergent_set",
+          "color": "#c8efe5",
+          "x": 475,
+          "y": 202,
+          "w": 85,
+          "h": 81,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "towel_stack",
+          "label": "Tumpukan Handuk",
+          "image": "towel_stack",
+          "color": "#c8efe5",
+          "x": 560,
+          "y": 270,
+          "w": 120,
+          "h": 80,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "laundry_basket",
+          "label": "Keranjang Cucian",
+          "image": "laundry",
+          "color": "#c8efe5",
+          "x": 90,
+          "y": 835,
+          "w": 110,
+          "h": 109,
+          "z": 2,
+          "small": true
+        }
+      ],
+      "fixtures": []
+    },
+    {
+      "id": "living",
+      "name": "Ruang Tamu",
+      "background": "living_bg",
+      "wallColor": "#ff6fae",
+      "floorColor": "#d9c2f5",
+      "items": [
+        {
+          "id": "painting",
+          "label": "Lukisan",
+          "image": "painting",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 250,
+          "w": 220,
+          "h": 196,
+          "z": 0
+        },
+        {
+          "id": "sofa",
+          "label": "Sofa",
+          "image": "sofa_fuchsia",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 646,
+          "w": 380,
+          "h": 177,
+          "z": 1
+        },
+        {
+          "id": "christmas_tree",
+          "label": "Pohon Natal",
+          "image": "xmas_green",
+          "color": "#dd3d8a",
+          "x": 95,
+          "y": 580,
+          "w": 185,
+          "h": 321,
+          "z": 1
+        },
+        {
+          "id": "plant",
+          "label": "Tanaman",
+          "image": "plant",
+          "color": "#ffb3cc",
+          "x": 680,
+          "y": 817,
+          "w": 80,
+          "h": 136,
+          "z": 1
+        },
+        {
+          "id": "rug",
+          "label": "Karpet",
+          "image": "rug_living",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 808,
+          "w": 340,
+          "h": 176,
+          "z": 0
+        },
+        {
+          "id": "coffee_table",
+          "label": "Meja Kopi",
+          "image": "coffee_purple",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 802,
+          "w": 200,
+          "h": 127,
+          "z": 2
+        },
+        {
+          "id": "food_trolley",
+          "label": "Troli Makanan",
+          "image": "food_trolley",
+          "color": "#dd3d8a",
+          "x": 650,
+          "y": 652,
+          "w": 105,
+          "h": 165,
+          "z": 2
+        },
+        {
+          "id": "floor_cushion",
+          "label": "Kursi Pink (hadap kanan)",
+          "image": "chair_side",
+          "color": "#c51c5e",
+          "x": 130,
+          "y": 798,
+          "w": 160,
+          "h": 173,
+          "z": 2
+        },
+        {
+          "id": "floor_cushion2",
+          "label": "Kursi Pink (hadap kiri)",
+          "image": "chair_side_left",
+          "color": "#c51c5e",
+          "x": 590,
+          "y": 798,
+          "w": 160,
+          "h": 173,
+          "z": 2
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Dapur",
+      "background": "kitchen_bg",
+      "wallColor": "#ffe64d",
+      "floorColor": "#a8e6b8",
+      "items": [
+        {
+          "id": "shelf",
+          "label": "Rak",
+          "image": "shelf",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 230,
+          "w": 200,
+          "h": 190,
+          "z": 0
+        },
+        {
+          "id": "pendant_lamp",
+          "label": "Lampu Gantung",
+          "image": "pendant_lamp",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 69,
+          "w": 80,
+          "h": 137,
+          "z": 0
+        },
+        {
+          "id": "stove",
+          "label": "Kompor",
+          "image": "stove",
+          "color": "#ffb3cc",
+          "x": 70,
+          "y": 674,
+          "w": 140,
+          "h": 191,
+          "z": 1
+        },
+        {
+          "id": "kitchen_set",
+          "label": "Kitchen Set",
+          "image": "kitchen_set",
+          "color": "#ffb3cc",
+          "x": 370,
+          "y": 665,
+          "w": 460,
+          "h": 210,
+          "z": 1
+        },
+        {
+          "id": "fridge",
+          "label": "Kulkas",
+          "image": "fridge",
+          "color": "#ffb3cc",
+          "x": 660,
+          "y": 618,
+          "w": 120,
+          "h": 303,
+          "z": 1
+        },
+        {
+          "id": "dining_table",
+          "label": "Meja Makan",
+          "image": "dining_table",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 783,
+          "w": 420,
+          "h": 214,
+          "z": 1
+        },
+        {
+          "id": "cake",
+          "label": "Kue",
+          "image": "cake",
+          "color": "#ffb3cc",
+          "x": 280,
+          "y": 696,
+          "w": 65,
+          "h": 79,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "fruit_basket",
+          "label": "Keranjang Buah",
+          "image": "fruit_basket",
+          "color": "#ffb3cc",
+          "x": 390,
+          "y": 692,
+          "w": 95,
+          "h": 89,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "trash_bin",
+          "label": "Tempat Sampah",
+          "image": "trash_bin",
+          "color": "#ffb3cc",
+          "x": 640,
+          "y": 836,
+          "w": 65,
+          "h": 99,
+          "z": 2
+        },
+        {
+          "id": "fruit_painting",
+          "label": "Lukisan Buah",
+          "image": "fruit_painting",
+          "color": "#ffb3cc",
+          "x": 580,
+          "y": 230,
+          "w": 130,
+          "h": 133,
+          "z": 0
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "window",
+          "image": "kitchen_window2",
+          "x": 150,
+          "y": 230,
+          "w": 130,
+          "h": 132
+        }
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "Ruang Makan",
+      "background": "dining_bg",
+      "wallColor": "#ffd8c0",
+      "floorColor": "#e8a050",
+      "items": [
+        {
+          "id": "still_life",
+          "label": "Lukisan Buah",
+          "image": "still_life",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 280,
+          "w": 200,
+          "h": 221,
+          "z": 0
+        },
+        {
+          "id": "chandelier",
+          "label": "Lampu Kristal",
+          "image": "chandelier",
+          "color": "#ffb3cc",
+          "x": 575,
+          "y": 63,
+          "w": 110,
+          "h": 125,
+          "z": 0
+        },
+        {
+          "id": "china_cabinet",
+          "label": "Lemari Piring",
+          "image": "china_cabinet",
+          "color": "#ffb3cc",
+          "x": 90,
+          "y": 599,
+          "w": 150,
+          "h": 342,
+          "z": 1
+        },
+        {
+          "id": "sideboard",
+          "label": "Bufet",
+          "image": "sideboard",
+          "color": "#ffb3cc",
+          "x": 605,
+          "y": 653,
+          "w": 200,
+          "h": 184,
+          "z": 1
+        },
+        {
+          "id": "rug",
+          "label": "Karpet",
+          "image": "rug_family",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 780,
+          "w": 420,
+          "h": 226,
+          "z": 0
+        },
+        {
+          "id": "dining_set",
+          "label": "Meja Makan Besar",
+          "image": "dining_feast",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 745,
+          "w": 460,
+          "h": 266,
+          "z": 1
+        },
+        {
+          "id": "tea_set",
+          "label": "Set Teh",
+          "image": "tea_set",
+          "color": "#ffb3cc",
+          "x": 600,
+          "y": 772,
+          "w": 90,
+          "h": 56,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "fridge",
+          "label": "Kulkas",
+          "image": "fridge",
+          "color": "#ffb3cc",
+          "x": 225,
+          "y": 644,
+          "w": 100,
+          "h": 252,
+          "z": 1
+        },
+        {
+          "id": "plant",
+          "label": "Tanaman",
+          "image": "fig_plant",
+          "color": "#ffb3cc",
+          "x": 45,
+          "y": 810,
+          "w": 70,
+          "h": 155,
+          "z": 2
+        },
+        {
+          "id": "tea_table",
+          "label": "Meja Teko",
+          "image": "tea_table",
+          "color": "#ffb3cc",
+          "x": 600,
+          "y": 836,
+          "w": 95,
+          "h": 105,
+          "z": 1
+        }
+      ]
+    },
+    {
+      "id": "terrace",
+      "name": "Teras",
+      "background": "terrace_bg",
+      "wallColor": "#a8d8f0",
+      "floorColor": "#e8d0b0",
+      "items": [
+        {
+          "id": "rocking_chair",
+          "label": "Kursi Goyang",
+          "image": "rocking_chair_r",
+          "color": "#ffb3cc",
+          "x": 120,
+          "y": 668,
+          "w": 210,
+          "h": 264,
+          "z": 1
+        },
+        {
+          "id": "doormat",
+          "label": "Keset",
+          "image": "doormat",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 612,
+          "w": 170,
+          "h": 73,
+          "z": 0
+        },
+        {
+          "id": "birdhouse",
+          "label": "Rumah Burung",
+          "image": "birdhouse",
+          "color": "#ffb3cc",
+          "x": 665,
+          "y": 618,
+          "w": 70,
+          "h": 223,
+          "z": 1
+        },
+        {
+          "id": "lounge_chair",
+          "label": "Kursi Santai",
+          "image": "lounge_chair",
+          "color": "#ffffff",
+          "x": 455,
+          "y": 681,
+          "w": 200,
+          "h": 218,
+          "z": 1
+        },
+        {
+          "id": "side_table",
+          "label": "Meja Kecil",
+          "image": "side_table",
+          "color": "#ffffff",
+          "x": 300,
+          "y": 688,
+          "w": 130,
+          "h": 205,
+          "z": 1
+        },
+        {
+          "id": "flower_pot",
+          "label": "Pot Bunga",
+          "image": "flower_pot",
+          "color": "#ff8fb1",
+          "x": 590,
+          "y": 701,
+          "w": 110,
+          "h": 118,
+          "z": 1
+        },
+        {
+          "id": "bicycle",
+          "label": "Sepeda",
+          "image": "bicycle",
+          "color": "#ffb3cc",
+          "x": 540,
+          "y": 787,
+          "w": 300,
+          "h": 196,
+          "z": 2
+        },
+        {
+          "id": "cat",
+          "label": "Kucing",
+          "image": "cat",
+          "color": "#ffa040",
+          "x": 240,
+          "y": 834,
+          "w": 140,
+          "h": 103,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "shoe_rack",
+          "label": "Rak Sepatu",
+          "image": "shoe_rack",
+          "color": "#dd3d8a",
+          "x": 90,
+          "y": 821,
+          "w": 120,
+          "h": 134,
+          "z": 2
+        }
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "name": "Wardrobe",
+      "background": "wardrobe_bg",
+      "wallColor": "#d8c8f0",
+      "floorColor": "#ffc8dc",
+      "items": [
+        {
+          "id": "wardrobe_closet",
+          "label": "Lemari Kaca",
+          "image": "glass_wardrobe",
+          "color": "#ffb3cc",
+          "x": 90,
+          "y": 615,
+          "w": 160,
+          "h": 290,
+          "z": 1
+        },
+        {
+          "id": "mirror",
+          "label": "Cermin",
+          "image": "mirror_tall",
+          "color": "#ffb3cc",
+          "x": 235,
+          "y": 588,
+          "w": 130,
+          "h": 345,
+          "z": 1
+        },
+        {
+          "id": "clothes_rack",
+          "label": "Rak Baju",
+          "image": "clothes_rack",
+          "color": "#ffb3cc",
+          "x": 430,
+          "y": 618,
+          "w": 280,
+          "h": 213,
+          "z": 1
+        },
+        {
+          "id": "hat_stand",
+          "label": "Gantungan Topi",
+          "image": "hat_stand",
+          "color": "#ffb3cc",
+          "x": 605,
+          "y": 633,
+          "w": 100,
+          "h": 224,
+          "z": 1
+        },
+        {
+          "id": "shoe_shelf",
+          "label": "Rak Sepatu",
+          "image": "shoe_shelf",
+          "color": "#ffb3cc",
+          "x": 672,
+          "y": 720,
+          "w": 90,
+          "h": 99,
+          "z": 1
+        },
+        {
+          "id": "dresser",
+          "label": "Lemari Tas Kaca",
+          "image": "bag_cabinet",
+          "color": "#ffb3cc",
+          "x": 90,
+          "y": 768,
+          "w": 130,
+          "h": 243,
+          "z": 2
+        },
+        {
+          "id": "pouf",
+          "label": "Pouf",
+          "image": "pouf",
+          "color": "#ffb3cc",
+          "x": 320,
+          "y": 825,
+          "w": 120,
+          "h": 110,
+          "z": 2
+        },
+        {
+          "id": "handbag",
+          "label": "Tas",
+          "image": "handbag",
+          "color": "#ffb3cc",
+          "x": 460,
+          "y": 840,
+          "w": 85,
+          "h": 89,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "heels",
+          "label": "Sepatu Hak",
+          "image": "heels",
+          "color": "#ffb3cc",
+          "x": 610,
+          "y": 848,
+          "w": 110,
+          "h": 80,
+          "z": 2,
+          "small": true
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Ruang Keluarga",
+      "background": "family_bg",
+      "wallColor": "#d8f0d8",
+      "floorColor": "#e8c090",
+      "items": [
+        {
+          "id": "family_photo",
+          "label": "Foto Keluarga",
+          "image": "family_photo",
+          "color": "#ffb3cc",
+          "x": 120,
+          "y": 275,
+          "w": 160,
+          "h": 152,
+          "z": 0
+        },
+        {
+          "id": "wall_clock",
+          "label": "Jam Dinding",
+          "image": "wall_clock",
+          "color": "#ffb3cc",
+          "x": 520,
+          "y": 250,
+          "w": 105,
+          "h": 114,
+          "z": 0
+        },
+        {
+          "id": "tv_cabinet",
+          "label": "TV",
+          "image": "tv_pig",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 616,
+          "w": 250,
+          "h": 177,
+          "z": 1
+        },
+        {
+          "id": "piano",
+          "label": "Piano",
+          "image": "piano",
+          "color": "#ffb3cc",
+          "x": 600,
+          "y": 630,
+          "w": 175,
+          "h": 179,
+          "z": 1
+        },
+        {
+          "id": "bookshelf",
+          "label": "Rak Buku",
+          "image": "bookshelf",
+          "color": "#ffb3cc",
+          "x": 115,
+          "y": 570,
+          "w": 210,
+          "h": 340,
+          "z": 1
+        },
+        {
+          "id": "fig_plant",
+          "label": "Tanaman",
+          "image": "fig_plant",
+          "color": "#ffb3cc",
+          "x": 680,
+          "y": 687,
+          "w": 75,
+          "h": 166,
+          "z": 1
+        },
+        {
+          "id": "rug",
+          "label": "Karpet",
+          "image": "rug_family",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 790,
+          "w": 340,
+          "h": 183,
+          "z": 0
+        },
+        {
+          "id": "family_sofa",
+          "label": "Sofa Keluarga",
+          "image": "family_sofa",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 800,
+          "w": 380,
+          "h": 143,
+          "z": 1
+        },
+        {
+          "id": "beanbag",
+          "label": "Bean Bag",
+          "image": "beanbag_side",
+          "color": "#ffb3cc",
+          "x": 630,
+          "y": 824,
+          "w": 130,
+          "h": 122,
+          "z": 2
+        },
+        {
+          "id": "meadow_painting",
+          "label": "Lukisan Taman",
+          "image": "meadow_painting",
+          "color": "#ffb3cc",
+          "x": 300,
+          "y": 300,
+          "w": 90,
+          "h": 251,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kamar Anak",
+      "background": "kids_bg",
+      "wallColor": "#cfe6ff",
+      "floorColor": "#ffe9a8",
+      "items": [
+        {
+          "id": "bunk_bed",
+          "label": "Kasur Tingkat",
+          "image": "rainbow_bunk",
+          "color": "#ffb3cc",
+          "x": 150,
+          "y": 648,
+          "w": 260,
+          "h": 265,
+          "z": 1
+        },
+        {
+          "id": "study_desk",
+          "label": "Meja Belajar",
+          "image": "study_desk",
+          "color": "#ffb3cc",
+          "x": 580,
+          "y": 656,
+          "w": 190,
+          "h": 199,
+          "z": 1
+        },
+        {
+          "id": "rainbow_rug",
+          "label": "Karpet Pelangi",
+          "image": "rainbow_rug",
+          "color": "#ffb3cc",
+          "x": 370,
+          "y": 800,
+          "w": 360,
+          "h": 195,
+          "z": 0
+        },
+        {
+          "id": "toy_chest",
+          "label": "Kotak Mainan",
+          "image": "toy_chest",
+          "color": "#ffb3cc",
+          "x": 135,
+          "y": 818,
+          "w": 140,
+          "h": 139,
+          "z": 2
+        },
+        {
+          "id": "toy_blocks",
+          "label": "Balok Mainan",
+          "image": "toy_blocks",
+          "color": "#ffb3cc",
+          "x": 255,
+          "y": 846,
+          "w": 90,
+          "h": 87,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "rocking_horse",
+          "label": "Kuda Goyang",
+          "image": "rocking_horse",
+          "color": "#ffb3cc",
+          "x": 380,
+          "y": 800,
+          "w": 170,
+          "h": 171,
+          "z": 2
+        },
+        {
+          "id": "teepee",
+          "label": "Tenda",
+          "image": "teepee",
+          "color": "#ffb3cc",
+          "x": 600,
+          "y": 771,
+          "w": 230,
+          "h": 234,
+          "z": 2
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "window",
+          "image": "kids_window",
+          "x": 400,
+          "y": 320,
+          "w": 230,
+          "h": 228
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Taman",
+      "background": "garden_bg",
+      "wallColor": "#bfe6ff",
+      "floorColor": "#a8dc8c",
+      "items": [
+        {
+          "id": "flower_bush",
+          "label": "Semak Bunga",
+          "image": "flower_bush",
+          "color": "#ffb3cc",
+          "x": 660,
+          "y": 844,
+          "w": 110,
+          "h": 92,
+          "z": 2
+        },
+        {
+          "id": "tree",
+          "label": "Pohon Apel",
+          "image": "apple_tree",
+          "color": "#ffb3cc",
+          "x": 145,
+          "y": 535,
+          "w": 240,
+          "h": 340,
+          "z": 1
+        },
+        {
+          "id": "swing",
+          "label": "Ayunan",
+          "image": "swing",
+          "color": "#ffb3cc",
+          "x": 560,
+          "y": 600,
+          "w": 220,
+          "h": 211,
+          "z": 1
+        },
+        {
+          "id": "bench",
+          "label": "Bangku",
+          "image": "bench",
+          "color": "#ffb3cc",
+          "x": 415,
+          "y": 790,
+          "w": 220,
+          "h": 150,
+          "z": 2
+        },
+        {
+          "id": "fountain",
+          "label": "Air Mancur",
+          "image": "fountain",
+          "color": "#ffb3cc",
+          "x": 115,
+          "y": 766,
+          "w": 200,
+          "h": 244,
+          "z": 2
+        },
+        {
+          "id": "mango_tree",
+          "label": "Pohon Mangga",
+          "image": "mango_tree",
+          "color": "#ffb3cc",
+          "x": 375,
+          "y": 540,
+          "w": 240,
+          "h": 329,
+          "z": 1
+        },
+        {
+          "id": "gnome",
+          "label": "Kurcaci",
+          "image": "gnome",
+          "color": "#ffb3cc",
+          "x": 260,
+          "y": 815,
+          "w": 70,
+          "h": 140,
+          "z": 2
+        },
+        {
+          "id": "bunny",
+          "label": "Kelinci",
+          "image": "bunny",
+          "color": "#ffb3cc",
+          "x": 560,
+          "y": 826,
+          "w": 80,
+          "h": 127,
+          "z": 2
+        }
+      ]
+    },
+    {
+      "id": "pool",
+      "name": "Kolam Renang",
+      "background": "pool_bg",
+      "wallColor": "#c8f0f0",
+      "floorColor": "#f4ead8",
+      "items": [
+        {
+          "id": "umbrella",
+          "label": "Payung",
+          "image": "umbrella",
+          "color": "#ffb3cc",
+          "x": 90,
+          "y": 435,
+          "w": 170,
+          "h": 252,
+          "z": 1
+        },
+        {
+          "id": "juice_table",
+          "label": "Meja Jus & Buah",
+          "image": "juice_table",
+          "color": "#ffb3cc",
+          "x": 60,
+          "y": 740,
+          "w": 100,
+          "h": 113,
+          "z": 1
+        },
+        {
+          "id": "water_slide",
+          "label": "Perosotan",
+          "image": "water_slide",
+          "color": "#ffb3cc",
+          "x": 320,
+          "y": 654,
+          "w": 110,
+          "h": 93,
+          "z": 1
+        },
+        {
+          "id": "swim_ring",
+          "label": "Pelampung",
+          "image": "swim_ring",
+          "color": "#ffb3cc",
+          "x": 500,
+          "y": 655,
+          "w": 90,
+          "h": 88,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "flamingo",
+          "label": "Flamingo",
+          "image": "flamingo",
+          "color": "#ffb3cc",
+          "x": 585,
+          "y": 720,
+          "w": 120,
+          "h": 112,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "sun_lounger",
+          "label": "Kursi Berjemur",
+          "image": "sun_lounger",
+          "color": "#ffb3cc",
+          "x": 90,
+          "y": 820,
+          "w": 160,
+          "h": 91,
+          "z": 2
+        },
+        {
+          "id": "beach_ball",
+          "label": "Bola Pantai",
+          "image": "beach_ball",
+          "color": "#ffb3cc",
+          "x": 420,
+          "y": 800,
+          "w": 70,
+          "h": 72,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "towel_rack",
+          "label": "Rak Handuk",
+          "image": "pool_towel_rack",
+          "color": "#ffb3cc",
+          "x": 280,
+          "y": 280,
+          "w": 110,
+          "h": 172,
+          "z": 1
+        },
+        {
+          "id": "rinse_shower",
+          "label": "Tempat Bilas",
+          "image": "rinse_shower",
+          "color": "#ffb3cc",
+          "x": 45,
+          "y": 432,
+          "w": 70,
+          "h": 177,
+          "z": 1
+        }
+      ],
+      "fixtures": [
+        {
+          "id": "pool",
+          "image": "pool_oval",
+          "x": 440,
+          "y": 700,
+          "w": 560,
+          "h": 386
+        }
+      ]
+    },
+    {
+      "id": "bbq",
+      "name": "Area Barbeque",
+      "background": "bbq_bg",
+      "wallColor": "#ffd0d0",
+      "floorColor": "#d0d0d8",
+      "items": [
+        {
+          "id": "freezer",
+          "label": "Kulkas Frozen Food",
+          "image": "freezer",
+          "color": "#ffb3cc",
+          "x": 660,
+          "y": 644,
+          "w": 110,
+          "h": 253,
+          "z": 1
+        },
+        {
+          "id": "bbq_rug",
+          "label": "Karpet",
+          "image": "bbq_rug",
+          "color": "#ffb3cc",
+          "x": 410,
+          "y": 780,
+          "w": 380,
+          "h": 227,
+          "z": 0
+        },
+        {
+          "id": "bbq_grill",
+          "label": "Panggangan",
+          "image": "bbq_grill",
+          "color": "#ffb3cc",
+          "x": 105,
+          "y": 656,
+          "w": 170,
+          "h": 229,
+          "z": 1
+        },
+        {
+          "id": "picnic_table",
+          "label": "Meja Piknik",
+          "image": "picnic_table",
+          "color": "#ffb3cc",
+          "x": 410,
+          "y": 698,
+          "w": 360,
+          "h": 203,
+          "z": 1
+        },
+        {
+          "id": "camp_chair",
+          "label": "Kursi Lipat",
+          "image": "camp_chair",
+          "color": "#ffb3cc",
+          "x": 440,
+          "y": 832,
+          "w": 120,
+          "h": 117,
+          "z": 1
+        },
+        {
+          "id": "satay_plate",
+          "label": "Sate",
+          "image": "satay_plate",
+          "color": "#ffb3cc",
+          "x": 355,
+          "y": 640,
+          "w": 110,
+          "h": 77,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "watermelon",
+          "label": "Semangka",
+          "image": "watermelon",
+          "color": "#ffb3cc",
+          "x": 470,
+          "y": 640,
+          "w": 100,
+          "h": 65,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "picnic_basket",
+          "label": "Keranjang Piknik",
+          "image": "picnic_basket",
+          "color": "#ffb3cc",
+          "x": 200,
+          "y": 822,
+          "w": 130,
+          "h": 132,
+          "z": 2
+        },
+        {
+          "id": "cooler",
+          "label": "Kotak Es",
+          "image": "cooler",
+          "color": "#ffb3cc",
+          "x": 640,
+          "y": 826,
+          "w": 120,
+          "h": 124,
+          "z": 2
+        }
+      ]
+    },
+    {
+      "id": "balcony",
+      "name": "Balkon",
+      "background": "balcony_bg",
+      "wallColor": "#cfe8ff",
+      "floorColor": "#f0b890",
+      "items": [
+        {
+          "id": "book_stack",
+          "label": "Tumpukan Buku",
+          "image": "book_stack",
+          "color": "#ffb3cc",
+          "x": 650,
+          "y": 824,
+          "w": 100,
+          "h": 128,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "planter_box",
+          "label": "Pot Panjang",
+          "image": "planter_box",
+          "color": "#ffb3cc",
+          "x": 400,
+          "y": 558,
+          "w": 240,
+          "h": 134,
+          "z": 0
+        },
+        {
+          "id": "cactus",
+          "label": "Kaktus",
+          "image": "cactus",
+          "color": "#ffb3cc",
+          "x": 250,
+          "y": 640,
+          "w": 70,
+          "h": 121,
+          "z": 1
+        },
+        {
+          "id": "hanging_chair",
+          "label": "Kursi Gantung",
+          "image": "hanging_chair",
+          "color": "#ffb3cc",
+          "x": 115,
+          "y": 613,
+          "w": 210,
+          "h": 384,
+          "z": 1
+        },
+        {
+          "id": "bird_cage",
+          "label": "Sangkar Burung",
+          "image": "birdcage_stand",
+          "color": "#ffb3cc",
+          "x": 655,
+          "y": 674,
+          "w": 80,
+          "h": 201,
+          "z": 1
+        },
+        {
+          "id": "outdoor_rug",
+          "label": "Karpet",
+          "image": "outdoor_rug",
+          "color": "#ffb3cc",
+          "x": 400,
+          "y": 770,
+          "w": 520,
+          "h": 254,
+          "z": 0
+        },
+        {
+          "id": "bistro_table",
+          "label": "Meja Kafe",
+          "image": "bistro_table",
+          "color": "#ffb3cc",
+          "x": 420,
+          "y": 734,
+          "w": 310,
+          "h": 193,
+          "z": 1
+        },
+        {
+          "id": "watering_can",
+          "label": "Penyiram",
+          "image": "watering_can",
+          "color": "#ffb3cc",
+          "x": 270,
+          "y": 854,
+          "w": 100,
+          "h": 68,
+          "z": 2
+        }
+      ]
+    },
+    {
+      "id": "rooftop",
+      "name": "Rooftop",
+      "background": "rooftop_bg",
+      "wallColor": "#d8c8f0",
+      "floorColor": "#e0b890",
+      "items": [
+        {
+          "id": "paper_lanterns",
+          "label": "Lampion",
+          "image": "paper_lanterns",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 180,
+          "w": 600,
+          "h": 197,
+          "z": 0
+        },
+        {
+          "id": "palm",
+          "label": "Palem",
+          "image": "palm",
+          "color": "#ffb3cc",
+          "x": 75,
+          "y": 646,
+          "w": 130,
+          "h": 227,
+          "z": 1
+        },
+        {
+          "id": "outdoor_sofa",
+          "label": "Sofa Luar",
+          "image": "outdoor_sofa",
+          "color": "#ffb3cc",
+          "x": 320,
+          "y": 640,
+          "w": 300,
+          "h": 160,
+          "z": 1
+        },
+        {
+          "id": "lavender",
+          "label": "Pot Lavender",
+          "image": "lavender",
+          "color": "#ffb3cc",
+          "x": 455,
+          "y": 658,
+          "w": 80,
+          "h": 134,
+          "z": 1
+        },
+        {
+          "id": "telescope",
+          "label": "Teleskop",
+          "image": "telescope",
+          "color": "#ffb3cc",
+          "x": 565,
+          "y": 667,
+          "w": 120,
+          "h": 176,
+          "z": 1
+        },
+        {
+          "id": "wood_table",
+          "label": "Meja Kayu",
+          "image": "wood_table",
+          "color": "#ffb3cc",
+          "x": 95,
+          "y": 830,
+          "w": 130,
+          "h": 115,
+          "z": 2
+        },
+        {
+          "id": "fire_pit",
+          "label": "Api Unggun",
+          "image": "fire_pit",
+          "color": "#ffb3cc",
+          "x": 320,
+          "y": 805,
+          "w": 190,
+          "h": 166,
+          "z": 2
+        },
+        {
+          "id": "hammock",
+          "label": "Hammock",
+          "image": "hammock",
+          "color": "#ffb3cc",
+          "x": 575,
+          "y": 823,
+          "w": 230,
+          "h": 130,
+          "z": 2
+        },
+        {
+          "id": "snack_basket",
+          "label": "Keranjang Cemilan",
+          "image": "snack_basket",
+          "color": "#ffb3cc",
+          "x": 95,
+          "y": 748,
+          "w": 80,
+          "h": 85,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "palm2",
+          "label": "Palem 2",
+          "image": "palm",
+          "color": "#ffb3cc",
+          "x": 665,
+          "y": 664,
+          "w": 110,
+          "h": 192,
+          "z": 1
+        },
+        {
+          "id": "lamp_post",
+          "label": "Lampu Taman",
+          "image": "lamp_post",
+          "color": "#ffb3cc",
+          "x": 695,
+          "y": 562,
+          "w": 45,
+          "h": 156,
+          "z": 1
+        }
+      ]
+    },
+    {
+      "id": "flowergarden",
+      "name": "Taman Bunga",
+      "background": "flowergarden_bg",
+      "wallColor": "#d8f0ff",
+      "floorColor": "#b8e0a0",
+      "items": [
+        {
+          "id": "butterfly",
+          "label": "Kupu-kupu",
+          "image": "butterfly",
+          "color": "#ffb3cc",
+          "x": 500,
+          "y": 330,
+          "w": 80,
+          "h": 69,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "rose_arch",
+          "label": "Gapura Bunga",
+          "image": "rose_arch",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 502,
+          "w": 200,
+          "h": 297,
+          "z": 0
+        },
+        {
+          "id": "tulips",
+          "label": "Pot Tulip",
+          "image": "tulips",
+          "color": "#ffb3cc",
+          "x": 95,
+          "y": 636,
+          "w": 90,
+          "h": 139,
+          "z": 1
+        },
+        {
+          "id": "bird_bath",
+          "label": "Tempat Minum Burung",
+          "image": "bird_bath",
+          "color": "#ffb3cc",
+          "x": 530,
+          "y": 656,
+          "w": 90,
+          "h": 129,
+          "z": 1
+        },
+        {
+          "id": "sunflower",
+          "label": "Bunga Matahari",
+          "image": "sunflower",
+          "color": "#ffb3cc",
+          "x": 645,
+          "y": 592,
+          "w": 100,
+          "h": 225,
+          "z": 1
+        },
+        {
+          "id": "wheelbarrow",
+          "label": "Gerobak Bunga",
+          "image": "wheelbarrow",
+          "color": "#ffb3cc",
+          "x": 165,
+          "y": 770,
+          "w": 220,
+          "h": 139,
+          "z": 1
+        },
+        {
+          "id": "flower_basket",
+          "label": "Keranjang Bunga",
+          "image": "flower_basket",
+          "color": "#ffb3cc",
+          "x": 245,
+          "y": 832,
+          "w": 110,
+          "h": 117,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "beehive",
+          "label": "Kandang Lebah 1",
+          "image": "beehive",
+          "color": "#ffb3cc",
+          "x": 630,
+          "y": 822,
+          "w": 120,
+          "h": 131,
+          "z": 2
+        },
+        {
+          "id": "bench",
+          "label": "Bangku Taman",
+          "image": "bench",
+          "color": "#ffb3cc",
+          "x": 400,
+          "y": 822,
+          "w": 200,
+          "h": 136,
+          "z": 2
+        },
+        {
+          "id": "flower_bush",
+          "label": "Semak Bunga",
+          "image": "flower_bush",
+          "color": "#ffb3cc",
+          "x": 245,
+          "y": 610,
+          "w": 130,
+          "h": 109,
+          "z": 1
+        },
+        {
+          "id": "lamp_post",
+          "label": "Lampu Taman",
+          "image": "lamp_post",
+          "color": "#ffb3cc",
+          "x": 692,
+          "y": 784,
+          "w": 55,
+          "h": 191,
+          "z": 2
+        },
+        {
+          "id": "beehive2",
+          "label": "Kandang Lebah 2",
+          "image": "beehive",
+          "color": "#ffb3cc",
+          "x": 60,
+          "y": 830,
+          "w": 110,
+          "h": 120,
+          "z": 2
+        },
+        {
+          "id": "beehive3",
+          "label": "Kandang Lebah 3",
+          "image": "beehive",
+          "color": "#ffb3cc",
+          "x": 530,
+          "y": 836,
+          "w": 100,
+          "h": 109,
+          "z": 2
+        }
+      ]
+    },
+    {
+      "id": "catroom",
+      "name": "Kandang Kucing",
+      "background": "catroom_bg",
+      "wallColor": "#ffe0c8",
+      "floorColor": "#e0a870",
+      "items": [
+        {
+          "id": "cat_portrait",
+          "label": "Lukisan Kucing",
+          "image": "cat_portrait",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 300,
+          "w": 150,
+          "h": 200,
+          "z": 0
+        },
+        {
+          "id": "cat_tree",
+          "label": "Menara Kucing",
+          "image": "cat_tree",
+          "color": "#ffb3cc",
+          "x": 95,
+          "y": 646,
+          "w": 170,
+          "h": 339,
+          "z": 1
+        },
+        {
+          "id": "cat_bed",
+          "label": "Kasur Kucing",
+          "image": "cat_bed",
+          "color": "#ffb3cc",
+          "x": 505,
+          "y": 842,
+          "w": 140,
+          "h": 96,
+          "z": 1
+        },
+        {
+          "id": "cat_house",
+          "label": "Rumah Kucing",
+          "image": "cat_house",
+          "color": "#ffb3cc",
+          "x": 590,
+          "y": 653,
+          "w": 190,
+          "h": 184,
+          "z": 1
+        },
+        {
+          "id": "yarn",
+          "label": "Bola Benang",
+          "image": "yarn",
+          "color": "#ffb3cc",
+          "x": 190,
+          "y": 862,
+          "w": 60,
+          "h": 57,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "food_bowl",
+          "label": "Mangkuk Makan",
+          "image": "food_bowl",
+          "color": "#ffb3cc",
+          "x": 380,
+          "y": 852,
+          "w": 100,
+          "h": 66,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "kitten",
+          "label": "Kucing",
+          "image": "kitten",
+          "color": "#ffb3cc",
+          "x": 640,
+          "y": 818,
+          "w": 110,
+          "h": 140,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "cat_house2",
+          "label": "Rumah Kucing 2",
+          "image": "cat_house",
+          "color": "#ffb3cc",
+          "x": 330,
+          "y": 653,
+          "w": 190,
+          "h": 184,
+          "z": 1
+        },
+        {
+          "id": "orange_cat",
+          "label": "Kucing Oren",
+          "image": "orange_cat",
+          "color": "#ffb3cc",
+          "x": 270,
+          "y": 820,
+          "w": 100,
+          "h": 137,
+          "z": 2,
+          "small": true
+        },
+        {
+          "id": "white_cat_photo",
+          "label": "Foto Kucing Putih",
+          "image": "white_cat_photo",
+          "color": "#ffb3cc",
+          "x": 590,
+          "y": 330,
+          "w": 120,
+          "h": 138,
+          "z": 0
+        },
+        {
+          "id": "paw_rug",
+          "label": "Karpet Cakar",
+          "image": "paw_rug",
+          "color": "#ffb3cc",
+          "x": 380,
+          "y": 800,
+          "w": 260,
+          "h": 180,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "id": "karaoke",
+      "name": "Ruang Karaoke",
+      "background": "karaoke_bg",
+      "wallColor": "#7a50b0",
+      "floorColor": "#402060",
+      "items": [
+        {
+          "id": "neon_heart",
+          "label": "Neon Hati",
+          "image": "neon_heart",
+          "color": "#ffb3cc",
+          "x": 140,
+          "y": 300,
+          "w": 130,
+          "h": 118,
+          "z": 0
+        },
+        {
+          "id": "disco_ball",
+          "label": "Bola Disko",
+          "image": "disco_ball",
+          "color": "#ffb3cc",
+          "x": 600,
+          "y": 80,
+          "w": 110,
+          "h": 160,
+          "z": 0
+        },
+        {
+          "id": "karaoke_screen",
+          "label": "Layar Karaoke",
+          "image": "karaoke_screen",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 514,
+          "w": 280,
+          "h": 271,
+          "z": 0
+        },
+        {
+          "id": "speaker",
+          "label": "Speaker",
+          "image": "speaker",
+          "color": "#ffb3cc",
+          "x": 80,
+          "y": 607,
+          "w": 90,
+          "h": 236,
+          "z": 1
+        },
+        {
+          "id": "mic_stand",
+          "label": "Mikrofon",
+          "image": "mic_stand",
+          "color": "#ffb3cc",
+          "x": 540,
+          "y": 659,
+          "w": 70,
+          "h": 252,
+          "z": 1
+        },
+        {
+          "id": "spotlight",
+          "label": "Lampu Sorot",
+          "image": "spotlight",
+          "color": "#ffb3cc",
+          "x": 655,
+          "y": 640,
+          "w": 90,
+          "h": 191,
+          "z": 1
+        },
+        {
+          "id": "karaoke_sofa",
+          "label": "Sofa Bulat",
+          "image": "karaoke_sofa_back",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 806,
+          "w": 340,
+          "h": 164,
+          "z": 2
+        },
+        {
+          "id": "snack_table",
+          "label": "Meja Camilan",
+          "image": "snack_table",
+          "color": "#ffb3cc",
+          "x": 360,
+          "y": 690,
+          "w": 180,
+          "h": 153,
+          "z": 2
+        },
+        {
+          "id": "round_sofa1",
+          "label": "Sofa Bulat 1",
+          "image": "round_sofa_side",
+          "color": "#ffb3cc",
+          "x": 95,
+          "y": 816,
+          "w": 130,
+          "h": 145,
+          "z": 2
+        },
+        {
+          "id": "round_sofa2",
+          "label": "Sofa Bulat 2",
+          "image": "round_sofa_left",
+          "color": "#ffb3cc",
+          "x": 625,
+          "y": 816,
+          "w": 130,
+          "h": 145,
+          "z": 2
+        }
+      ]
+    }
+  ],
+  "startLevel": 1
+}

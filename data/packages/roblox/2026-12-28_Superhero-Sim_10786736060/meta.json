@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10786736060",
+  "title": "[🎄] Superhero Sim",
+  "url": "https://www.roblox.com/games/126076748899817",
+  "rank": 10,
+  "creator": "GG Survive",
+  "category": "All",
+  "description": "Fly over the city, answer emergency calls and save everyone!\n\n🦸 Rip open your shirt and launch into the sky in your hero suit\n🚌 Hold up a bus on a collapsing bridge, lift a sinking ferry, stop a runaway train\n✈️ Catch a falling seaplane by the wing and bring it down safely\n🔥 Carry people off a burning tower\n👊 Punch muggers, throw thieves and stop a store robbery\n🔫 Break up a gang war in the alley: keep moving, they shoot where you were!\n⚡ Beat Surge, the villain who blacks out the city\n💥 Smash straight through skyscrapers at full speed\n💰 Earn cash for every rescue and upgrade punch, eye beams, flight and grip\n🎨 Unlock suits and glowing flight trails\n\nControls: Jump twice to fly · Left click to punch · Hold right click for eye beams · E to grab and lift\n\n👍 Like and favorite for new calls!",
+  "metrics": {
+    "playing": 16665,
+    "visits": 13326507,
+    "favorites": 471995,
+    "up_votes": 24759,
+    "down_votes": 1593,
+    "like_ratio_pct": 94.0
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

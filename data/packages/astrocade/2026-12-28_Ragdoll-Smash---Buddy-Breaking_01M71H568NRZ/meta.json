@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M71H568NRZXVK3X5BWPEKKH9",
+  "title": "Ragdoll Smash - Buddy Breaking",
+  "url": "https://www.astrocade.com/games/ragdoll-smash---buddy-breaking/01M71H568NRZXVK3X5BWPEKKH9",
+  "rank": 3,
+  "creator": "yuki_chan",
+  "category": "trending",
+  "description": "Fling, smash and destroy the ragdoll with 80 wild weapons, vehicles and traps. Earn coins, buy outfits!",
+  "metrics": {
+    "plays": 767352
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1d3701e0ae074613adf66e97bda39df6.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Ragdoll-Smash---Buddy-Breaking_01M71H568NRZ/bundle",
+    "downloaded_assets": 0,
+    "failed_assets": 0,
+    "total_bytes": 112894
+  },
+  "errors": []
+}

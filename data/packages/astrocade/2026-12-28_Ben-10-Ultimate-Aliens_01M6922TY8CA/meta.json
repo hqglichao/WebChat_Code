@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M6922TY8CAM4BKTB68FQJJ3J",
+  "title": "Ben 10: Ultimate Aliens",
+  "url": "https://www.astrocade.com/games/ben-10-ultimate-aliens/01M6922TY8CAM4BKTB68FQJJ3J",
+  "rank": 2,
+  "creator": "ShadowZ",
+  "category": "top_picks",
+  "description": "Go Ultimate in Bellwood! Transform into Humungousaur, Swampfire, Big Chill, Echo Echo and many more, evolve them into their Ultimate forms and battle Vilgax, Albedo and Aggregor.",
+  "metrics": {
+    "plays": 1274702
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1793453251796_01M6929Q6M77G6G3N7VDVD7JF7.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-28_Ben-10-Ultimate-Aliens_01M6922TY8CA/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 4918492
+  },
+  "errors": []
+}

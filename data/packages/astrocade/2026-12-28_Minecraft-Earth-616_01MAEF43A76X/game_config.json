@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "seed": 42,
+    "movementSpeed": 1,
+    "miningSpeed": 1,
+    "renderDistance": 6,
+    "skyColor": "#78A7FF",
+    "waterLevel": 18,
+    "terrainHeight": 25,
+    "treeDensity": 3.5,
+    "jumpPower": 1,
+    "tntPower": 3.5,
+    "tntFuse": 2.2,
+    "cloudSpeed": 2.4,
+    "villageFrequency": 0.85,
+    "villagersPerVillage": 5,
+    "golemsPerVillage": 1,
+    "dayLength": 300,
+    "cropGrowth": 1,
+    "animalDensity": 0.7
+  }
+}

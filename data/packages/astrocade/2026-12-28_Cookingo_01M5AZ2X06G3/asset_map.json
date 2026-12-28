@@ -1,0 +1,1874 @@
+{
+  "ui_tap_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/94f59a2ddfee458f915c92dfc2ce2746.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Creator-uploaded smartphone touchscreen tap (first tap of the upload, trimmed to 0.1s, loudness-matched); used for all button / menu taps.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oil_pour_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/db193dfce33b4e979f01468eb41c8ce9.mp3",
+    "type": "audio",
+    "prompt": "Brief one-shot sound of cooking oil pouring into a warm pan. Small liquid 'glug' sound followed by a delicate, high-pitched shimmer sizzle. Close-up, cozy, lightly cartoonish, appetizing and clean.",
+    "description": "Liquid oil pouring into a pan followed by a very light initial sizzle. (Loudness-mastered with a peak limiter for phone speakers.)",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.5,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/oil_pour_sfx_5baed09a-4310-48f4-9f12-37166578ef6e.ogg",
+    "animation": null
+  },
+  "steak_sizzle_loop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/42c8083df8e84b29877f8b99d61e8054.mp3",
+    "type": "audio",
+    "prompt": "Seamless loop of a quiet steak sizzle. Gentle bubbling and occasional soft crackles of fat. Warm, appetizing, and consistent. No harsh hissing, designed as a background layer for a cooking simulation.",
+    "description": "A continuous, cozy, and gentle sizzle of meat cooking in a pan. (Loudness-mastered with a peak limiter for phone speakers.)",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 10,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/steak_sizzle_loop_c4da9c37-5ebf-436d-8b78-b83bd06ca6b3.ogg",
+    "animation": null
+  },
+  "cozy_kitchen_music_loop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/991e2b7f34184198b331855855c5807a.mp3",
+    "type": "audio",
+    "prompt": "Relaxing, cheerful background music for a premium casual mobile cooking game: soft piano, gentle fingerpicked acoustic guitar, playful marimba, subtle kitchen-inspired percussion (shaker, wooden spoon taps, brushes). Cozy café atmosphere, warm major-key melodies, ~95 BPM, steady dynamics, seamless loop, no vocals.",
+    "description": "Cozy café-style cooking game loop (60s): soft piano, acoustic guitar, marimba and light kitchen percussion; calm, cheerful and unobtrusive for long sessions. (Loudness-mastered with a peak limiter for phone speakers.)",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/cozy_kitchen_music_loop_f74bee66-cc9b-46cc-96e3-b75182f290ce.ogg",
+    "animation": null
+  },
+  "01a634518b0fac2ea06db6d9e0274e43299f2078eee134fb13e769deb46b3c7e.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0ae3184b43be44daa7fae7c249e1166b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided high-resolution beige checkered steak gameplay background with terracotta wooden bottom ledge, used as-is behind gameplay.",
+    "subtype": null,
+    "aspect_ratio": [
+      940,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_spoon.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792448268004_01M5B3W1Q430RGMV7SF10DHQ99.item_spoon.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded spoon image for the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      520,
+      139
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_pepper.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792448268102_01M5B3W1T630ND10RFPNHQ8EYP.item_pepper.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded pepper shaker image for the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      203,
+      370
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_salt.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792448268167_01M5B3W1W724WQ3WR9ZVRP4XBM.item_salt.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded salt container image for the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      316,
+      395
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_cutting_board.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0201174af1bc481f87c9bb5aaa53b0d5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded wooden cutting board image for the Cookingo game asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      795,
+      487
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_meat.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c80c34ff42cb4b32bafdd31f11795462.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded raw steak image for the Cookingo game asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      519,
+      482
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cook_06_hand_pointer.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cook_06_hand_pointer_png_f62fba22-8217-4541-869b-8d4c30769e14.webp",
+    "type": "image",
+    "prompt": "Upscale and enhance the white cartoon glove pointing hand in image 1 to high resolution. Maintain the exact pose, fingertip location at the top-left, and thick black outlines. Clean all jagged edges and compression artifacts for crisp antialiasing. Do not change the design, do not add elements, and do not add a background. Keep the background transparent.",
+    "description": "High-resolution upscale of the white cartoon tutorial pointer glove, preserving exact silhouette and pose.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      779,
+      991
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oil_bottle.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792461368748_01M5BGBVDC6ZN1CD1RRKDZ1CBK.oil_bottle.png",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded cartoon oil bottle, saved in asset library only; not used in gameplay.",
+    "subtype": null,
+    "aspect_ratio": [
+      241,
+      676
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "stove_pan.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/stove_pan_png_edb8bdc2-4a59-4bb9-8ba0-490a4b3a22f0.webp",
+    "type": "image",
+    "prompt": "Modify the input image to remove the faint horizontal line inside the cast iron skillet's base. The cooking surface inside the pan must be a perfectly smooth, seamless, dark cast iron texture with no artifacts or seams. Ensure the induction stove body, power button, and skillet are fully opaque and solid. Maintain the original art style, colors, and perspective. The area outside the rectangular stove must remain transparent.",
+    "description": "Cleaned up induction stove and cast iron skillet with a seamless, smooth pan interior.",
+    "subtype": "object",
+    "aspect_ratio": [
+      843,
+      1111
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_round_1.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/plate_round_1_png_7cd2e2f1-b7e6-4400-be35-2fa497cb0880.webp",
+    "type": "image",
+    "prompt": "Remove the dark charcoal background from image 1, replacing everything outside the outer circular plate rim with transparency. Preserve the ivory interior, highlights, and dark crisp circular outline exactly as they appear. Remove any cast shadows outside the plate. Ensure edges are sharp and high-resolution with no feathering or blur.",
+    "description": "A high-resolution round ivory plate with a dark outline, processed to have a transparent background.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1012,
+      1005
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_round_2.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/plate_round_2_png_538b2f83-231e-459b-b153-b1bf98ae2ff9.webp",
+    "type": "image",
+    "prompt": "Edit the image plate_round_2.png to remove the dark charcoal square background and any cast shadows. Replace the background with true transparency, strictly preserving the ivory interior, highlights, and the dark crisp circular outline of the plate. Ensure the edges are sharply defined and high resolution with no blur or feathering, maintaining the exact original shape and colors.",
+    "description": "Cleaned up ivory round plate with transparent background and sharp edges.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1012,
+      1006
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tray_rectangle.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/tray_rectangle_png_290af133-11f8-4362-a890-477a6c38bec5.webp",
+    "type": "image",
+    "prompt": "Remove the dark background and cast shadows from image 1, replacing them with a clean, true transparent alpha channel. Preserve the original rectangular tray silhouette, the dark crisp outer rim, and the smooth ivory interior exactly as shown. Keep all original highlights and color gradations. Ensure sharp, high-resolution contours without any blurring at the edges. Do not redesign the tray; strictly perform a background removal and edge cleanup.",
+    "description": "Cleaned up version of the rectangular tray with a transparent background for the plating UI.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1261,
+      728
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "garlic.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/garlic_png_8eb708a8-a3d6-4ccf-9345-7175fc54a91f.webp",
+    "type": "image",
+    "prompt": "Remove the brown background around and between the garlic pieces in the image, replacing it with true transparency. Preserve the ivory-colored garlic pieces, their crisp dark outlines, and highlights exactly as they appear. Remove any external shadows or glows. Ensure sharp, high-resolution edges with no blur, maintaining the original art style and detail.",
+    "description": "Cleaned up garlic cloves with transparent background and crisp outlines.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1137,
+      835
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "butter.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792535406395_01M5DPZ9SV1417Q23V3SWCGV4G.butter.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Original user-uploaded golden butter cube for Steak ingredient plate and pan; restores butter.png mistakenly replaced by oil bottle.",
+    "subtype": null,
+    "aspect_ratio": [
+      489,
+      446
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "rosemary.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/24c531da35644c34a6c95f61a4af93f3.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded rosemary image for the Cookingo game asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      892,
+      546
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cooked_steak.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cooked_steak_png_7bc150d0-c4dc-4150-8084-c83e5fcff8c6.webp",
+    "type": "image",
+    "prompt": "Enhance and upscale the existing illustrated cooked steak in image. Improve the crispness of the texture, sharpen the grill marks, and define the edges to remove blurriness. Maintain the exact same cutlet silhouette, pose, and color palette. Ensure the result is high resolution with a transparent background. No additional food or redesign.",
+    "description": "An upscaled and sharpened version of the cooked steak illustration for the serving scene.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1019,
+      955
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_large.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/plate_large_png_04d6894d-6d9d-4e4b-912c-9f8c1461d90a.webp",
+    "type": "image",
+    "prompt": "Upscale and sharpen the original ivory serving plate in image 1. Increase clarity and sharpness of the dark rim and outlines while removing softness and blur. Maintain the exact silhouette, ivory and cream colors, and circular design. Ensure the output has a transparent background and no new elements are added.",
+    "description": "A high-resolution, sharpened upscale of the ivory serving plate with a dark outline and transparent background.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1012,
+      959
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "file_0000000014cc8211b97eed90493b6b48.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/file_0000000014cc8211b97eed90493b6b48_png_13cae834-ea0c-4a14-91d6-456c4dd33420.webp",
+    "type": "image",
+    "prompt": "Enhance and upscale the restaurant interior from image 1, using image 2 as a reference for the desired sharpness. Specifically improve the clarity of the dining area, chandelier, and curtains. Reconstruct crisp linework and remove JPEG artifacts and blurring while strictly preserving the exact composition, furniture placement, warm color palette, and cartoon illustration style. Keep the foreground wooden table surface and geometry identical to the original.",
+    "description": "High-resolution, sharpened version of the cozy cartoon restaurant interior with enhanced linework and detail.",
+    "subtype": "background",
+    "aspect_ratio": [
+      768,
+      1365
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "fork.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fork_png_1cb35dc8-92d0-47e6-9327-07bd41501a52.webp",
+    "type": "image",
+    "prompt": "Sharpen and upscale the silver cartoon fork in image 1. Enhance the definition of the four tines, clean up the outlines to be perfectly crisp, and refine the reflective highlights on the metallic surface. Maintain the exact original shape, vertical orientation, and color palette. Ensure the output is a high-resolution game-ready asset with a transparent background and no blurred edges.",
+    "description": "Upscaled and sharpened silver cartoon fork with crisp outlines and reflective highlights for the table setting.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      316,
+      1243
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "knife.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/knife_png_c634d34f-2e2c-476d-85d5-c441b985daf4.webp",
+    "type": "image",
+    "prompt": "Upscale and sharpen the existing silver cartoon knife in image 1. Add subtle metallic highlights and ensure clean, crisp edges while maintaining the exact shape, orientation, colors, and proportions. The output must be a professional-quality game asset with a transparent background.",
+    "description": "Upscaled and sharpened silver cartoon knife with metallic highlights and a clean edge.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      235,
+      1252
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "serving_board.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/09db1391c11d4e0d97a91cc6ce8750c1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded wooden serving board image for Cookingo's dining and plating scenes.",
+    "subtype": null,
+    "aspect_ratio": [
+      930,
+      459
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wine_bottle.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792551758964_01M5E6JB3CWA4HZCHQXJRV9JQV.wine_bottle.png",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded wine bottle image for Cookingo's restaurant table setting.",
+    "subtype": null,
+    "aspect_ratio": [
+      257,
+      789
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wine_glass.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792551759040_01M5E6JB608R6AXS1GG0W62W7S.wine_glass.png",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded wine glass image for Cookingo's restaurant table setting.",
+    "subtype": null,
+    "aspect_ratio": [
+      275,
+      487
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "customer_boy_eating.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/abd85dec86f84619ab281391a8572ed0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded cartoon image of a smiling boy customer eating with a fork and sparkles, intended for Cookingo's customer scene.",
+    "subtype": null,
+    "aspect_ratio": [
+      1072,
+      1169
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "customer_boy_excited.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/215abf16e5ee45a9bb0eb4fddb29eeab.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded excited cartoon boy with fork and sparkles, replacing waiting customer in restaurant.",
+    "subtype": null,
+    "aspect_ratio": [
+      1233,
+      1206
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "garden_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5d5ea684b1eb4a19b84fce02863b5bbe.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided portrait sunny farm background for Level 2 lettuce garden.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "lettuce_head": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/58eab98311a2410eaccd17a74d98be59.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided lettuce illustration for harvesting in Level 2.",
+    "subtype": null,
+    "aspect_ratio": [
+      904,
+      882
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "harvest_sack": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b859c10d3c294b24a5e053b8853d9446.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-provided burlap sack illustration for lettuce collection in Level 2.",
+    "subtype": null,
+    "aspect_ratio": [
+      898,
+      788
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "garden_veg_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/453acccc0b2b40ef84e2f7f2a54daef2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User's updated sunny cartoon garden background for the tomato and cucumber harvest stage and Veggies editor preview.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sack_tomato.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/sack_tomato_png_4200f282-0679-422e-870e-07db6e43ce4c.webp",
+    "type": "image",
+    "prompt": "Upscale and sharpen the exact tomato burlap sack illustration from image 1. Preserve the silhouette, opening, and tomato emblem. Refine the fabric texture and linework to be crisp and clean while maintaining the original warm colors and composition. High resolution, 2048px, professional clean game asset, transparent background.",
+    "description": "A high-resolution, sharpened burlap tomato sack with a tomato emblem, used for harvesting gameplay.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1022,
+      974
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sack_cucumber.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/sack_cucumber_png_52428062-3cbc-4a20-9bd2-ed1db586bb6f.webp",
+    "type": "image",
+    "prompt": "Upscale and sharpen the burlap sack illustration from image. Maintain the exact silhouette, the green cucumber emblem on the front, and the open top. Refine the fabric weave texture and clean up the linework to be crisp and professional. Keep the warm color palette and ensure it has a transparent background. Do not add new objects, shadows, or glows; preserve the exact original composition.",
+    "description": "A high-resolution upscale of the burlap cucumber sack illustration, preserving the original design and texture.",
+    "subtype": "object",
+    "aspect_ratio": [
+      1022,
+      977
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "garden_kitchen_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b0b9068f1fcb40ada41a0b50ad3681a1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded blue marble kitchen backdrop with built-in sink and faucet, wooden cutting board and right-hand prep surface for Level 2 kitchen.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_tomato.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1094f36e88ff411fbc303dd25cd1fcb9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded pink-rimmed tomato emblem plate for Cookingo's vegetable kitchen.",
+    "subtype": null,
+    "aspect_ratio": [
+      598,
+      520
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_cucumber.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a4cbfdc0a9124f129e048228c3036459.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded pink-rimmed cucumber emblem plate for Cookingo's vegetable kitchen.",
+    "subtype": null,
+    "aspect_ratio": [
+      600,
+      517
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_lettuce.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ab22ed1cddb14b88904ca7491bca762d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded pink-rimmed lettuce emblem plate for Cookingo's vegetable kitchen.",
+    "subtype": null,
+    "aspect_ratio": [
+      595,
+      515
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "kitchen_knife.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792636944454_01M5GQT026QTSEPWQ7GAFGQG8A.knife.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Chef knife with orange wooden handle for Level 2 kitchen prep.",
+    "subtype": null,
+    "aspect_ratio": [
+      151,
+      703
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "disc_base.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/42c6eaadf97943e8be746b9d8a094ca5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Circular metallic silver dial base or stove mount disc with beveled rim",
+    "subtype": null,
+    "aspect_ratio": [
+      867,
+      763
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sharpening_steel.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d5d02c1e8d9b494bbfb9dedab3c4da5e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded sharpening steel with silver rod and wooden handle, available for future Cookingo kitchen use.",
+    "subtype": null,
+    "aspect_ratio": [
+      185,
+      2048
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "lettuce_slice": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/lettuce_slice_41fbab13-44ee-4060-badd-467de2c278e2.webp",
+    "type": "image",
+    "prompt": "Remove the plate, the table surface, and all surrounding background elements from image 1. Extract and isolate only the green cartoon sliced lettuce leaves, maintaining the ruffled frilly edges and the clean straight cut edge. Ensure the output is a single asset on a transparent background with crisp, professional edges, preserving the original hand-drawn cartoon style and vibrant green colors.",
+    "description": "Isolated sliced lettuce leaf with frilly edges for kitchen preparation.",
+    "subtype": "object",
+    "aspect_ratio": [
+      733,
+      897
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tomato_v2.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e2f6b05775f148b9bd225764b656172b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Replacement whole glossy tomato artwork for harvesting, washing and slicing.",
+    "subtype": null,
+    "aspect_ratio": [
+      835,
+      770
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cucumber_v2.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/dbbe0faa196f4b498feb88ef3e9a044e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Replacement whole cucumber artwork for harvesting, washing and slicing.",
+    "subtype": null,
+    "aspect_ratio": [
+      585,
+      886
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "egg.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5d01cc6552264e7388b9b5eb69c37e47.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded fried egg illustration, added as-is to the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      1037,
+      895
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spatula.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2627f9f3c44347c8800b75d9d7827599.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded silver spatula with an orange handle, added as-is to the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      370,
+      1008
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "toast_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c99c8b6ad5804ad8957bf931279af1dc.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded soft peach gingham portrait background for the bread-toasting scene and Toast editor preview.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tray.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/46ea5e5fb86c4a0b826a6f74ce4c1be5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded ivory rectangular serving tray, added as-is to the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      840,
+      483
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bread_slice.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bread_slice_png_d3426384-ee1e-4bbf-9096-f2e12ab6775e.webp",
+    "type": "image",
+    "prompt": "Recolor the bread slice in image 1. Change the crumb to a warm buttery ivory and champagne cream center with gentle honey-gold shading towards the edges. Transform the crust to a rich golden caramel with restrained chestnut shading on the outer edges and subtle warm highlights. Maintain the exact silhouette, proportions, dark outlines, and pore details of the original. Keep the professional polished casual cooking-game cartoon style. No added objects, garnish, or background. Ensure the background remains transparent and the edges are sharp.",
+    "description": "Recolored appetizing cartoon bread slice with buttery ivory crumb and golden caramel crust.",
+    "subtype": "object",
+    "aspect_ratio": [
+      996,
+      1010
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "Glossy Mint Green Toaster Appliance.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/66ed377fc1a9418295ebc04674b981f5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded glossy mint green toaster appliance illustration, added as-is to the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      1277,
+      1232
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tomato_slice_additional.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b13a9bf90692462c8c895acb4bb0849a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Additional uploaded glossy tomato slice, kept as-is in library only. Existing gameplay art unchanged.",
+    "subtype": null,
+    "aspect_ratio": [
+      859,
+      849
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cucumber_slice_additional.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/849ce4de77354654bf7cd9d4621be83a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Additional uploaded glossy cucumber slice, kept as-is in library only. Existing gameplay art unchanged.",
+    "subtype": null,
+    "aspect_ratio": [
+      861,
+      844
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bread_slice_upload": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ee0d9d9d754e4553b0486ad47a2708f6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded bread slice artwork, added as a separate alternate bread asset while preserving the existing bread_slice.png asset.",
+    "subtype": null,
+    "aspect_ratio": [
+      595,
+      602
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "parsley.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ee713acd3c1d4093a05eb133311ba61e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded parsley ingredient illustration for Cookingo Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      841,
+      754
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "red_onion.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c4072fe0cfaa4729a3244f54e0ea6c93.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded red onion ingredient illustration for Cookingo Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      509,
+      565
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "yellow_bell_pepper.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/21c744c86857490bb8fc80b82c49474e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded yellow bell pepper ingredient illustration for Cookingo Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      533,
+      517
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chopped_cucumber.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1a5d95458baf407db721bf491e55e3a6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded chopped cucumber ingredient image for Cookingo Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      487,
+      386
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chopped_parsley.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/57c0bf2e97b949ad874455938b959375.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded chopped parsley ingredient image for Cookingo Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      592,
+      433
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chopped_pepper_yellow.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0f3ef0f6bd1d44f4949ffadf707289d6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded chopped yellow pepper ingredient image for Cookingo Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      511,
+      386
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chopped_red_onion.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/51779dea69bb416da00a1fbfc78d0e4f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded image of chopped red onion for Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      576,
+      420
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chopped_tomato.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ce85363f34224f5ebb93c9950e334ade.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded image of chopped tomato for Goose Salad preparation.",
+    "subtype": null,
+    "aspect_ratio": [
+      530,
+      394
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_onion.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6b7d7e49b5384ad8a29381c6da14f77c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded onion-emblem plate image for the Cookingo asset library; added to assets only.",
+    "subtype": null,
+    "aspect_ratio": [
+      712,
+      612
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_parsley.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/39e84629e8a349c184c578fde4e9a37e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded parsley-emblem plate image for the Cookingo asset library; added to assets only.",
+    "subtype": null,
+    "aspect_ratio": [
+      717,
+      614
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_pepper.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/15a2e7d4d0114dac958728be3af64226.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded pepper emblem plate; asset library only, not integrated into gameplay.",
+    "subtype": null,
+    "aspect_ratio": [
+      708,
+      611
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_tomato_additional.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bd0f4b7e585741dfabe4a39cb2b33761.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Additional user-uploaded red-rimmed tomato emblem plate; library only, preserving the existing gameplay plate_tomato.png.",
+    "subtype": null,
+    "aspect_ratio": [
+      754,
+      720
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_cucumber_additional.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cb0019e38509415098b2886fdaf9d901.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded red-rimmed cucumber emblem plate for future Salad level use; asset library only.",
+    "subtype": null,
+    "aspect_ratio": [
+      759,
+      715
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "salad_dressing_herringbone_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6c7dbfd2a5e54459a167fa1b4489ba17.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Warm beige herringbone tile background for the Goose Salad dressing page shown after all vegetables are chopped and plated.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "metal_bowl.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e2bc7abbca9b48a68952d9f73c8411c1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded metal mixing bowl asset for future cooking recipes.",
+    "subtype": null,
+    "aspect_ratio": [
+      846,
+      646
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wooden_spoon.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792902024322_01M5RMKK4240WWMFZYN2K0XHB8.wooden_spoon.png",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded wooden spoon illustration for the Cookingo asset library; add to assets only, not integrated into gameplay.",
+    "subtype": null,
+    "aspect_ratio": [
+      233,
+      654
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "corn_can_empty.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c255904bb4944335a0c778c769f03a86.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded empty corn can illustration for the Cookingo asset library; asset only.",
+    "subtype": null,
+    "aspect_ratio": [
+      774,
+      1294
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plate_empty.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0b39464dbcf04de282ecdee6470c2dfa.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded empty white serving plate illustration for Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      925,
+      708
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "lemon_half.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1b2b91da9d9b4fcca46eee69dad31fa1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "User-uploaded lemon half illustration for Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      708,
+      686
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "salad_mixed_texture": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6d6fe8c7c4104b9bb7e1e87568fdf2fe.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "salad_serving_pile": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0e7f66f7bba84dd6a485521f3823a8ab.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded Glossy Rainbow Salad Pile.png used on the salad serving plate and recipe previews.",
+    "subtype": null,
+    "aspect_ratio": [
+      1287,
+      1222
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "salad_lemon_dome": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ceb075d5c06d4d7b9a52be58e6257559.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Glossy cartoon lemon dome illustration to use as the lemon ingredient on the Goose Salad dressing page.",
+    "subtype": null,
+    "aspect_ratio": [
+      1576,
+      998
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pink_bowl.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792988877063_01M5V7E487HMYWDMC76CP382FC.pink_bowl.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded pink_bowl.png, for Cookingo Spaghetti Level 4.",
+    "subtype": null,
+    "aspect_ratio": [
+      467,
+      399
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "measuring_cup.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792989359087_01M5V7WTZFE2NYE045EQSAA8XW.measuring_cup.png",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded measuring cup image for the Cookingo Spaghetti recipe.",
+    "subtype": null,
+    "aspect_ratio": [
+      435,
+      382
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "salt_shaker.png": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1792989359158_01M5V7WV1PNMC6W6KF5R5RQY4K.salt_shaker.png",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded salt shaker image for the Cookingo Spaghetti recipe.",
+    "subtype": null,
+    "aspect_ratio": [
+      235,
+      342
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "file_0000000033e08211b067b6072b61c09d.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d438d71816124a188c18d4ad4d3654de.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded portrait kitchen background for Cookingo Spaghetti Level 4, showing blue tiled wall, warm wooden countertop, and cabinetry. Intended as the Spaghetti gameplay and layout-preview background.",
+    "subtype": null,
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spaghetti_cooked_pan": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/spaghetti_cooked_pan_c25be81a-6420-490f-a355-c6022c196aeb.webp",
+    "type": "image",
+    "prompt": "Generate a top-down view of a round nest of soft cooked spaghetti noodles. The noodles should be glossy, golden-yellow, swirled, and curly, forming a roughly circular composition. Use a glossy cartoon style with thick dark-brown outlines to match the style of spaghetti.png. High resolution, detailed, transparent background, no pan, no water, no sauce, clean edges.",
+    "description": "A top-down view of cooked spaghetti noodles for the boiling pot stage.",
+    "subtype": "effect",
+    "aspect_ratio": [
+      841,
+      852
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spaghetti_raw_sticks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3655800ae16d492fb21923810f2d8183.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded bundle of raw, uncooked spaghetti sticks lying horizontally; rests on the long tray in Spaghetti Level 4 and is dragged into the pan.",
+    "subtype": null,
+    "aspect_ratio": [
+      2048,
+      685
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spaghetti_tray": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1793015598928_01M5W0XKTG9VFHSX3NXX0DH5RM.tray_rectangle_png_290af133-11f8-4362-a890-477a6c38bec5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded long rectangular cream tray with dark rim; holds the raw spaghetti in Spaghetti Level 4.",
+    "subtype": null,
+    "aspect_ratio": [
+      1261,
+      728
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spaghetti_pile_wide": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/62c0d1880d5344eebf800dfa32fb5f3c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Wide glossy pile of cooked spaghetti, used on the tongs during the transfer animation and in the serving bowl for Spaghetti Level 4.",
+    "subtype": null,
+    "aspect_ratio": [
+      1368,
+      1050
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spaghetti_pile_round": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/752c536227eb406fbd1afb2c7e835beb.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Round nest of cooked spaghetti, used as the cooked pasta appearance in the pan for Spaghetti Level 4.",
+    "subtype": null,
+    "aspect_ratio": [
+      1201,
+      1147
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spaghetti_serving_spoon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7bc90a2d6ee047189ccf93a851fc6876.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded glossy pink slotted serving spoon for lifting cooked spaghetti from the pan and carrying it into the bowl in Spaghetti Level 4.",
+    "subtype": null,
+    "aspect_ratio": [
+      887,
+      1774
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_onion": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f509d9cae6da42d6af1ff857638dbdd9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Cartoon onion illustration for the Spaghetti Level 4 Step 2 editor layout preview.",
+    "subtype": null,
+    "aspect_ratio": [
+      1308,
+      1202
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_garlic": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1793058750890_01M5XA2GDA30N4ZN5N20BH2B9K.garlic_cloves.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cartoon garlic cloves illustration for the Spaghetti Level 4 Step 2 editor layout preview.",
+    "subtype": null,
+    "aspect_ratio": [
+      468,
+      358
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_plate": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1793058751167_01M5XA2GNZZ9KNGBN0Z2WTG85N.plate_cream.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cream-colored serving plate illustration for the Spaghetti Level 4 Step 2 editor layout preview.",
+    "subtype": null,
+    "aspect_ratio": [
+      485,
+      411
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_crushed_tomatoes": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/spag2_crushed_tomatoes_e960d73b-a5f6-4dbb-9bf0-6deca9796fda.webp",
+    "type": "image",
+    "prompt": "Fill the empty opening of the crushed tomatoes can in image 1 with a rich, glossy tomato-red puree sauce. The sauce should sit inside the top opening, below the metal rim, featuring a slightly uneven surface with tiny pulp highlights and seeds for detail. Maintain the polished cute cartoon style, crisp dark outlines, and perspective of the original can. Keep the can body, label, tomato graphics, and silver rim exactly as they are in image 1, ensuring the background remains transparent and the silhouette is unchanged.",
+    "description": "A cartoon crushed tomatoes can with visible glossy tomato sauce inside the opening.",
+    "subtype": "object",
+    "aspect_ratio": [
+      842,
+      1078
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_spatula": {
+    "url": "https://dzmv1mxivz48k.cloudfront.net/images/Google_103339014412798716113/1793059485901_01M5XARY6DXEBH66Y5EQHF7EN9.spatula-1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cartoon metal spatula utensil for the Step 2 editor layout preview in Spaghetti Level 4.",
+    "subtype": null,
+    "aspect_ratio": [
+      256,
+      698
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_chef_knife": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/spag2_chef_knife_1482c343-4bf5-4db9-bac5-fe87c6f2ccaf.webp",
+    "type": "image",
+    "prompt": "Generate a single standalone kitchen chef's knife, strict straight-on front view in a vertical upright position. The blade tip points straight upward, and the warm brown wooden handle with exactly two cream-colored rivets points straight downward. The sharp cutting edge is on the LEFT side of the blade, and the straight spine is on the RIGHT side. Polished cute cartoon-game illustration style with clean dark outlines, silver reflective steel blade, no shadows, transparent background, centered full object.",
+    "description": "A vertical chef's knife for Spaghetti Level 4 preparation, featuring a wooden handle and silver blade.",
+    "subtype": "object",
+    "aspect_ratio": [
+      187,
+      1243
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_onion_slices": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d703b9eb3fad4949b901160f282d1590.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded cartoon onion slices for the Level 4 Step 2 editor layout preview.",
+    "subtype": null,
+    "aspect_ratio": [
+      909,
+      610
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "minced_garlic": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c7058ca4b38246e094ebf48c8d612f35.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded minced garlic artwork, replacing the Spaghetti Step 2 garlic slices in the editor preview and gameplay.",
+    "subtype": null,
+    "aspect_ratio": [
+      1418,
+      870
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "f1d9a5aca0f3efa163ac05bcae4540b238612fee0eb2da4db2b225a10d3e71af.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0c63a900ef074b8384c3a4b709262bee.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "A user-uploaded image of cooked spaghetti with tomato sauce and herbs, for the Cookingo asset library.",
+    "subtype": null,
+    "aspect_ratio": [
+      1254,
+      1254
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "spag2_crushed_tomatoes_empty": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bb6edd250abb48bb9cb6d57b673aab13.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "The crushed tomatoes can after pouring: empty shiny metal interior with a small sauce smear, matching spag2_crushed_tomatoes.",
+    "subtype": "object",
+    "aspect_ratio": [
+      847,
+      1085
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "level_loading_bg": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f0ece66aaadf42afa1b42c021c536e55.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded level loading background: cheerful chef girl tossing a flaming wok in a sunny kitchen.",
+    "subtype": "background",
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "cookingo_logo": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/983adca18a724e3bb9508726086532ce.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded Cookingo logo with fried-egg O's, red spatula and rolling pin (transparent background).",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1240,
+      517
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "salt_shake_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/17bfecd39b444101927f213da32205b9.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Salt: soft, crisp granular shaking and sprinkling (2.4s). Premium casual cooking SFX, loudness-mastered.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "pepper_shake_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/71058cf62223403799f642e7e39488a4.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Pepper: light shaker rattle followed by a fine seasoning sprinkle (2.4s). Premium casual cooking SFX, loudness-mastered.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_pour_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6607643d65544028b9ac70a13f5c947e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Water pouring: clean, gentle water stream pouring into a pan (3.4s). Premium casual cooking SFX, loudness-mastered.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "oil_glug_pour_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/45e6a6c2e9cf4a53a48aa476bdf070e6.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Oil pouring: smooth, slightly thick glug followed by a soft pour (3.0s). Premium casual cooking SFX, loudness-mastered.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_boil_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/d0cfc4b426764a7383d7d7f39d71640b.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Boiling water: gentle bubbling that gradually intensifies into a rolling boil (8s one-shot). Premium casual cooking SFX, loudness-mastered.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_boil_loop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/fc63f4a70b0046b4b5421d0ec4463c29.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Boiling water: seamless rolling-boil loop (5.8s, crossfaded seam). Premium casual cooking SFX, loudness-mastered.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ui_ingredient_tap_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/4ff2ea7de28e412caba8a12d649bb5ca.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Ingredient tap: gentle, playful pop when selecting/grabbing food (0.25s). Premium casual UI SFX, loudness-matched.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ui_pickup_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8a8b7052a14a47d78d6bbed79cdda1c2.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Object pickup: light, smooth rising pluck when grabbing a kitchen tool (0.21s). Premium casual UI SFX, loudness-matched.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ui_drop_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/92b8ae3d4b7c42799725086e465adcda.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Object drop: soft, satisfying placement sound when releasing an item (0.45s). Premium casual UI SFX, loudness-matched.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ui_invalid_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/e26f3629a33e496c8c46d2344203003c.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Invalid action: gentle, low-pitched soft pop for an incorrect action (0.55s). Premium casual UI SFX, loudness-matched.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "clock_tick_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/48b41a9433c144248608c937776107da.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Creator-uploaded timer ticking ('timer ticks'), cut to a seamless 3.84s loop (8 tick-tock pairs, ~4 ticks/s), loudness-matched; loops while any cooking timer runs.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "menu_background": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c176fc12299c4ec69fd04fa93389e1e0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded menu background (v2): smiling chef girl with a spatula in a bright, airy kitchen above an empty red gingham table.",
+    "subtype": "background",
+    "aspect_ratio": [
+      941,
+      1672
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "dish_steak.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b183c22892ee4ab58affba8d63dea18f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded dish art: grilled steak with roasted garlic, cherry tomatoes and parsley on a white plate (transparent background).",
+    "subtype": "object",
+    "aspect_ratio": [
+      630,
+      395
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "dish_sandwich.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bf983c97a2b449229c522541d6b76e97.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded dish art: toasted club sandwich with lettuce, tomato, cheese, ham and red onion on a white plate (transparent background).",
+    "subtype": "object",
+    "aspect_ratio": [
+      582,
+      411
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "dish_salad.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/892f13be075d4d749b42f00b24f414fc.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded dish art: fresh salad with tomatoes, cucumber, red onion and croutons in a white bowl (transparent background).",
+    "subtype": "object",
+    "aspect_ratio": [
+      571,
+      373
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "dish_spaghetti.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fa8a604cb6ff4aaf95e74d5115cbd8d1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded dish art: spaghetti with meatballs, tomato sauce, parmesan and basil on a white plate (transparent background).",
+    "subtype": "object",
+    "aspect_ratio": [
+      597,
+      361
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "badge_1.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1c89730eb30d4e5d9a422546633cf469.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded level badge \"1\": glossy orange medal with red ribbon (transparent background).",
+    "subtype": "ui",
+    "aspect_ratio": [
+      200,
+      128
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "badge_2.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1787fb523c1041d184c099b65b9585c2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded level badge \"2\": glossy orange medal with red ribbon (transparent background).",
+    "subtype": "ui",
+    "aspect_ratio": [
+      200,
+      127
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "badge_3.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8c24a454be434fe985b3163e39ad77d4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded level badge \"3\": glossy orange medal with red ribbon (transparent background).",
+    "subtype": "ui",
+    "aspect_ratio": [
+      195,
+      123
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "badge_4.png": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fce94bb39f5405885b9dc3d923bd371.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded level badge \"4\": glossy orange medal with red ribbon (transparent background).",
+    "subtype": "ui",
+    "aspect_ratio": [
+      198,
+      123
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "locked_chef_badge": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/40b14f18a27c41bb90d52547ecb7dbc5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-uploaded locked-level badge: golden padlock on a chef-hat medallion with spatula, rolling pin and red bow (transparent).",
+    "subtype": "ui",
+    "aspect_ratio": [
+      400,
+      362
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "knife_chop_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/4e54506688964344b6b8480607a7c178.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Creator-uploaded knife chop (freesound 'knife throw'), trimmed so the hit lands 60ms in (0.46s), loudness-matched; played on every chopping tap.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}
