@@ -1,0 +1,9 @@
+{
+  "wallColor": "#120c40",
+  "floorColor": "#070632",
+  "floorY": 980,
+  "pourFlowRate": 680,
+  "waveDamping": 0.986,
+  "enableOverpressure": false,
+  "freezeMetalBlocks": false
+}

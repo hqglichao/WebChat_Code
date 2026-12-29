@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8E3J24EK96A3WGHT2RKY7HQ",
+  "title": "Capture the Flag!",
+  "url": "https://www.astrocade.com/games/capture-the-flag/01M8E3J24EK96A3WGHT2RKY7HQ",
+  "rank": 5,
+  "creator": "Voxels",
+  "category": "top_picks",
+  "description": "Red vs blue in the sky! Mine wool, wall in your flag, bridge across, grab the enemy flag and run it home. Carriers are slow and seen by all. First to 3 wins!",
+  "metrics": {
+    "plays": 356200
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1795769843535_01M8E3JFTF82GSEY6X904ZHJ4P.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_Capture-the-Flag_01M8E3J24EK9/bundle",
+    "downloaded_assets": 58,
+    "failed_assets": 0,
+    "total_bytes": 3684135
+  },
+  "errors": []
+}

@@ -1,0 +1,15 @@
+{
+  "bgm_towel": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Bright bouncy casual hotel lobby loop, no bells",
+    "duration_secs": 57.28,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M70DW5SJCWSZJ3NH84JMS1NH_385b012d-0617-4de4-a970-da79888a8844_242e2454-0fa3-4286-a859-14f8f061c822.ogg",
+    "prompt": "Bright bouncy casual mobile game background loop, cheerful hotel lobby vibe, light funk bass, plucky marimba and soft electric piano, steady 112 BPM groove, no bells, no vocals",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M70DW5SJCWSZJ3NH84JMS1NH_385b012d-0617-4de4-a970-da79888a8844_242e2454-0fa3-4286-a859-14f8f061c822.mp3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10771959469",
+  "title": "CALAMITY [RELEASE] ",
+  "url": "https://www.roblox.com/games/113191753203169",
+  "rank": 6,
+  "creator": "Sushi Deluxe Studios",
+  "category": "All",
+  "description": "CALAMITY is a Open World Voxel Jujutsu Kaisen Game.\n\n💻 | All Devices \n\nDeveloped by Sushi Deluxe Studios",
+  "metrics": {
+    "playing": 147475,
+    "visits": 13037828,
+    "favorites": 78776,
+    "up_votes": 50963,
+    "down_votes": 6841,
+    "like_ratio_pct": 88.2
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

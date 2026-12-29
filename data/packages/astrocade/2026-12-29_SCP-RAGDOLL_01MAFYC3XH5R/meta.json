@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAFYC3XH5RGYTTJNAV4HEQVN",
+  "title": "SCP RAGDOLL",
+  "url": "https://www.astrocade.com/games/scp-ragdoll/01MAFYC3XH5RGYTTJNAV4HEQVN",
+  "rank": 4,
+  "creator": "uch455",
+  "category": "trending",
+  "description": "A research site breach! Play as an agent with 50 wild tools or become an SCP with six forms and send blocky ragdolls flying.",
+  "metrics": {
+    "plays": 361027
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/41ed07288c5b4fc8958c425f83eb8cb2.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_SCP-RAGDOLL_01MAFYC3XH5R/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 2224466
+  },
+  "errors": []
+}

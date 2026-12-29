@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M70FR1VE2GH63AVCC71V94E5",
+  "title": "Towel Rush Hotel",
+  "url": "https://www.astrocade.com/games/towel-rush-hotel/01M70FR1VE2GH63AVCC71V94E5",
+  "rank": 10,
+  "creator": "CrazyHaribo",
+  "category": "top_picks",
+  "description": "Scoop the stinking towel pit, wash, sell and grow a five-star hotel!",
+  "metrics": {
+    "plays": 80633
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/38414350-a061-706a-ab50-c3e0688c7aa8/1797270825542_01M9TV0TJ6ZQHHPAN16D9ENW07.jpg",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_Towel-Rush-Hotel_01M70FR1VE2G/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 4047636
+  },
+  "errors": []
+}

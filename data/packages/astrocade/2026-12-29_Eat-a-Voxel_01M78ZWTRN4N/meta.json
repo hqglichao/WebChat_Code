@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M78ZWTRN4N99PC0ZT4YXYEF1",
+  "title": "Eat a Voxel",
+  "url": "https://www.astrocade.com/games/eat-a-voxel/01M78ZWTRN4N99PC0ZT4YXYEF1",
+  "rank": 9,
+  "creator": "blackwidowink",
+  "category": "top_picks",
+  "description": "Steer a hungry hole through cozy voxel dioramas. Eat what's underneath and watch everything above tumble in.",
+  "metrics": {
+    "plays": 81458
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/35d96f5806cc49b4943c64783b62337e.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_Eat-a-Voxel_01M78ZWTRN4N/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 1825902
+  },
+  "errors": []
+}

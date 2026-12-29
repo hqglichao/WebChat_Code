@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA7RR0KJ63W1RJ6HYA7326J1",
+  "title": "Food Toss",
+  "url": "https://www.astrocade.com/games/food-toss/01MA7RR0KJ63W1RJ6HYA7326J1",
+  "rank": 8,
+  "creator": "aminraza99",
+  "category": "top_picks",
+  "description": "Train your power, buy better food, throw down colorful biomes, discover rare animals with dramatic reveals, and climb the Time Played leaderboard!",
+  "metrics": {
+    "plays": 88993
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/66ba411a9fb043e79aaa861f5d010c9b.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_Food-Toss_01MA7RR0KJ63/bundle",
+    "downloaded_assets": 20,
+    "failed_assets": 0,
+    "total_bytes": 2710065
+  },
+  "errors": []
+}

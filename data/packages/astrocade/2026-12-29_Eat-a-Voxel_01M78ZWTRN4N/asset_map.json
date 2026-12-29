@@ -1,0 +1,28 @@
+{
+  "music": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_116089529532852572437/1794594963824_01M7B340BGS2968TCZZH8XAJPN.ogg",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": null,
+    "animation": null
+  },
+  "coin": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e4bce375f7fd4e1e9cb88f3ed877dc4b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

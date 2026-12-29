@@ -1,0 +1,22 @@
+{
+  "sounds": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798259547208_01MAR9Y728ZT284FW92VJEXZGP.mp3"
+  },
+  "machines": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798248784926_01MAQZNS0YNZRQ33RZB6Q296A5.mp3"
+  },
+  "voice": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798261649582_01MARBYC5EMN20SDH3NG0GPABH.mp3"
+  },
+  "music": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798259548109_01MAR9Y7YDMY8ECRWR8K2YMFH0.m4a"
+  },
+  "hints": {
+    "type": "other",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798355473622_01MAV5DN6PJZAYXNJZTRQ2K93J.txt"
+  }
+}

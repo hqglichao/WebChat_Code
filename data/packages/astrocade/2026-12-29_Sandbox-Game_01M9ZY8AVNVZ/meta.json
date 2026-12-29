@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9ZY8AVNVZE73T84CCQB6AYY",
+  "title": "Sandbox Game",
+  "url": "https://www.astrocade.com/games/sandbox-game/01M9ZY8AVNVZE73T84CCQB6AYY",
+  "rank": 3,
+  "creator": "VeryName",
+  "category": "trending",
+  "description": "A 2D puzzle game where you manage liquid flow across a dark laboratory wall and the floor. Tap containers to select liquids and strategically spill them onto the floor or into wall plates to transmute rare elements and solve challenges.\n\n\n• Dynamic fluid physics that react differently when hitting the floor versus the wall plates.\n• Increasing complexity with volatile liquids that must be carefully balanced to avoid lab disasters.",
+  "metrics": {
+    "plays": 449285
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/09e0573381414f009d97e3c20218fd96.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_Sandbox-Game_01M9ZY8AVNVZ/bundle",
+    "downloaded_assets": 19,
+    "failed_assets": 0,
+    "total_bytes": 999307
+  },
+  "errors": []
+}

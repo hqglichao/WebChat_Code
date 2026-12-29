@@ -1,0 +1,41 @@
+{
+  "id": 10771959469,
+  "rootPlaceId": 113191753203169,
+  "name": "CALAMITY [RELEASE] ",
+  "description": "CALAMITY is a Open World Voxel Jujutsu Kaisen Game.\n\n💻 | All Devices \n\nDeveloped by Sushi Deluxe Studios",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 819859458,
+    "name": "Sushi Deluxe Studios",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": true
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 145458,
+  "visits": 13037828,
+  "maxPlayers": 15,
+  "created": "2026-10-19T18:37:19.488Z",
+  "updated": "2026-12-28T03:09:33.992Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "RPG",
+  "genre_l2": "Action RPG",
+  "untranslated_genre_l1": "rpg",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 78776,
+  "canonicalUrlPath": "/games/113191753203169/CALAMITY",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

@@ -1,0 +1,10 @@
+{
+  "game_id": "01M9ZY8AVNVZE73T84CCQB6AYY",
+  "title": "Sandbox Game",
+  "description": "A 2D puzzle game where you manage liquid flow across a dark laboratory wall and the floor. Tap containers to select liquids and strategically spill them onto the floor or into wall plates to transmute rare elements and solve challenges.\n\n\n• Dynamic fluid physics that react differently when hitting the floor versus the wall plates.\n• Increasing complexity with volatile liquids that must be carefully balanced to avoid lab disasters.",
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/09e0573381414f009d97e3c20218fd96.webp",
+  "created_at": 1797442095,
+  "updated_at": 1798487002441.2097,
+  "art_style": null,
+  "code_minified": true
+}

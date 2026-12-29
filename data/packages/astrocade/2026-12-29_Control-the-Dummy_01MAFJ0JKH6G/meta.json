@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAFJ0JKH6GFDJBSF31G92WPE",
+  "title": "Control the Dummy",
+  "url": "https://www.astrocade.com/games/control-the-dummy/01MAFJ0JKH6GFDJBSF31G92WPE",
+  "rank": 6,
+  "creator": "standard_",
+  "category": "trending",
+  "description": "Mess with a ragdoll Santa in a snowy pine forest! Snowballs, gift bombs, reindeer charges — or grab the RC remote and drive him around while he yells \"Bachao!\"",
+  "metrics": {
+    "plays": 340436
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e25ddb7c60224b8d9e59ffe6b5c44f0a.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-29_Control-the-Dummy_01MAFJ0JKH6G/bundle",
+    "downloaded_assets": 21,
+    "failed_assets": 0,
+    "total_bytes": 598305
+  },
+  "errors": []
+}

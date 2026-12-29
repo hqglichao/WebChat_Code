@@ -1,0 +1,11 @@
+{
+  "tuning": {
+    "speed": 1,
+    "growth": 1,
+    "nibble": 1,
+    "gravity": 1,
+    "target": 0.85,
+    "quality": "auto",
+    "editLevel": "dining-1"
+  }
+}
