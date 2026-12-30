@@ -1,0 +1,89 @@
+{
+  "fish": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_105747559945584285610/1798156817100_01MAN7Z4PCABRW26P3FQYS3K53.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "giant tuna sheet: blue, gold, grilled, fillet",
+    "subtype": null,
+    "aspect_ratio": [
+      768,
+      1536
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "faces": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_105747559945584285610/1798153450970_01MAN4RDETX1MBGCQACJW6D2NJ.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "raw and grilled steak faces",
+    "subtype": null,
+    "aspect_ratio": [
+      512,
+      256
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ice": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_105747559945584285610/1798153451583_01MAN4RE1ZXHFMSDM7E7R0YC0H.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "frozen lake",
+    "subtype": null,
+    "aspect_ratio": [
+      512,
+      512
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bgm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MAN3VGP5E9C9QXJEGZYVV9SQ_893be785-8e90-46aa-b3d3-37a58b97d08a_4eff6ff5-8176-4830-8f08-5076e7a86e6b.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Cheerful winter fishing village tune, original",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 37.569875,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MAN3VGP5E9C9QXJEGZYVV9SQ_893be785-8e90-46aa-b3d3-37a58b97d08a_4eff6ff5-8176-4830-8f08-5076e7a86e6b.ogg",
+    "animation": null
+  },
+  "sfx_fire": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MAN3VHAPK92PS4C514KE379F_e9896415-838f-4a6c-8950-7250fbf236dd_f07162a4-af8a-4502-8a79-7a77647177c1.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Flamethrower and sizzle loop",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MAN3VHAPK92PS4C514KE379F_e9896415-838f-4a6c-8950-7250fbf236dd_f07162a4-af8a-4502-8a79-7a77647177c1.ogg",
+    "animation": null
+  },
+  "sfx_slice": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MAN3VJ0XG2CX9E7S74WY7618_b016e91d-6cd9-4752-bfc8-d6182cf82dbc_331019c8-5bfe-4b72-b404-32165fbcfc62.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Slicing loop",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MAN3VJ0XG2CX9E7S74WY7618_b016e91d-6cd9-4752-bfc8-d6182cf82dbc_331019c8-5bfe-4b72-b404-32165fbcfc62.ogg",
+    "animation": null
+  }
+}

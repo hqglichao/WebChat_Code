@@ -1,0 +1,282 @@
+{
+  "player": {
+    "moveSpeed": 6,
+    "sprintMultiplier": 1.8
+  },
+  "camera": {
+    "distance": 6,
+    "height": 2.5,
+    "mouseSensitivity": 2
+  },
+  "environment": {
+    "groundColor": "#555555",
+    "skyColor": "#87CEEB",
+    "timeOfDay": 13,
+    "scenery": "urban"
+  },
+  "physics": {
+    "gravity": 18,
+    "groundFriction": 0.6
+  },
+  "crowd": {
+    "size": 15,
+    "marchSpeed": 0.2,
+    "jointStiffness": 0.35,
+    "signRatio": 0.5,
+    "spawnInterval": 0.6,
+    "pathRadius": 14,
+    "rallyAgainstPlayer": true,
+    "waveInterval": 28
+  },
+  "bat": {
+    "knockback": 12,
+    "swingSpeed": 1
+  },
+  "bomb": {
+    "blastRadius": 5,
+    "launchForce": 16,
+    "fuseTime": 1.8,
+    "throwPower": 11,
+    "dismember": true,
+    "breakRadius": 0.75
+  },
+  "flamethrower": {
+    "range": 7,
+    "fuelCapacity": 5,
+    "burnTime": 3.5,
+    "charDuration": 30
+  },
+  "rocket": {
+    "blastRadius": 7,
+    "force": 21,
+    "reloadTime": 1.2,
+    "speed": 26
+  },
+  "pushGun": {
+    "force": 14,
+    "range": 9,
+    "cooldown": 0.7
+  },
+  "gravityGun": {
+    "range": 10,
+    "maxHeld": 5,
+    "throwForce": 6
+  },
+  "props": {
+    "density": 1,
+    "durability": 1
+  },
+  "effects": {
+    "screenShake": 1
+  },
+  "chainsaw": {
+    "cutTime": 0.35,
+    "reach": 2,
+    "flingForce": 5,
+    "juiceAmount": 1
+  },
+  "acidGun": {
+    "fireRate": 8,
+    "speed": 16,
+    "corrosion": 1,
+    "tankCapacity": 6,
+    "poolLifetime": 10
+  },
+  "katana": {
+    "slashSpeed": 1,
+    "reach": 2.6,
+    "slideForce": 1.2
+  },
+  "hammer": {
+    "smashForce": 14,
+    "swingSpeed": 1,
+    "reach": 2.2,
+    "shockRadius": 3.2
+  },
+  "catapult": {
+    "launchPower": 22,
+    "launchAngle": 45,
+    "grabRange": 2.6
+  },
+  "freezeGun": {
+    "range": 7,
+    "freezeTime": 1.2,
+    "frozenDuration": 14,
+    "tankCapacity": 6,
+    "iceCubeLife": 9
+  },
+  "roadRoller": {
+    "pushSpeed": 3.2,
+    "crushStrength": 1
+  },
+  "lawnMower": {
+    "pushSpeed": 3.6,
+    "shredPower": 1,
+    "spitForce": 7
+  },
+  "virusInjection": {
+    "sicknessTime": 10,
+    "contagion": 0.35,
+    "reach": 2.2,
+    "hiveAmount": 1
+  },
+  "dog": {
+    "runSpeed": 8.5,
+    "biteStrength": 1,
+    "maxDogs": 3,
+    "lifetime": 30
+  },
+  "bear": {
+    "runSpeed": 7,
+    "strength": 1.4,
+    "maxBears": 2,
+    "lifetime": 30
+  },
+  "eagle": {
+    "flySpeed": 11,
+    "dropHeight": 10,
+    "maxEagles": 2,
+    "lifetime": 35
+  },
+  "elephant": {
+    "walkSpeed": 5,
+    "stompPower": 1.5,
+    "maxElephants": 1,
+    "lifetime": 35
+  },
+  "anaconda": {
+    "slitherSpeed": 4.5,
+    "squeezePower": 1,
+    "maxSnakes": 1,
+    "lifetime": 40
+  },
+  "gorilla": {
+    "runSpeed": 7,
+    "strength": 1.3,
+    "maxGorillas": 2,
+    "lifetime": 35
+  },
+  "car": {
+    "maxSpeed": 21,
+    "acceleration": 14,
+    "steering": 1.18,
+    "impactForce": 0.9
+  },
+  "flail": {
+    "power": 1,
+    "swingSpeed": 1,
+    "chainLength": 1.3,
+    "tearChance": 0.35
+  },
+  "ants": {
+    "swarmSize": 70,
+    "speed": 3.2,
+    "eatSpeed": 0.65,
+    "maxSwarms": 2,
+    "lifetime": 30
+  },
+  "tiger": {
+    "runSpeed": 10,
+    "strength": 1.3,
+    "eatSpeed": 1,
+    "maxTigers": 2,
+    "lifetime": 35
+  },
+  "thunder": {
+    "power": 1,
+    "boltCount": 1,
+    "cooldown": 1.2,
+    "range": 25,
+    "chainRange": 4.5,
+    "burstChance": 0.3
+  },
+  "tornado": {
+    "buildTime": 3,
+    "ripTime": 2,
+    "lifetime": 12,
+    "crushTime": 4
+  },
+  "inflate": {
+    "pumpSpeed": 2.2,
+    "pumpsToPop": 9,
+    "reach": 2.8,
+    "popForce": 14,
+    "maxSize": 1
+  },
+  "scissors": {
+    "snipSpeed": 1,
+    "reach": 2.6,
+    "cutsToDestroy": 3,
+    "slideForce": 1.5,
+    "maxTargets": 2
+  },
+  "blender": {
+    "grabRange": 2.6,
+    "blendTime": 4,
+    "pourForce": 6
+  },
+  "shock": {
+    "range": 7,
+    "power": 1,
+    "cookTime": 3,
+    "chainCount": 2,
+    "chainRange": 3,
+    "batteryCapacity": 6
+  },
+  "grill": {
+    "grabRange": 2.6,
+    "cookTime": 7,
+    "flipInterval": 1.6,
+    "flareUps": 1,
+    "crumble": true
+  },
+  "sharkTank": {
+    "grabRange": 2.6,
+    "feedTime": 8,
+    "sharkSpeed": 1,
+    "waterMurk": 1
+  },
+  "hornet": {
+    "swarmSize": 6,
+    "flySpeed": 9,
+    "stingPower": 1,
+    "maxSwarms": 2,
+    "lifetime": 30
+  },
+  "boulder": {
+    "maxBoulders": 3,
+    "rollSpeed": 16,
+    "lifetime": 40,
+    "crushPower": 1.5,
+    "size": 1.4
+  },
+  "vampire": {
+    "flySpeed": 8,
+    "drainTime": 4,
+    "maxVampires": 2,
+    "lifetime": 35
+  },
+  "devil": {
+    "runSpeed": 7,
+    "throwForce": 16,
+    "maxDevils": 2,
+    "lifetime": 35
+  },
+  "zombie": {
+    "walkSpeed": 2.2,
+    "feedTime": 4,
+    "turnTime": 3,
+    "infectious": true,
+    "maxZombies": 4,
+    "lifetime": 45
+  },
+  "drill": {
+    "drillTime": 0.9,
+    "reach": 2.3,
+    "spinSpeed": 1,
+    "debris": 1
+  },
+  "graphics": {
+    "quality": "auto"
+  }
+}

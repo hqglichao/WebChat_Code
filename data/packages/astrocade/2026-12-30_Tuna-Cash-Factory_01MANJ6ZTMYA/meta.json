@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MANJ6ZTMYA13KHPXE9H992HK",
+  "title": "Tuna Cash Factory",
+  "url": "https://www.astrocade.com/games/tuna-cash-factory/01MANJ6ZTMYA13KHPXE9H992HK",
+  "rank": 7,
+  "creator": "3extra",
+  "category": "trending",
+  "description": "",
+  "metrics": {
+    "plays": 250034
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7efd03cfb4324a7489d23c6ecd9208be.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_Tuna-Cash-Factory_01MANJ6ZTMYA/bundle",
+    "downloaded_assets": 6,
+    "failed_assets": 0,
+    "total_bytes": 657767
+  },
+  "errors": []
+}

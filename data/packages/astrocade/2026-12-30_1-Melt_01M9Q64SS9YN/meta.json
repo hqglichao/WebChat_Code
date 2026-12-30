@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9Q64SS9YNZ7TNHM86VETBW7",
+  "title": "+1 Melt",
+  "url": "https://www.astrocade.com/games/1-melt/01M9Q64SS9YNZ7TNHM86VETBW7",
+  "rank": 10,
+  "creator": "PHOENIX_07",
+  "category": "top_picks",
+  "description": "Melt giant frozen eggs, dodge 20 epic guardians and hatch rare creatures across 20 icy biomes — from Frost Meadow to the Secret Eternal Zero! #Incremental #platformer #adventure #simulation #farm",
+  "metrics": {
+    "plays": 78226
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/602ed9e888fd4369a7592c1ef8f54ed7.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_1-Melt_01M9Q64SS9YN/bundle",
+    "downloaded_assets": 36,
+    "failed_assets": 0,
+    "total_bytes": 8850659
+  },
+  "errors": []
+}

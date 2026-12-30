@@ -1,0 +1,34 @@
+{
+  "sounds": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797465810103_01MA0MZ95QCZBXFR8RT17F0JMX.m4a",
+    "type": "audio"
+  },
+  "lab_textures": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797465811359_01MA0MZACZQ0F6PQPTQFHZR4DQ.glb",
+    "type": "model_3d"
+  },
+  "factory_detail": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797507621317_01MA1WV8E5RW43VW9DWXZC918C.glb",
+    "type": "model_3d"
+  },
+  "fps_arms": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797508012802_01MA1X76R2FQEA1HMDDN14DP1D.glb",
+    "type": "model_3d"
+  },
+  "weapon_skins": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797723595377_01MA8AT8KHY2TCN1MQAJSFVV0V.glb",
+    "type": "model_3d"
+  },
+  "counter_fire_cover": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797699885430_01MA7M6PBP86W64K0N5550W9NP.webp",
+    "type": "image",
+    "aspect_ratio": [
+      2,
+      3
+    ]
+  },
+  "button_interact": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1797509384558_01MA1YH2BETP7E4XQQQMRCHBYK.m4a",
+    "type": "audio"
+  }
+}

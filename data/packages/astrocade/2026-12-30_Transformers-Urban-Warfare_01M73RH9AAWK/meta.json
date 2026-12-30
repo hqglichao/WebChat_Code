@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M73RH9AAWKMNETDH5KHAT90G",
+  "title": "Transformers: Urban Warfare",
+  "url": "https://www.astrocade.com/games/transformers-urban-warfare/01M73RH9AAWKMNETDH5KHAT90G",
+  "rank": 8,
+  "creator": "ShadowZ",
+  "category": "top_picks",
+  "description": "Explore an open world as Optimus Prime, Bumblebee, Sideswipe, Megatron, Breakdown, or Barricade. Transform, race, unleash weapons and melee combos, battle enemy waves, and face epic bosses!",
+  "metrics": {
+    "plays": 201530
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794483223829_01M77RHZ8NDZDW6QFD0WCSFBRV.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_Transformers-Urban-Warfare_01M73RH9AAWK/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 24694546
+  },
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9XCXVPEN8AMCYSVDNB3KVMW",
+  "title": "Minecraft Skyblock",
+  "url": "https://www.astrocade.com/games/minecraft-skyblock/01M9XCXVPEN8AMCYSVDNB3KVMW",
+  "rank": 3,
+  "creator": "LegendaryBlitz",
+  "category": "trending",
+  "description": "Build your sky-high adventure! Mine resources, expand your island and explore floating biomes. Discover village islands, collect supplies and brave the night in a blocky world above the clouds.",
+  "metrics": {
+    "plays": 448842
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797156943156_01M9QEDD9MXMNSEXRC6KJ69QD1.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_Minecraft-Skyblock_01M9XCXVPEN8/bundle",
+    "downloaded_assets": 22,
+    "failed_assets": 0,
+    "total_bytes": 6864129
+  },
+  "errors": []
+}

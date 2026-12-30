@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M91KEPTRZNK32RZKBXGJWF5Z",
+  "title": "BROMAGEDDON",
+  "url": "https://www.astrocade.com/games/bromageddon/01M91KEPTRZNK32RZKBXGJWF5Z",
+  "rank": 4,
+  "creator": "lsk",
+  "category": "top_picks",
+  "description": "Run, gun and blow up everything. Every block shatters, buildings collapse, and your bros fight their way to the chopper. Easy to play, all carnage.",
+  "metrics": {
+    "plays": 381089
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d9e6ad330b7a4505b33e561572f93795.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_BROMAGEDDON_01M91KEPTRZN/bundle",
+    "downloaded_assets": 10,
+    "failed_assets": 0,
+    "total_bytes": 1122105
+  },
+  "errors": []
+}

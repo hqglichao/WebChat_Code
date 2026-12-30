@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M8H0WB5B0BN37KQNAR1X1BD2",
+  "title": "Ragdoll Toy Box Chaos",
+  "url": "https://www.astrocade.com/games/ragdoll-toy-box-chaos/01M8H0WB5B0BN37KQNAR1X1BD2",
+  "rank": 5,
+  "creator": "paraboy",
+  "category": "trending",
+  "description": "A goofy 3D physics sandbox! Bonk, bounce, freeze and fling a crowd of floppy stuffed toy ragdolls with 40+ wacky tools, animals and wild weather.",
+  "metrics": {
+    "plays": 336818
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/465b54780d6243819a59db985a064b65.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_Ragdoll-Toy-Box-Chaos_01M8H0WB5B0B/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 4611557
+  },
+  "errors": []
+}

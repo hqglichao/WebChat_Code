@@ -1,0 +1,9 @@
+{
+  "enemyDensity": 1,
+  "playerHP": 150,
+  "goreAmount": 1,
+  "rocketRadius": 26,
+  "bloodColor": "#8a0707",
+  "skyColor": "#4f9be0",
+  "musicVolume": 0.4
+}

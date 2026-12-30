@@ -1,0 +1,1153 @@
+{
+  "urban_warfare_music": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Steel Horizon — original Astrocade-generated city exploration theme for Transformers Urban Warfare.",
+    "duration_secs": 36.26956916099773,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M7FPMWKZ4GSCAM0XVJZ3HV8Q_bf1d8664-2ae9-40fd-b3dd-826f7ea97c84_ccff5b73-3193-484b-958d-d719b22dd0ca.ogg",
+    "prompt": "Compose an original instrumental background score called Steel Horizon for an open-world transforming-robot city action game. Heroic science-fiction adventure, cinematic orchestral-electronic hybrid, 112 BPM, D minor with hopeful suspended harmonies. Memorable restrained four-note rising motif on warm synth and French horns, shimmering analog arpeggios, deep rounded synth bass, spacious string ostinatos and light mechanical percussion. Confident cruising through a living futuristic city, a sense of scale and discovery, moderate energy that remains enjoyable on repeat. Clear melodic identity, evolving 8-bar phrases and a contrasting middle passage; polished soundtrack production, warm not piercing, controlled bass, room for engine sounds and combat effects. Start directly in the groove; no long intro, no dramatic ending, no fade-out, seamless 60-second gameplay loop. No vocals, choir, speech, sound effects, borrowed melodies or quotations from existing film, television or game scores.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M7FPMWKZ4GSCAM0XVJZ3HV8Q_bf1d8664-2ae9-40fd-b3dd-826f7ea97c84_ccff5b73-3193-484b-958d-d719b22dd0ca.mp3"
+  },
+  "urban_warfare_transform": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Single giant robot transformation sound, starts immediately: intricate rapid metal gear ratchets, servo motors whirring, heavy interlocking panels folding, ending in a satisfying deep mechanical lock clunk. Crisp futuristic cinematic game sound, no music, no speech, clean isolated sound with short tail.",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S8KKJ8E2T04GW4BC848MN_bf7ffc8f-c71e-4517-b51c-ebc6431d9fb4_1e4cd2c2-d5d9-4bec-8b31-4b1ed1ccdf93.ogg",
+    "prompt": "Single giant robot transformation sound, starts immediately: intricate rapid metal gear ratchets, servo motors whirring, heavy interlocking panels folding, ending in a satisfying deep mechanical lock clunk. Crisp futuristic cinematic game sound, no music, no speech, clean isolated sound with short tail.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S8KKJ8E2T04GW4BC848MN_bf7ffc8f-c71e-4517-b51c-ebc6431d9fb4_1e4cd2c2-d5d9-4bec-8b31-4b1ed1ccdf93.mp3"
+  },
+  "urban_warfare_impact": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One immediate powerful robot metal sword impact: sharp bright energized blade clang into heavy steel armor with a short bass thump, electrical sparks and tiny debris falling. Punchy crunchy satisfying arcade combat hit. No music or voice. Sound begins instantly and decays quickly with silence at end.",
+    "duration_secs": 1.13,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S954G25DARM16MYXKC158_1561de1d-b5a7-49a3-b5e8-c7ab9c258e71_25971c08-586a-42ad-b91c-91dcb4e649f5.ogg",
+    "prompt": "One immediate powerful robot metal sword impact: sharp bright energized blade clang into heavy steel armor with a short bass thump, electrical sparks and tiny debris falling. Punchy crunchy satisfying arcade combat hit. No music or voice. Sound begins instantly and decays quickly with silence at end.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S954G25DARM16MYXKC158_1561de1d-b5a7-49a3-b5e8-c7ab9c258e71_25971c08-586a-42ad-b91c-91dcb4e649f5.mp3"
+  },
+  "urban_warfare_blaster": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One single immediate futuristic robot energy blaster shot, bright sharp pew-crack attack with bass punch and short electric tail, powerful arcade laser cannon, no automatic burst, no voice, no music. Starts at time zero, decays within half a second, silence after.",
+    "duration_secs": 1.82,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S9REXCVTMG1PD37PM3BXF_4ed35793-5215-4c69-ac46-125c873fc782_92fa59f5-dc07-4580-bc5c-9a87b8a62665.ogg",
+    "prompt": "One single immediate futuristic robot energy blaster shot, bright sharp pew-crack attack with bass punch and short electric tail, powerful arcade laser cannon, no automatic burst, no voice, no music. Starts at time zero, decays within half a second, silence after.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S9REXCVTMG1PD37PM3BXF_4ed35793-5215-4c69-ac46-125c873fc782_92fa59f5-dc07-4580-bc5c-9a87b8a62665.mp3"
+  },
+  "urban_warfare_explosion": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One immediate punchy cinematic robot explosion, deep metal body boom, crunchy steel debris and electric sparks cascading, short clean decay. Exciting stylized action game sound, audible on phone speakers, no voice, no music, no long rumble.",
+    "duration_secs": 2.1,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S9VHHG5BWB13GXP69KK1X_d81e5e47-a5d3-4125-a9a7-e61c7262a3f6_31f63477-14b5-4f86-8974-667b7292b69d.ogg",
+    "prompt": "One immediate punchy cinematic robot explosion, deep metal body boom, crunchy steel debris and electric sparks cascading, short clean decay. Exciting stylized action game sound, audible on phone speakers, no voice, no music, no long rumble.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M73S9VHHG5BWB13GXP69KK1X_d81e5e47-a5d3-4125-a9a7-e61c7262a3f6_31f63477-14b5-4f86-8974-667b7292b69d.mp3"
+  },
+  "wfc_transform": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794351823943_01M73V7Z272QG4K0WDA7BWANSG.mp3",
+    "type": "audio",
+    "description": "Original War for Cybertron transform effect extracted from TR_Optimus_ROBODEF_p.xxx; converted from embedded FSB4 MPEG audio to MP3."
+  },
+  "wfc_impact": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794351827726_01M73V82REDZ2P5XPXG1H30C5G.mp3",
+    "type": "audio",
+    "description": "Original War for Cybertron impact effect extracted from TR_Optimus_ROBODEF_p.xxx; converted from embedded FSB4 MPEG audio to MP3."
+  },
+  "wfc_explosion": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794351831253_01M73V866N71KVC7549CS91KCS.mp3",
+    "type": "audio",
+    "description": "Original War for Cybertron explosion effect extracted from TR_Optimus_ROBODEF_p.xxx; converted from embedded FSB4 MPEG audio to MP3."
+  },
+  "wfc_actions": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794379897133_01M74P0P9DRNNCC9YSGJRMMM76.mp3",
+    "type": "audio",
+    "description": "22 original War for Cybertron driving, boost, movement and combat sounds extracted from the local Optimus package, packed as an MP3 audio sprite. Segment offsets and source object names are in audio-segments.js."
+  },
+  "wfc_weapons": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794382936986_01M74RXEWTQ8E1Y83ME5H7TM3S.mp3",
+    "type": "audio",
+    "description": "Original WFC assault rifle, shotgun, burst rifle and pistol firing sounds. See weapon-sounds.js for source names and offsets."
+  },
+  "urban_warfare_sword_swing": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Generated replacement energy sword swing: tight air sweep, crisp metallic edge and short plasma tail.",
+    "duration_secs": 1.07,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74T5YS8TN8RB4RD1B2Q0W4P_418df3d8-98a4-49e8-88fe-f55836d967e5_775d1d9b-0e60-4db8-9f5a-960c7b43250b.ogg",
+    "prompt": "A single powerful futuristic robot energy sword sweeping rapidly through air. Immediate tight rising airy WHOOSH into a sharp clean metallic SHING, with a restrained electric plasma buzz and a brief low-end weight underneath. Crisp, satisfying, premium action game melee swipe. One swing only, strongest transient within first 0.15 seconds, fully decays by 0.65 seconds, silence afterward. Dry close-up sound, no impact or explosion, no rattling, no voice, no music, no long reverb, no harsh distortion.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74T5YS8TN8RB4RD1B2Q0W4P_418df3d8-98a4-49e8-88fe-f55836d967e5_775d1d9b-0e60-4db8-9f5a-960c7b43250b.mp3"
+  },
+  "refined_flat_action_icons": {
+    "animation": null,
+    "aspect_ratio": [
+      1101,
+      745
+    ],
+    "compression_suggestion": "original",
+    "description": "Refined flat white and red action icons with restrained thin outlines, including four distinct weapon silhouettes.",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "Create a clean production UI atlas for an adult sci-fi robot action game, 4 columns x 3 rows, exactly 12 isolated symbols, transparent background. Reference is ONLY the desired palette and FLAT fill style: white #ffffff, vivid red #ef1637, black #15171b. Retain those colors exactly. Improve silhouettes and outlines: precise restrained thin uniform black outline, about 1px when a symbol is 64px tall; no thick ink borders, NO cartoon fists, NO comic impact spikes or fragments, NO chibi, NO toy, NO bevel, NO gradients, NO shadows, NO extra colors. Modern serious combat HUD iconography, technical geometric shape construction, clear broad white shapes with small red functional accents. Each tile has 20% transparent padding, no symbol touching image edge or other tiles. No text or labels or enclosing circles. Row1: a straight futuristic sword with red short sweep arc (melee action); a precise simple white targeting reticle with red center dot (fire); two forward motion chevrons with a small red speed bar (dash); a straight white upward arrow with small red lift base (jump). Row2: two tapered white speed streaks and red lightning mark (boost); side view low sports car with two curved red tire trails (drift); front view angular sports car with white body and red hood (transform to vehicle); serious angular robotic helmet silhouette in white with red visor, not a friendly face (transform to robot). Row3 FOUR DIFFERENT WEAPONS, all same flat white/red/black palette, side view pointing right: assault rifle with long barrel shoulder stock and curved magazine; shotgun with two parallel barrels thick rectangular pump grip and short stock; compact burst rifle with box magazine and three red rectangular energy indicators; heavy pistol with short thick barrel and angled grip, NO shoulder stock. Make weapon silhouettes mechanically distinct, not four pistols. Each symbol centered and evenly spaced, strictly aligned four columns by three rows.",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M74V4N1A4W95NG3KMN9RQKEY_9839242e-4cfa-4343-a915-5505ec5ba5bd_aad1433a-09fe-46a5-b471-8adcd16c8c9c.webp"
+  },
+  "refined_heavy_pistol_icon": {
+    "animation": null,
+    "aspect_ratio": [
+      770,
+      528
+    ],
+    "compression_suggestion": "original",
+    "description": "Unmarked heavy pistol silhouette matching the refined flat red-white action icon set.",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "One single heavy pistol touch control pictogram, side profile pointing right, compact squared short thick barrel and angled grip, no stock. Match reference flat pure white and red combat HUD art with a very thin uniform charcoal outline. Plain white upper receiver, one small solid red rectangular accent, plain white grip with black negative-space trigger opening. All surfaces plain and unmarked. Strictly NO words, letters, numbers, symbols, logos or writing anywhere. Flat solid fills only, no shading gradients texture highlights shadows or bevels. Serious technical icon with simple mechanically plausible silhouette. Transparent background, centered, generous 20 percent empty padding. One pistol only.",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M74V6P5STJSD5N8QBYNFC97C_e134a6f5-4a6f-490c-ac72-9829a1d2e8f6_a69d0a35-bff3-4110-bd00-ca54f1fe73b2.webp"
+  },
+  "urban_warfare_honk": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "single short loud car horn honk, classic two-tone sports car horn, starts instantly, clean, no engine",
+    "duration_secs": 1.72,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6XFN01HGFM06E8PCZRQZYMM_8cfcaf59-6c07-4a1b-bb9a-e200d7e8124d_7839476a-ba8d-485e-8a9c-f08f74489f1a.ogg",
+    "prompt": "single short loud car horn honk, classic two-tone sports car horn, starts instantly, clean, no engine",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6XFN01HGFM06E8PCZRQZYMM_8cfcaf59-6c07-4a1b-bb9a-e200d7e8124d_7839476a-ba8d-485e-8a9c-f08f74489f1a.mp3"
+  },
+  "urban_warfare_crowd_panic": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "small crowd of people screaming in panic and running away on a city street, starts instantly, short",
+    "duration_secs": 2.44,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6YA0RVTEHFXATR1G6DAB12J_cc3c74b7-5d9f-4d34-809e-5e3a32f441e3_cc1c3003-987a-4612-b4f0-9528a477ba96.ogg",
+    "prompt": "small crowd of people screaming in panic and running away on a city street, starts instantly, short",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6YA0RVTEHFXATR1G6DAB12J_cc3c74b7-5d9f-4d34-809e-5e3a32f441e3_cc1c3003-987a-4612-b4f0-9528a477ba96.mp3"
+  },
+  "urban_warfare_city_ambience": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "downtown city ambience: distant traffic hum, cars passing far away, soft crowd murmur, no horns, no sirens, no music, even level",
+    "duration_secs": 20,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6YA0XXHDC7HX9ZS4ETXQC3D_49dc6c92-7f24-4938-9eb6-08a97fb4e8e8_a35dae44-24db-428b-bd8c-c774fc3a27f1.ogg",
+    "prompt": "downtown city ambience: distant traffic hum, cars passing far away, soft crowd murmur, no horns, no sirens, no music, even level",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6YA0XXHDC7HX9ZS4ETXQC3D_49dc6c92-7f24-4938-9eb6-08a97fb4e8e8_a35dae44-24db-428b-bd8c-c774fc3a27f1.mp3"
+  },
+  "urban_warfare_traffic": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "ordinary city car engine running at low speed, steady smooth rumble, no horn, no music",
+    "duration_secs": 5,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6YA1805YZYQ4MWFFJRRW2QZ_f4c2195a-f23e-4c5f-a43e-1fb467343a36_9500fb2b-838e-48fe-8f0b-6600d22c4257.ogg",
+    "prompt": "ordinary city car engine running at low speed, steady smooth rumble, no horn, no music",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M6YA1805YZYQ4MWFFJRRW2QZ_f4c2195a-f23e-4c5f-a43e-1fb467343a36_9500fb2b-838e-48fe-8f0b-6600d22c4257.mp3"
+  },
+  "urban_warfare_police_siren": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Distance-faded police pursuit siren loop; only audible near active siren-enabled cruisers.",
+    "duration_secs": 6,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XNKZ59BW7ENHTPR2C3SNW_d1101bc2-4bb9-4df9-af10-968a1f6a406e_ad2ade9a-9535-4202-ba3e-546442d4726d.ogg",
+    "prompt": "Seamless loop of a realistic city police cruiser electronic wail siren, clear smooth alternating rising and falling pitch, recognizable emergency vehicle pursuit sound. Moderate soft upper frequencies, warm full midrange, not piercing or distorted, no engine, no voices, no music, no gunfire. Consistent level and seamless cycle for a driving action game, mono compatible.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XNKZ59BW7ENHTPR2C3SNW_d1101bc2-4bb9-4df9-af10-968a1f6a406e_ad2ade9a-9535-4202-ba3e-546442d4726d.mp3"
+  },
+  "urban_warfare_npc_alarm1": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Civilian fear reaction near a robot or danger: Get back.",
+    "duration_secs": 1.69,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XNQX50KW95M0PCS5PHYHP_34d80a79-7908-4e7b-9efb-cd88bc69e94d_8104f8b6-0d1f-47db-97fe-b016b12d4cf8.ogg",
+    "prompt": "One adult male civilian urgently shouts 'Get back!' with startled fear upon seeing a giant dangerous robot, then a short breath. Natural human voice, clear intelligible English, brief grounded action-game reaction, not theatrical, not celebratory, no laughter, no music or background ambience, no distortion, no long scream.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XNQX50KW95M0PCS5PHYHP_34d80a79-7908-4e7b-9efb-cd88bc69e94d_8104f8b6-0d1f-47db-97fe-b016b12d4cf8.mp3"
+  },
+  "urban_warfare_npc_alarm2": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Civilian warning during danger: Run, take cover.",
+    "duration_secs": 1.96,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XNVS23TP5HN4D5K55FP1W_3ff3c1fe-8a7f-4292-9107-6990bce1e684_9676f82e-7199-4157-83d1-7a4eec4dd6a7.ogg",
+    "prompt": "One adult woman urgently calls 'Run! Take cover!' in clear English, frightened but controlled, warning nearby civilians about a huge combat robot. Short natural human action-game reaction. No admiration, cheering or laughter, no background sounds, no music, no prolonged high-pitched shrieking, dry recording.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XNVS23TP5HN4D5K55FP1W_3ff3c1fe-8a7f-4292-9107-6990bce1e684_9676f82e-7199-4157-83d1-7a4eec4dd6a7.mp3"
+  },
+  "urban_warfare_helicopter": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Distance-faded rotor ambience for the visible news helicopter.",
+    "duration_secs": 6,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XQHNJRV98CVQ0A3TSNSC6_7a98376d-9087-4a1c-a6b6-cce02abe666a_5585b3f8-bccd-4659-96ff-4f490254d902.ogg",
+    "prompt": "Seamless loop of a distant news helicopter hovering above a city, steady soft rhythmic rotor thumping with a smooth low engine hum. Moderate warm low mids, subdued treble, natural distant perspective. No voices, no radio, no sirens, no music, no weapons. Constant speed and level, seamless loop for quiet positional game ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XQHNJRV98CVQ0A3TSNSC6_7a98376d-9087-4a1c-a6b6-cce02abe666a_5585b3f8-bccd-4659-96ff-4f490254d902.mp3"
+  },
+  "urban_warfare_rain": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Rain ambience controlled by the city's actual rain intensity.",
+    "duration_secs": 6,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XQN60H2MFH1426SWFGZ5W_bdaafa44-e779-40a1-a09f-7b2d1a842ffd_0d26d532-7783-4c15-8cc6-d1553aefb2b0.ogg",
+    "prompt": "Seamless steady gentle urban rainfall on asphalt, fine soft rain patter and occasional tiny watery splashes. Even texture, subdued high frequencies, relaxing background level, no thunder, no wind gusts, no voices, no music. Seamless game weather ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01M74XQN60H2MFH1426SWFGZ5W_bdaafa44-e779-40a1-a09f-7b2d1a842ffd_0d26d532-7783-4c15-8cc6-d1553aefb2b0.mp3"
+  },
+  "urban_warfare_music_battle": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Iron Resolve — original Astrocade-generated robot battle theme for Transformers Urban Warfare.",
+    "duration_secs": 43.56063492063492,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M7FPN0TK5ZPW0RARRRKXWFJZ_e021810f-329c-4d88-ba00-fbf7ab76a2ab_408f1ec6-83c1-4292-aea0-ab446e82a21f.ogg",
+    "prompt": "Compose an original instrumental background score called Iron Resolve for large transforming robots battling in city streets. Heroic science-fiction action, cinematic orchestral-electronic hybrid, 132 BPM, D minor with hopeful suspended harmonies. Strong memorable four-note rising brass motif, urgent low string ostinatos, punchy toms and tight industrial percussion, deep controlled synth bass, rhythmic analog pulses and occasional restrained distorted guitar accents. Determined and exhilarating with clear melodic phrasing, heroic stakes rather than horror or chaos. Evolving 8-bar phrases, a short tension-building middle passage, then return to the central groove. Polished premium game soundtrack mix, rounded high frequencies, no excessive cymbals, leave room for weapon and impact sounds. Start with immediate forward momentum; no long intro, no final hit, no fade-out, seamless 60-second battle loop. No vocals, choir, speech, sound effects, borrowed melodies or quotations from existing film, television or game scores.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01M7FPN0TK5ZPW0RARRRKXWFJZ_e021810f-329c-4d88-ba00-fbf7ab76a2ab_408f1ec6-83c1-4292-aea0-ab446e82a21f.mp3"
+  },
+  "flat_hud_tools_v2": {
+    "animation": null,
+    "aspect_ratio": [
+      1398,
+      592
+    ],
+    "compression_suggestion": "original",
+    "description": "Minimal flat upgrades arrow, leaderboard bars and pause bars matching the red-white action controls.",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "prompt": "Minimal production game HUD icon strip, EXACTLY THREE isolated icons in ONE horizontal row of THREE equally sized cells. Transparent background. Match the reference action controls' flat white and red fill and thin uniform charcoal outline. These are simple graphic symbols readable at 24px, not illustrations. LEFT: upgrades icon, one broad straight white upward arrow with one small red rectangular base. CENTER: leaderboard icon, a plain three-bar podium silhouette, central white bar tallest, shorter white side bars, a small red horizontal base. RIGHT: pause icon, exactly two plain tall white parallel rectangular bars with a thin charcoal outline, a small red lower segment on each bar. Straight clean geometric edges, precise alignment, large solid flat areas. Each icon occupies central 65 percent of its cell, generous equal transparent margins, no cropping or overlap. No text, letters, numerals, stars, trophies, crowns, gears, screws, panels, badges, frames or enclosing circles. No gradients, shading, lighting, bevel, metallic effects, textures, drop shadows, glow or decorative marks. Only pure white #ffffff, red #ef1637 and thin charcoal #15171b outlines. Keep shapes extremely simple and visually consistent with the supplied control icon reference.",
+    "subtype": "ui",
+    "type": "image",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M7552H444AXY6GZ4PZSDKHTB_6e26eb0a-5594-4dda-ae40-0f915861d280_8038d380-c937-4070-a4fb-c42811c3e858.webp"
+  },
+  "tf_bot_arcee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794685058728_01M7DS1FN8110ET6V4BMB227PK.txt",
+    "type": "other",
+    "description": "Lazy bot chunk: arcee model, animations and hit reactions (gzip+base64 JSON), downloaded on first use by src/bots/lazy-load.js."
+  },
+  "tf_bot_brawl": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794685059463_01M7DS1GC7B3KE0GKWEMJYR8RQ.txt",
+    "type": "other",
+    "description": "Lazy bot chunk: brawl model, animations and hit reactions (gzip+base64 JSON), downloaded on first use by src/bots/lazy-load.js."
+  },
+  "tf_bot_ironhide": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794685060142_01M7DS1H1E9GZ7GS63ACFBXK8H.txt",
+    "type": "other",
+    "description": "Lazy bot chunk: ironhide model, animations and hit reactions (gzip+base64 JSON), downloaded on first use by src/bots/lazy-load.js."
+  },
+  "tf_bot_soundwave": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794685060842_01M7DS1HQAPPEWYKYEQJEXV7AF.txt",
+    "type": "other",
+    "description": "Lazy bot chunk: soundwave model, animations and hit reactions (gzip+base64 JSON), downloaded on first use by src/bots/lazy-load.js."
+  },
+  "tf_card_optimus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798051894_01M7H4SRHPZ2XTMSKQV9AYQD35.webp",
+    "type": "image",
+    "description": "Collectible card art (optimus), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_bumblebee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798049653_01M7H4SPBNWFMTZCAHGDB12KTJ.webp",
+    "type": "image",
+    "description": "Collectible card art (bumblebee), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_arcee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798046860_01M7H4SKMC835DA0KH2T5X75D0.webp",
+    "type": "image",
+    "description": "Collectible card art (arcee), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_sideswipe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798052525_01M7H4SS5DJBBDA98AF21RF7AA.webp",
+    "type": "image",
+    "description": "Collectible card art (sideswipe), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_ironhide": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798050550_01M7H4SQ7PEDXMF9G9GB9ZYWF6.webp",
+    "type": "image",
+    "description": "Collectible card art (ironhide), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_soundwave": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798053164_01M7H4SSSCTGVPN36T32R0F39S.webp",
+    "type": "image",
+    "description": "Collectible card art (soundwave), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_breakdown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798048817_01M7H4SNHHNGH9P8SYEABYNY80.webp",
+    "type": "image",
+    "description": "Collectible card art (breakdown), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_barricade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798047522_01M7H4SM923FMP29JY2GWPD0VE.webp",
+    "type": "image",
+    "description": "Collectible card art (barricade), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_brawl": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798048147_01M7H4SMWKRBJEAR7N2RQ9KQDB.webp",
+    "type": "image",
+    "description": "Collectible card art (brawl), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_card_megatron": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1794798051170_01M7H4SQV21SQ7S5BG1322QC0H.webp",
+    "type": "image",
+    "description": "Collectible card art (megatron), 512x716 webp, loaded on demand by src/game/cards.js."
+  },
+  "tf_lang_es_080cb30c95560818": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284299971_01M8XE6EP36YC48NE193MQ3K09.txt",
+    "type": "other"
+  },
+  "tf_lang_de_843d82c6925cd971": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284299014_01M8XE6DR60TZEAM9HJ1JE1HB6.txt",
+    "type": "other"
+  },
+  "tf_lang_pt-BR_968b200eef73a24b": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284303667_01M8XE6J9K0DH3Q9TM2BYEDME8.txt",
+    "type": "other"
+  },
+  "tf_lang_vi_09bcaa35e5eafb48": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284304978_01M8XE6KJJ1WCAYFRJB0SBRBSJ.txt",
+    "type": "other"
+  },
+  "tf_lang_fr_1bcdcb5a9a165333": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284300589_01M8XE6F9DJF7A7DRCXST7DKQ1.txt",
+    "type": "other"
+  },
+  "tf_lang_ja_7a1f2563694e56c0": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284301248_01M8XE6FY01NQ6TTBKX7DA9QV7.txt",
+    "type": "other"
+  },
+  "tf_lang_zh-CN_6f43249b06dd6df3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284305612_01M8XE6M6C7H806ZYTBCPJPMA0.txt",
+    "type": "other"
+  },
+  "tf_lang_ko_578ee866cd4db97c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284301842_01M8XE6GGJEQMZ1XSXFCM1WSGY.txt",
+    "type": "other"
+  },
+  "tf_lang_ar_1e38e5826c994f0e": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284298262_01M8XE6D0PZXHBBRPXW0WYGS2N.txt",
+    "type": "other"
+  },
+  "tf_lang_ru_8904cc3b813e3be2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1796284304369_01M8XE6JZHK0VZ8WF4ZMJXTQFC.txt",
+    "type": "other"
+  },
+  "tf_model_arcee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668045574_01MA6NV0R6XAWWPD3Y0S04MR12.txt",
+    "type": "other",
+    "description": "Compressed arcee robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_barricade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668052212_01MA6NV77M4N909K2NP2PK0X7J.txt",
+    "type": "other",
+    "description": "Compressed barricade robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_brawl": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668057853_01MA6NVCQXWP19JBQK4MWXJAKR.txt",
+    "type": "other",
+    "description": "Compressed brawl robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_breakdown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668061393_01MA6NVG6HMA444TF9RE2F4Y67.txt",
+    "type": "other",
+    "description": "Compressed breakdown robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_bumblebee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668066169_01MA6NVMVSNF45QMQ9E92HR9DD.txt",
+    "type": "other",
+    "description": "Compressed bumblebee robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_ironhide": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668069512_01MA6NVR48NBXP5JFG68M154GW.txt",
+    "type": "other",
+    "description": "Compressed ironhide robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_megatron": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668073574_01MA6NVW3650H7JZ1ZBTMGN6PQ.txt",
+    "type": "other",
+    "description": "Compressed megatron robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_optimus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668078520_01MA6NW0XRMT62GM4DZ2AWXYTS.txt",
+    "type": "other",
+    "description": "Compressed optimus robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_sideswipe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668085220_01MA6NW7F4F57BD3KMBYD3WFNP.txt",
+    "type": "other",
+    "description": "Compressed sideswipe robot and vehicle model, animations and hit reactions."
+  },
+  "tf_model_soundwave": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797668090530_01MA6NWCN2NXX3AT8XXDZ86R2Y.txt",
+    "type": "other",
+    "description": "Compressed soundwave robot and vehicle model, animations and hit reactions."
+  },
+  "tf_mobile_arcee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745793107_01MA8ZZP2K0X2JVPG22ZTY8CQZ.txt",
+    "type": "other",
+    "description": "Mobile NPC model for arcee"
+  },
+  "tf_mobile_barricade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745830696_01MA900TS863DTKT10E721G09Z.txt",
+    "type": "other",
+    "description": "Mobile NPC model for barricade"
+  },
+  "tf_mobile_brawl": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745822137_01MA900JDSKVJTBADKCB304C4C.txt",
+    "type": "other",
+    "description": "Mobile NPC model for brawl"
+  },
+  "tf_mobile_breakdown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745812480_01MA900900SZB98MAVB1R32V6A.txt",
+    "type": "other",
+    "description": "Mobile NPC model for breakdown"
+  },
+  "tf_mobile_bumblebee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745816715_01MA900D4BRN7VF73Z4W14VCJ9.txt",
+    "type": "other",
+    "description": "Mobile NPC model for bumblebee"
+  },
+  "tf_mobile_ironhide": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745862421_01MA901SRNDV5J4HP6PRGJ9PDJ.txt",
+    "type": "other",
+    "description": "Mobile NPC model for ironhide"
+  },
+  "tf_mobile_megatron": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745855062_01MA901JJPNBFVH0DEA5Q4SDMV.txt",
+    "type": "other",
+    "description": "Mobile NPC model for megatron"
+  },
+  "tf_mobile_optimus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745853939_01MA901HFKZ5VKVMMMXFW7S9GP.txt",
+    "type": "other",
+    "description": "Mobile NPC model for optimus"
+  },
+  "tf_mobile_sideswipe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745858740_01MA901P5MNJ10PVXSGJXBGNDC.txt",
+    "type": "other",
+    "description": "Mobile NPC model for sideswipe"
+  },
+  "tf_mobile_soundwave": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797745872470_01MA9023JQQPRWNJS6N27XS3Z5.txt",
+    "type": "other",
+    "description": "Mobile NPC model for soundwave"
+  },
+  "tf_lang_es_6f97ac05c5f5efb5": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517423320_01MAZZVZ6RHSGQGYWQT8VS9BCD.txt",
+    "type": "other"
+  },
+  "tf_lang_de_f77b3e3978d962eb": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517436977_01MAZZWCHHY7HEBSCQW4JZCG52.txt",
+    "type": "other"
+  },
+  "tf_lang_pt-BR_2f6c005bc17e0063": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517443061_01MAZZWJFN0M4YCXXX73F6KY09.txt",
+    "type": "other"
+  },
+  "tf_lang_vi_5129c3dd0d1a116d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517440029_01MAZZWFGXYXP7WZPV62NH42VZ.txt",
+    "type": "other"
+  },
+  "tf_lang_fr_fb15367acf990d46": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517454507_01MAZZWXNBNAMCFZA5DRZ1SB3V.txt",
+    "type": "other"
+  },
+  "tf_lang_ja_04fdef37390fe292": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517453708_01MAZZWWWCHKN3B54VCJP6Y4CD.txt",
+    "type": "other"
+  },
+  "tf_lang_zh-CN_f9152727be89a5c5": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517465314_01MAZZX872CFJ6A74ZJRHW4Z5M.txt",
+    "type": "other"
+  },
+  "tf_lang_ko_ace90db1d95e2d44": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517468325_01MAZZXB559NB3GVJZV7BJDM7F.txt",
+    "type": "other"
+  },
+  "tf_lang_ar_513252298ad026c5": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517472408_01MAZZXF4R11YH7D5VK5ZVFGJ6.txt",
+    "type": "other"
+  },
+  "tf_lang_ru_da7b6b0c59a97e15": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/28e1d340-4071-7019-f6a5-02279e510e89/1798517480148_01MAZZXPPMDG79T6X809M2EYE0.txt",
+    "type": "other"
+  },
+  "tf_mobile_ratchet": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520493953_01MB02SNW1JMHY11D8TAWSWHQH.txt",
+    "type": "other"
+  },
+  "tf_model_ratchet": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520493617_01MB02SNHHKT96QPNHX1325KPN.txt",
+    "type": "other"
+  },
+  "tf_model_warpath": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520493936_01MB02SNVGPH91VK6VF0SWM25C.txt",
+    "type": "other"
+  },
+  "tf_mobile_warpath": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520494695_01MB02SPK7D645YH2KGBEP9GQH.txt",
+    "type": "other"
+  },
+  "tf_mobile_starscream": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520499112_01MB02STX8RW387XZ2XZ70B071.txt",
+    "type": "other"
+  },
+  "tf_mobile_jetfire": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520500511_01MB02SW8Z4N28VDD5QBQFPMWJ.txt",
+    "type": "other"
+  },
+  "tf_model_jetfire": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520500682_01MB02SWEACFN9BY7RNZF5ZRV5.txt",
+    "type": "other"
+  },
+  "tf_model_starscream": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520500475_01MB02SW7VAQK8D42CEN9D5XC7.txt",
+    "type": "other"
+  },
+  "tf_model_skywarp": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520504260_01MB02SZY40KFFJFN2SCX4WG96.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_optimus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520505995_01MB02T1MBRWWHM6FHSF4C700T.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_optimus": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520507073_01MB02T2P1JF6V7KBVJFVSMN5E.txt",
+    "type": "other"
+  },
+  "tf_mobile_skywarp": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520506855_01MB02T2F7NRX33DNPFCHC9GSP.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_bumblebee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520509963_01MB02T5GBP0Q0585VVB7SNPG3.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_breakdown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520512713_01MB02T869SJG1W5RZFK93YVKE.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_breakdown": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520512732_01MB02T86WWAFYZ64V4Z7T5PS9.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_bumblebee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520511299_01MB02T6T3PBGC8261K8KFZ73X.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_barricade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520515958_01MB02TBBP717YVP6BAGPA6EFT.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_barricade": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520518132_01MB02TDFMAFK4E91K8VETBGP7.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_sideswipe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520519331_01MB02TEN3RT747Q5EMVC3JZ88.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_sideswipe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520520558_01MB02TFVE4TDE6RM3XNKZ1J1G.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_megatron": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520524402_01MB02TKKJEX3KVDV0QRKG8W4E.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_megatron": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520524599_01MB02TKSQ4J81TZN63R5NS0AM.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_arcee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520526268_01MB02TNDWH5FBZK43KYXGV5AA.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_arcee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520528655_01MB02TQRF2RXZZ756VX0827R7.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_brawl": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520530676_01MB02TSQMRK4MP82DG4JHV6Y8.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_brawl": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520531159_01MB02TT6Q7PD1SC1RVATQKY3J.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_ironhide": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520532389_01MB02TVD5W6M01AMTHZNFSK7K.txt",
+    "type": "other"
+  },
+  "tf_remastered_mobile_soundwave": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520537115_01MB02V00VRCNPE50C7RKVAZX1.txt",
+    "type": "other"
+  },
+  "tf_ui_controls": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520537683_01MB02V0JKJD19ZJK323ST69YC.txt",
+    "type": "other"
+  },
+  "tf_remastered_full_soundwave": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520537768_01MB02V0N8QCT59Y2P2659F22X.txt",
+    "type": "other"
+  },
+  "tf_ui_minimap": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520541946_01MB02V4QTCK1DPDRKGS5Q03S8.webp",
+    "type": "image"
+  },
+  "tf_ui_portraits": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526218823_01MB088CJ7R7B1T9BJEVHXS2H4.txt",
+    "type": "other"
+  },
+  "tf_ui_boot_portrait": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520543840_01MB02V6K0YDS0T2Q1GAYWEM71.webp",
+    "type": "image"
+  },
+  "tf_remastered_mobile_ironhide": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520536366_01MB02TZ9E19HS9QNZNJACCD1Z.txt",
+    "type": "other"
+  },
+  "tf_ui_boot_spin": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520546906_01MB02V9JT74RZJQ3714Y1AMYW.webp",
+    "type": "image"
+  },
+  "tf_ui_boot_landscape": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798520547215_01MB02V9WF8AZ5AV4167R2734E.webp",
+    "type": "image"
+  },
+  "tf_glb_clips_optimus_07bacad86be21cd2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524904614_01MB070956SNGCS44BFY89Q0HD.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_clips_bumblebee_90d0b95289362c6d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524923186_01MB070V9JRMM505YMMPZ036S4.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_clips_megatron_05e500c85eff477b": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524922972_01MB070V2WBEA4RA57MNZQ96Z5.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_clips_barricade_a21fb32fb0e14af1": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524923294_01MB070VCYC5WZEG2JEJBCFWVP.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_airraid_0744c69b8b083217": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524923566_01MB070VNEHME01M4TTBVNSBJA.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_arcee_00b1af177fd7e6e8": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524923995_01MB070W2VRAEBV01JT6DVE6VX.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_barricade_ff0eeea475748b2d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524925337_01MB070XCS9R474JXWDA3C8Z2X.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_bumblebee_c771887650363339": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524931047_01MB0712Z7M45B7BRRFPNKRT2G.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_ironhide_bacf948e55a28b89": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524931447_01MB0713BQYBV3B0NWXFHJTKMW.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_brawl_b34191e2c09b0fa6": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524930883_01MB0712T3A5HTNGJ4XBJYKZP3.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_breakdown_3fcedf87903df4b2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524931009_01MB0712Y1WYQ6X4KNP7PF79W0.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_jetfire_400ee84a7c7a7554": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524932126_01MB07140YCV84X56WY7YX1SYE.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_megatron_cbf30546128575d0": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524932872_01MB0714R8E63B1ER774N6FHDT.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_optimus_f71e57e878442faa": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524937276_01MB07191WK21BXPCREA8SBA6K.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_skywarp_f2a77d41253c7e79": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524937880_01MB0719MRP3JD2Z6078YA9480.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_sideswipe_abd5868603da213e": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524938008_01MB0719RR2PQJK5VX2ZJMFMP6.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_ratchet_4f04af3d0fe723ed": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524938434_01MB071A62PP3VPRYEA4MCF3M0.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_silverbolt_a6b7e987832add89": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524938323_01MB071A2KBNPD08MEZFF86N0N.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_slipstream_4cee88334663778e": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524940656_01MB071CBGSW0KT0J9PZGGW43G.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_soundwave_9cbde062ab9c244a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524942793_01MB071EE9EGR51NPHX8Q65GMH.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_starscream_6fc685e4c894f3f3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524943063_01MB071EPQAXR87RJZWGM86Z7T.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_warpath_a23ca750b0cee810": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524943795_01MB071FDKG4ZXSFRJ41G7RMJM.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_thundercracker_aa4128d824df7a70": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524945284_01MB071GW4ZG0X01TH94ZY11ZR.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_zetaprime_ff4ef97b7a1217cf": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524946183_01MB071HR7Z89WJHSAK98XM67W.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_airraid_044a86dcb47b063a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524946547_01MB071J3KSZVXETZ1R4FM3W99.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_arcee_64f7cd5bc44bcc0e": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524948305_01MB071KTHPRJPMB4470ZSQECF.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_barricade_788ccb81d13c9215": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524948425_01MB071KY9BTTGF53HE28NBCAD.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_brawl_c63a50396baa04cf": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524949114_01MB071MKTFY4Q5CK4PPTB8NAX.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_breakdown_4659396f48028163": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524951285_01MB071PQNGB7RJQT52XRY1X7G.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_bumblebee_dce5abf674215f79": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524952054_01MB071QFPDXGCV4H1KT946TWR.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_ironhide_3a3ef7bb78448fdd": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524952853_01MB071R8N7D2VCH01FSMDRC4Z.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_jetfire_81fa57cdc203123a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524954872_01MB071T7RV36CVM4GHG1VP1B1.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_optimus_73effacba2c4a72c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524955283_01MB071TMKJ6NJDZT4JK3DJG1Z.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_megatron_608b8f26fa96afa5": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524955614_01MB071TYYFXCHPG2J17HVGQYM.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_ratchet_e0bb02b08c6cbe02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524957880_01MB071X5R1F31FX451DYH92SN.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_sideswipe_6394b1212a098f0f": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524958380_01MB071XNCNMX5W46SJ5TJE163.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_silverbolt_c02cf1456ad37650": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524959838_01MB071Z2YYFFEZG4T3MWDFHRF.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_slipstream_b0870545b371dd72": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524961217_01MB0720E136CFGE77YY1326NB.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_soundwave_d605186bb844a611": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524962144_01MB0721B0T2XG6VM91Y94EMZ9.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_skywarp_9cf2ddf3ca9558cc": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524963229_01MB0722CXJXW4MB024J5VMSE4.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_thundercracker_c683feed62a33c8e": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524966191_01MB07259FSB7VZ8BXDB6YQG6T.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_warpath_08c073b9f0a99803": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524968938_01MB0727ZAWKEZ4MQ3JGN1YHTS.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_arcee_492b7a2e513aa3ee": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524969511_01MB0728H779DRQYMB71CFEWMY.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_zetaprime_281435d8de81ebf0": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524970305_01MB0729A1GTTKMA25J3VVGV8N.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_barricade_fcb560429ce23809": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524971366_01MB072AB68Z50X7EHKB6HKPXD.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_brawl_c2315de193b8c086": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524972980_01MB072BXM3XFTWMP40CDWP6VP.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_starscream_7693d5fe9129968a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524972423_01MB072BC70D7FHQGJH46HW0YQ.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_bumblebee_7deedfe388aca10b": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524975030_01MB072DXP052PTGSHQ16DJ726.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_breakdown_95020634f2c9dee7": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524975428_01MB072EA4M56GT7279BTTZ4TN.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_ironhide_d56d9f0c7f22bb2a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524976238_01MB072F3EX22BED01TAF4KHSZ.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_megatron_4d5b5dedc0544e3d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524977034_01MB072FWAJJTN3APM8D5CZC8H.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_sideswipe_4c7efd100a80d2fc": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524978481_01MB072H9HRBDB9C8F2SXG46D2.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_optimus_18e0e4cf92541e8b": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524978637_01MB072HEDX6MA2KQ2CT9BRHVJ.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_soundwave_20147910b604dc42": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524980442_01MB072K6TEZ65VPXD5ZXQRESX.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_arcee_1dd308db0114fe0a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524980731_01MB072KFV7TCQ69K35XPK4PAF.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_barricade_fcbdede1c39ac2b3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524981742_01MB072MFEG428AKAG6H7JH54N.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_brawl_8bf515dc339871c8": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524982867_01MB072NJKXD2KAVYAVN7CTH22.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_breakdown_7f52460aca627907": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524984084_01MB072PRM4G6PE1F76DJ3YAV8.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_bumblebee_362fc924aad07701": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524984469_01MB072Q4NA678N2JRJ8ZCMGS6.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_megatron_8937d5454093beac": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524986009_01MB072RMSHMARX0PNNMSJ52FT.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_ironhide_c507af873522e677": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524985996_01MB072RMCQ53GDDPMC3SGMR04.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_optimus_04103e7c3682d7c6": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524987556_01MB072T54BP6YSG2JETPK62DG.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_sideswipe_89bfa94e319c0b9c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524988201_01MB072TS982D14V5FF716KBHG.glb",
+    "type": "model_3d"
+  },
+  "tf_lang_es_aea1edf09631e5d9": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524989150_01MB072VPYJ099GXG6WA3MTAPA.txt",
+    "type": "other"
+  },
+  "tf_glb_remastered_mobile_soundwave_62b14a5676829232": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524989542_01MB072W363TY6TX0YTBYMXPHH.glb",
+    "type": "model_3d"
+  },
+  "tf_lang_de_de0901331c719fba": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524991307_01MB072XTB44VGC8KFCV5ZTHDE.txt",
+    "type": "other"
+  },
+  "tf_lang_pt-BR_5bc768a586a7293d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524992178_01MB072YNJXKM5PK2TX2Q87YJM.txt",
+    "type": "other"
+  },
+  "tf_lang_fr_dbc4d13452789fad": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524992891_01MB072ZBVFWQCKJ0TC36K334Q.txt",
+    "type": "other"
+  },
+  "tf_lang_vi_e9c9dd1d26e4d521": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524993138_01MB072ZKJ6KB98220AVNXYRYF.txt",
+    "type": "other"
+  },
+  "tf_lang_ja_960dcac5eb5c372a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524993967_01MB0730DFMWAVT757VA8QB38R.txt",
+    "type": "other"
+  },
+  "tf_lang_zh-CN_74d4e79bf0c5c5c2": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524994393_01MB0730TSV8DAN9SP25GZPJ4T.txt",
+    "type": "other"
+  },
+  "tf_lang_ar_63e29c681931bc4c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524996727_01MB07333QMQC77R461A1EFJS4.txt",
+    "type": "other"
+  },
+  "tf_lang_ko_c32a3564ec39f367": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524997132_01MB0733GCKCFEK5NYXW0C9ZR3.txt",
+    "type": "other"
+  },
+  "tf_lang_ru_dd9803c90cd6eb06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798524997761_01MB0734411P6JP03FF20NWK5S.txt",
+    "type": "other"
+  },
+  "tf_glb_mobile_silverbolt_fd9047f886c89aa3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526085132_01MB084A0CZG34RSK80YKPX4G9.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_airraid_016ec1261c0da04f": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526085625_01MB084AFSY46CH4P4RTYC8T7Y.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_slipstream_e95181ee16ccc73d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526085442_01MB084AA2TC2NR2D0K27FQV8H.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_thundercracker_ea9cb3c3f179d50a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526086197_01MB084B1NCYJGMWYAN5SCMEJF.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_thundercracker_e0faed0efc68008d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526086301_01MB084B4XPCFVFHQ8EDF169PS.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_slipstream_252acf3984c5f19d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526086696_01MB084BH8WD4S248T2VYK57DY.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_zetaprime_92040158c4168fbe": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526086841_01MB084BNSVT315A9P1RJGQSJF.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_zetaprime_5781aa8c405de5dc": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526087078_01MB084BX632G59C8K5MS1AYHV.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_airraid_22c0782198e47460": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526087652_01MB084CF4CWTGYCJ29G6JJN76.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_silverbolt_02e3244b6b0d8900": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798526087574_01MB084CCP0462Y9FSDP7H4YPD.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_arcee_ea79c5e0edd070a5": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527877195_01MB09V02BD44H01HR6GHS5E77.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_ironhide_3a1cb4cbeefeed03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527884488_01MB09V768QQEPMRRYAA4GG80N.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_megatron_4b5deae8b763c7fa": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527890822_01MB09VDC6KX0EAYQZK4VCK9PE.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_model_skywarp_41bfaf1a79425f4c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527896344_01MB09VJRR6KSZW6CVZPSN4FJ3.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_arcee_4ef6792e68ccb397": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527902249_01MB09VRH92TY2N557MN3ZDE2B.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_ironhide_8c0d1f3a705c853d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527907514_01MB09VXNTNJBFRV9ZCRJ7N2XV.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_megatron_867efb5698c1e108": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527913494_01MB09W3GPFQVK5WC2KZG7S10Q.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_mobile_skywarp_5bc3bad1a29305df": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527918786_01MB09W8P223H5M3W302BKJRQ2.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_megatron_eefc9d458fcbd0a8": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527924110_01MB09WDWETB14D08VWJBYMBSX.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_arcee_731697a706602306": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527932801_01MB09WPC1PYDHFYENGSSFNGHX.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_full_ironhide_d0f37ac20709e9e0": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527938816_01MB09WW802K6PQ936SSAX9VWD.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_megatron_b106d485e4176935": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527944362_01MB09X1NAFSYR9PEVFWM9G8GM.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_arcee_6f84c904b568ec6a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527949412_01MB09X6K52RYGQXX36QP05C7M.glb",
+    "type": "model_3d"
+  },
+  "tf_glb_remastered_mobile_ironhide_14216c670b31b196": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798527955576_01MB09XCKR0322A8K6JMD9TSXH.glb",
+    "type": "model_3d"
+  },
+  "tf_lang_es_f95810c6c06d6b68": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539057788_01MB0MG6KWCJDV259NARH4NCDE.txt",
+    "type": "other"
+  },
+  "tf_lang_de_264986c97f67f8e9": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539062872_01MB0MGBJR6XY99YHHMTV9FJE1.txt",
+    "type": "other"
+  },
+  "tf_lang_pt-BR_8054494a27179b2d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539067731_01MB0MGGAK4Y4842CMHY73SNT1.txt",
+    "type": "other"
+  },
+  "tf_lang_vi_ce72b3ce79b44b5c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539072952_01MB0MGNDRNGB0DG67A6N6REAS.txt",
+    "type": "other"
+  },
+  "tf_lang_fr_9be6dd9920341323": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539077971_01MB0MGTAK0X3D8PDZXXRWRG0R.txt",
+    "type": "other"
+  },
+  "tf_lang_ja_e49fac3a882eae65": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539083106_01MB0MGZB2HKW76CJ41HQHTPRR.txt",
+    "type": "other"
+  },
+  "tf_lang_zh-CN_02351b7658598f4a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539089368_01MB0MH5ERCXQQET36F4YMXYMF.txt",
+    "type": "other"
+  },
+  "tf_lang_ko_3a37717dd28bdc81": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539094852_01MB0MHAT4WVZJ353JHP94F7Z4.txt",
+    "type": "other"
+  },
+  "tf_lang_ar_b3d9e625d6e72c2a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539101024_01MB0MHGV0B651ZTS8QW85EYW9.txt",
+    "type": "other"
+  },
+  "tf_lang_ru_f6972ac53ae6b97d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798539107048_01MB0MHPQ8W2QSY6S3DJA75P51.txt",
+    "type": "other"
+  },
+  "tf_lang_es_5098fbd6a60a31af": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547153562_01MB0W78MTR8EMC7YD3N8A402Q.txt",
+    "type": "other"
+  },
+  "tf_lang_de_5ee06e7ed5d8d2bd": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547163798_01MB0W7JMP745WB5JC6Z7M4PEB.txt",
+    "type": "other"
+  },
+  "tf_lang_pt-BR_6c994dacb72659e3": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547170825_01MB0W7SG961WF8AYTJF8MV4SR.txt",
+    "type": "other"
+  },
+  "tf_lang_vi_ab5ddcccf5661453": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547177252_01MB0W7ZS4XRV5PSZZJ92GF91P.txt",
+    "type": "other"
+  },
+  "tf_lang_fr_aa42929f18441c8f": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547185273_01MB0W87KSV181VAP36A4QANEM.txt",
+    "type": "other"
+  },
+  "tf_lang_ja_516384f5a4255b7a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547196517_01MB0W8JK6M74PHNQ77C2F91ZN.txt",
+    "type": "other"
+  },
+  "tf_lang_zh-CN_624755ecbff7cbc7": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547204163_01MB0W8T23SDJ8WR6TW9DWEP14.txt",
+    "type": "other"
+  },
+  "tf_lang_ko_55246542a07453b7": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547214878_01MB0W94GYNTA1W77KS8EGERKA.txt",
+    "type": "other"
+  },
+  "tf_lang_ar_4c64a423fe38fd6a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547224153_01MB0W9DJSKGCD6WHDSY40X8PH.txt",
+    "type": "other"
+  },
+  "tf_lang_ru_1e2523481b96ee9d": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798547232552_01MB0W9NS85GMVE9J46G1BDECA.txt",
+    "type": "other"
+  },
+  "tf_lang_az_8d1ba50e8e8741a6": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1798548086002_01MB0X3Q7JEKQ43P6EVDKVRN5T.txt",
+    "type": "other"
+  }
+}

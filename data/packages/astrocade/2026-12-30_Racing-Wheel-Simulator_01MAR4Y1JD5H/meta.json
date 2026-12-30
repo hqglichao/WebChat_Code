@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAR4Y1JD5HJAPPJVBH1A8C4S",
+  "title": "Racing Wheel Simulator",
+  "url": "https://www.astrocade.com/games/racing-wheel-simulator/01MAR4Y1JD5HJAPPJVBH1A8C4S",
+  "rank": 1,
+  "creator": "uch455",
+  "category": "trending",
+  "description": "Turn a real racing wheel, press the pedals and shift gears! Race, drift, haul trucks, escape the police, rally and drag race on your own racing console.",
+  "metrics": {
+    "plays": 1125639
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d33db27683024b9fbbb867b291eaaf47.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_Racing-Wheel-Simulator_01MAR4Y1JD5H/bundle",
+    "downloaded_assets": 24,
+    "failed_assets": 0,
+    "total_bytes": 2735383
+  },
+  "errors": []
+}

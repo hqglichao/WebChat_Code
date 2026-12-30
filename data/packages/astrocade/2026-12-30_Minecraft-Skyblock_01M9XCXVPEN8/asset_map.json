@@ -1,0 +1,94 @@
+{
+  "ambient_day_music": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797114622779_01M9P61WSVAPZVZ0S9MWY4BMM1.m4a",
+    "type": "audio",
+    "subtype": "music",
+    "loop": true
+  },
+  "ambient_night_music": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797114632459_01M9P6268B40WFVMYAB1M6NR9E.m4a",
+    "type": "audio",
+    "subtype": "music",
+    "loop": true
+  },
+  "sky_audio_pack92": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797266209602_01M9TPKYT2G842MF6XRR7WQM08.mp3",
+    "type": "audio"
+  },
+  "minecraft_inventory_blocks": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797159230885_01M9QGK7D5VDF5THM17Y61FJHB.webp",
+    "type": "image"
+  },
+  "native_end_sky_goal": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797159255499_01M9QGKZEBNW8CK6QQ7766X1RP.png",
+    "type": "image"
+  },
+  "dimensions23_end": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797159258438_01M9QGM2A69B51SRAAC4F38VKK.png",
+    "type": "image"
+  },
+  "dimensions23_nether": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797159261368_01M9QGM55RBK9MPGFSGM04AYWD.png",
+    "type": "image"
+  },
+  "feature_menus96": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797450460292_01MA06AV44NAHJZFR3FD7PECQ4.txt",
+    "type": "other"
+  },
+  "feature_dimensions96": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797160525385_01M9QHTQJ9AFXZC2A09RFC483J.txt",
+    "type": "other"
+  },
+  "feature_editor96": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797160530503_01M9QHTWJ7QFNAC4G2HAHVGNX6.txt",
+    "type": "other"
+  },
+  "pixel_font96": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797160535528_01M9QHV1F8KK9ADZ9NWH8XX38G.woff2",
+    "type": "other"
+  },
+  "loading_backdrop96": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797160541317_01M9QHV7454748BBSAF15B1J7N.webp",
+    "type": "image"
+  },
+  "creature_detail97": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797163662217_01M9QMTEW98KEY8QEGCHA401WN.webp",
+    "type": "image"
+  },
+  "item_detail97": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797163654292_01M9QMT74MRHCTNZY8H0SJGXSG.webp",
+    "type": "image"
+  },
+  "world_detail99": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797165686858_01M9QPR82AZ43VKCQ8E024HSB6.webp",
+    "type": "image"
+  },
+  "feature_wild12": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797169569795_01M9QTER045GVSXTW2X1E0GW99.txt",
+    "type": "other"
+  },
+  "feature_advanced12": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797451445290_01MA078X1A861PRYKA78KXN14M.txt",
+    "type": "other"
+  },
+  "island14": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797464770780_01MA0KZJ6W51K81QW1DTGV7T1E.txt",
+    "type": "other"
+  },
+  "feature_logic44a": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797271621478_01M9TVS3V6ZYHJ7V1672CD01KF.txt",
+    "type": "other"
+  },
+  "feature_logic44b": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797271630318_01M9TVSCFE92X80AC2Y5P4MMKT.txt",
+    "type": "other"
+  },
+  "feature_logic44c": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797271626659_01M9TVS8X384ACVXJQMSG37DMJ.txt",
+    "type": "other"
+  },
+  "feature_graphics44": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1797271173112_01M9TVBDZRXMAKC9RBNRCSGGVR.txt",
+    "type": "other"
+  }
+}

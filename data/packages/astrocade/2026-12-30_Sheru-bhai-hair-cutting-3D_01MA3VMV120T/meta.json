@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA3VMV120T4WBXCVTWCK4Q35",
+  "title": "Sheru bhai hair cutting ✂️ 3D",
+  "url": "https://www.astrocade.com/games/sheru-bhai-hair-cutting-3d/01MA3VMV120T4WBXCVTWCK4Q35",
+  "rank": 9,
+  "creator": "Alizehh0786",
+  "category": "trending",
+  "description": "Master 9 barber tools, renovate your 3D salon, build your reputation and collect makeovers in the Before & After album. Race Rush Hour and win the World Barber Cup!",
+  "metrics": {
+    "plays": 194541
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7c5f274045864919b123bbf3080c6afd.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-30_Sheru-bhai-hair-cutting-3D_01MA3VMV120T/bundle",
+    "downloaded_assets": 31,
+    "failed_assets": 0,
+    "total_bytes": 3480837
+  },
+  "errors": []
+}

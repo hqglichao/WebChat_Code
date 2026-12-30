@@ -1,0 +1,1466 @@
+{
+  "player_character": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/player_character_a9f1b6ee-2872-4870-9db4-2b5848982d08.webp",
+    "type": "image",
+    "prompt": "Generate a professional 2D texture map for a low-poly 3D cartoon human character, designed for UV mapping. The layout should include front and back views of clothing: a medium blue short-sleeved t-shirt, dark blue denim jeans, and white sneakers with gray soles. Features light peachy tan skin and short dark brown hair. Flat-shaded cartoon aesthetic with bold clean colors, crisp outlines, and no gradients. Neutral standing pose layout for body parts, high resolution, clean white background, game-ready asset.",
+    "description": "A flat-shaded UV texture map for a low-poly cartoon human character with a blue shirt and jeans.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "medium",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "plaza_environment": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/plaza_environment_5c94f133-0a29-41aa-8c36-b2719d55969f.webp",
+    "type": "image",
+    "prompt": "Generate a high-resolution texture atlas for an urban plaza environment, low-poly cartoon 3D style. The image should include a large section of seamlessly tileable light-to-medium gray concrete paving stones and sidewalk curb trim. Include sections for building facades with neutral tan and beige walls, modern simple framed windows, and entrance doors. Match the flat-shaded cartoon aesthetic, bold clean colors, and crisp outlines of the character in image 1. Everything should be presented as flat textures suitable for UV mapping, professional quality, clean and vibrant.",
+    "description": "A comprehensive texture atlas and tileable concrete paving for an urban plaza environment in a low-poly cartoon style.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ragdoll_texture_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ragdoll_texture_red_659fb362-38aa-405b-ba3c-2e05dc78f67a.webp",
+    "type": "image",
+    "prompt": "Generate a seamless, tileable texture of bright vibrant saturated RED cotton fabric. The image should be a flat cartoon style cloth texture filling the entire frame from edge to edge. Include subtle darker red stitching seams and a few small cute cross-stitch patch details characteristic of a ragdoll toy. Ensure a faint woven cloth pattern is visible but keep the style flat with no gradients, no shadows, and no text. The asset must tile perfectly in both directions for use as a 3D texture map, matching the low-poly cartoon aesthetic of the player_character.",
+    "description": "A seamless red fabric texture with stitching details for a cartoon ragdoll character.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ragdoll_texture_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ragdoll_texture_blue_885ab711-ae91-44e2-a0a4-beb95ba5c4a2.webp",
+    "type": "image",
+    "prompt": "Change the color of the red fabric in image 1 to a bright, vibrant, saturated BLUE. Generate a square seamless fabric texture swatch of BLUE cotton fabric filling the ENTIRE image edge to edge. Maintain the flat cartoon style, subtle darker stitching seams, faint woven cloth pattern, and small cute cross-stitch patch details from the original. No gradients, no text, no background, no borders. Must match the style and detail density of `ragdoll_texture_red` perfectly.",
+    "description": "A seamless blue fabric texture swatch with ragdoll stitching for 3D character mapping.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ragdoll_texture_yellow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ragdoll_texture_yellow_59ea51c2-e3ce-468f-a91e-a990a36e541f.webp",
+    "type": "image",
+    "prompt": "Generate a square, seamless yellow fabric texture swatch for a cartoon ragdoll. The image must be a flat, bright, vibrant, and saturated yellow cotton fabric filling the entire frame from edge to edge with no background or borders. Include very subtle darker golden-yellow stitching seams and a faint woven cloth pattern. Add a few small, cute cross-stitch patch details typical of a ragdoll toy. Flat cartoon style, no gradients, no text, no shadows. Must maintain visual consistency with the style of image 1 and image 2.",
+    "description": "Seamless yellow fabric texture with stitch details for a cartoon ragdoll 3D model.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ragdoll_texture_green": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ragdoll_texture_green_8e937296-8345-42e5-bb95-773b784417fc.webp",
+    "type": "image",
+    "prompt": "Generate a square, seamless fabric texture for a cartoon ragdoll t-shirt. The image must be a flat, vibrant, saturated GREEN cotton fabric filling the entire frame from edge to edge. Style: Flat cartoon, low-poly aesthetic. Include very subtle darker green stitching seams, a faint woven cloth pattern, and a few small cute cross-stitch patch details. No background, no character, no borders, no gradients, and no text. The asset must tile seamlessly in both directions and read clearly as solid bright green from a distance. Match the style and detail level of ragdoll_texture_red.",
+    "description": "A square seamless green fabric texture swatch with ragdoll stitching details for 3D character mapping.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "protest_sign": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/protest_sign_4878a266-5bbe-484f-b2db-6647e750e010.webp",
+    "type": "image",
+    "prompt": "Generate a 3:2 landscape orientation texture of a hand-made cardboard protest sign face. The off-white cardboard texture fills the entire image edge-to-edge. Large, bold, chunky black hand-drawn marker text in the center reads 'RALLY TIME!'. Include a small, simple cartoon heart doodle next to the text. Use a flat cartoon style with a faint brown hand-cut cardboard edge line. No wooden pole, no background, no hands, no gradients. Clean, high-legibility, peaceful and cheerful mood, matching the style of player_character.",
+    "description": "A cartoon hand-made protest sign texture with 'RALLY TIME!' text for a 3D model face.",
+    "subtype": "other",
+    "aspect_ratio": [
+      1264,
+      848
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "baseball_bat": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/baseball_bat_8e37a629-4442-40a0-91cb-cc8fd091c8cc.webp",
+    "type": "image",
+    "prompt": "A 1:4 tall vertical texture strip for a 3D baseball bat, designed to wrap seamlessly around a cylinder. The top 75% is light honey-brown wood with vertical cartoon wood grain. The bottom 22% is black grip tape with diagonal dark grey wrap lines. The style is flat-shaded cartoon with clean, smooth lines and minimal detail, matching the slapstick sports equipment aesthetic of the plaza environment. The image must tile seamlessly horizontally so the left and right edges match perfectly. No bat silhouette, no background, the texture fills the entire rectangular canvas.",
+    "description": "A vertically-oriented texture strip for a cartoon baseball bat, featuring wood grain and grip tape.",
+    "subtype": "other",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bat_swing_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bat_swing_sfx_77d4f954-ef27-476a-80b2-27d2728eb4fd.mp3",
+    "type": "audio",
+    "prompt": "Cartoon baseball bat swing sound effect, a quick and highly exaggerated comedic 'whoosh' cutting through the air. Slapstick comedy style, whistle-like air displacement, non-realistic, playful and lighthearted. Sharp, clean attack with a rapid decay, no leading silence, high-quality foley for a 2D animation aesthetic.",
+    "description": "Exaggerated cartoon baseball bat swing whoosh for comedic combat feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.99,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bat_swing_sfx_77d4f954-ef27-476a-80b2-27d2728eb4fd.ogg",
+    "animation": null
+  },
+  "bat_impact_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bat_impact_sfx_cc405ca7-6b79-472e-9c80-7cc6e7fe76b1.mp3",
+    "type": "audio",
+    "prompt": "Cartoonish baseball bat impact sound effect. A satisfying, exaggerated 'THWACK' and 'crack' combined with a punchy, hollow 'bonk' texture. Slapstick comedy style reminiscent of classic 90s animation, high-pitched wooden impact followed by a short comedic resonance. Clean, sharp attack, no gore, no background noise, starts immediately.",
+    "description": "Satisfying slapstick cartoon 'THWACK' sound for a bat hitting a ragdoll.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 0.61,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bat_impact_sfx_cc405ca7-6b79-472e-9c80-7cc6e7fe76b1.ogg",
+    "animation": null
+  },
+  "ragdoll_oof_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/21b48ae1be634d12be84574278314064.mp3",
+    "type": "audio",
+    "prompt": "One-shot cartoon sound effect for a slapstick physics game, exactly one goofy human-like stuffed-toy reaction: a high-pitched little ooh-WHOOP that immediately drops into a rubbery squeaky boing, playful elastic pitch slide and soft bouncy finish. Nonverbal, family-friendly, silly rather than painful.",
+    "description": "A playful squeaky-toy yelp and boing when a ragdoll takes a hit.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/21b48ae1be634d12be84574278314064.ogg",
+    "animation": null
+  },
+  "bomb": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bomb_3a99de82-f11b-40ef-b803-573ee75baed3.webp",
+    "type": "image",
+    "prompt": "Generate a classic cartoon bomb, front view, centered. The bomb has a black spherical body with a single bold white highlight shine at the upper-left, a short metal cap, and a curling tan fuse with a small yellow-orange spark at the tip. Use flat shading, thick dark outlines, and a simple iconic silhouette with slightly exaggerated proportions. Clean, polished, game-ready game asset on a transparent background, comedic style, high resolution and detailed to ensure clarity at small sizes.",
+    "description": "A classic cartoon spherical bomb with a lit fuse, designed for both 3D billboard and UI icon use.",
+    "subtype": "object",
+    "aspect_ratio": [
+      774,
+      895
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "flamethrower": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/flamethrower_aaf46235-15b7-4b80-9987-9ebce796e7ab.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish sci-fi flamethrower weapon, side view pointing right, on a fully transparent background. The design features a metallic gray chunky body with red accents, a large nozzle at the front, and a visible orange/red fuel tank. Include a clearly defined grip handle. Use flat colors, minimal shading, and bold dark outlines to match the low-poly cartoon style of the game. Professional quality game icon, clean silhouette, optimized for small-scale readability. 4:3 landscape orientation.",
+    "description": "A cartoonish sci-fi flamethrower weapon icon for the HUD and weapon wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1282,
+      674
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "rocket_launcher": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/rocket_launcher_b017f1c9-fd4d-4a42-bf54-311e30914b6e.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish military-style rocket launcher tube, side view pointing right, on a fully transparent background. Features a dark green olive chunky tube body, large circular barrel opening at the right, bold yellow and black hazard stripes near the barrel, simple grip and trigger underneath, and a small sight on top. Use a flat-shaded cartoon style with thick dark outlines, minimal shading, and exaggerated proportions to match the style of the flamethrower. High readability for a HUD icon, landscape 4:3 aspect ratio.",
+    "description": "Cartoonish military rocket launcher weapon icon for HUD and weapon wheel",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1152,
+      622
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gravity_gun": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/gravity_gun_6b2a3b29-3c84-42ed-8fa6-9777a41a25a3.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish sci-fi gravity manipulation gun, side 3/4 view pointing right, on a fully transparent background. Dark metallic body with purple and magenta accents, multiple claw-like prongs at the front forming a circular array, glowing bright purple energy core between the prongs. Use flat colors, minimal shading, a bold dark outline, and a mysterious high-tech look consistent with the style of the push_gun and flamethrower. Ensure it is high resolution and readable at small sizes for a HUD icon. 4:3 aspect ratio.",
+    "description": "A cartoonish sci-fi gravity manipulation gun for weapon-wheel and HUD use.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1229,
+      680
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "explosion_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/explosion_sfx_0bb5c12b-2e83-4c00-ab07-dfad3fef63e2.mp3",
+    "type": "audio",
+    "prompt": "Cartoon explosion sound effect, exaggerated slapstick style. A big booming 'BOOM' with a punchy low-end bass impact, followed by a short, comical debris rumble tail. Non-realistic, high-energy, similar to classic Looney Tunes or Tom and Jerry sound effects. Clean, high-fidelity, and satisfying for a funny game climax.",
+    "description": "A comedic, slapstick-style cartoon explosion with a punchy bass boom and a short debris rumble.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.82,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/explosion_sfx_0bb5c12b-2e83-4c00-ab07-dfad3fef63e2.ogg",
+    "animation": null
+  },
+  "flamethrower_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/flamethrower_sfx_a8eb3b30-bffa-42f0-8f10-e5aacd6d04f5.mp3",
+    "type": "audio",
+    "prompt": "Cartoonish flamethrower sound effect, steady sustained roaring and whooshing fire stream. Stylized, exaggerated, and comedic slapstick vibe to match a non-realistic art style. Constant intensity without initial ignition or tail-off. Clean, no background noise, loopable texture, high-frequency sizzle mixed with a hollow airy whoosh.",
+    "description": "Continuous cartoonish flamethrower roar designed for a seamless loop during sustained fire.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/flamethrower_sfx_a8eb3b30-bffa-42f0-8f10-e5aacd6d04f5.ogg",
+    "animation": null
+  },
+  "rocket_launch_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/rocket_launch_sfx_5f9635cd-846f-4ef3-ba24-a5b164890622.mp3",
+    "type": "audio",
+    "prompt": "Cartoonish rocket launch sound effect. Starts with a powerful, punchy 'FWOOSH' propulsion burst followed by a high-pitched whistling trailing whoosh as it accelerates away. Exaggerated slapstick style, clean and bright, non-realistic, similar to classic 90s animated physics. Quick attack with a smooth airy decay, suitable for a projectile launch.",
+    "description": "Exaggerated cartoon rocket launch sound effect with a powerful initial propulsion and trailing whoosh.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.48,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/rocket_launch_sfx_5f9635cd-846f-4ef3-ba24-a5b164890622.ogg",
+    "animation": null
+  },
+  "gravity_gun_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/gravity_gun_sfx_ae70a591-159f-4c57-8856-02d4d864a816.mp3",
+    "type": "audio",
+    "prompt": "Sci-fi gravity gun activation sound effect. Features a rising, high-tech humming energy tone with a rhythmic electronic warble, suggesting the manipulation of intense gravity fields. The sound should have a clean, modern aesthetic with a smooth pitch ascent. It starts with a subtle low-end vibrato and builds into a bright, resonant energy pulse. Short decay, one-shot, suitable for a weapon charging or lifting an object.",
+    "description": "Sci-fi gravity gun activation sound with a rising energy hum and warble.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/gravity_gun_sfx_ae70a591-159f-4c57-8856-02d4d864a816.ogg",
+    "animation": null
+  },
+  "wooden_barrier": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/wooden_barrier_de308317-e95d-4bc6-acd8-e988dc1dd0d5.webp",
+    "type": "image",
+    "prompt": "Generate a wide horizontal 4:1 aspect ratio texture strip of a light brown wood plank. The plank features bold diagonal orange and white warning stripes across the center, with thin bands of bare wood visible at the top and bottom edges. Include small dark nail heads near both ends. Flat cartoon style, clean geometric low-poly aesthetic, slightly worn paint, no shadows, no perspective, front-on view. The texture must be a seamless horizontally tiling background that loops perfectly from left to right.",
+    "description": "A wide, horizontally tiling texture for a cartoon wooden barrier plank with warning stripes.",
+    "subtype": "ground",
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "folding_chair": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/folding_chair_17f030b9-70b3-4515-8a41-155230302a9a.webp",
+    "type": "image",
+    "prompt": "Generate a square, flat, front-on texture for a cartoon metal folding chair panel. The texture should fill the entire image edge to edge with no background and no perspective. Features a dark charcoal-gray painted surface, a slightly lighter beveled border around the edges, and small round silver rivets at the corners. Include subtle scratches and scuffs for a worn look. Flat cartoon colors, clean low-poly game style, consistent with the style of the plaza_environment.",
+    "description": "Square flat texture for a cartoon folding chair seat and backrest panel",
+    "subtype": "other",
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "trash_can": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/trash_can_84245939-2a2d-4a6c-862c-aff60585303e.webp",
+    "type": "image",
+    "prompt": "Generate a 2:1 wide horizontal strip showing a flat, front-on texture of a cartoon galvanized metal trash can wall. The image must be a seamless horizontally tiling texture with evenly spaced vertical corrugated ribs in metallic silver and gray. Include a darker horizontal reinforcement band near the top and bottom edges. Style is clean flat cartoon shading, low-poly game asset, with subtle stylized dents and scuffs. No perspective, no background, no lid, no shadows, filling the frame from edge to edge to act as a 3D texture map.",
+    "description": "Flat, seamless corrugated metal texture for a cartoon trash can cylinder side",
+    "subtype": "other",
+    "aspect_ratio": [
+      1536,
+      1024
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "wood_break_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/wood_break_sfx_8a45644d-7b91-4b88-8317-7fbee95e5090.mp3",
+    "type": "audio",
+    "prompt": "Cartoonish one-shot sound effect of a wooden plank snapping with a sharp, exaggerated crack. Followed immediately by the sound of smaller wooden splinters clattering and bouncing on a hard concrete surface. High-impact slapstick style, punchy and satisfying, clean audio with no background noise or music, similar in style to classic 90s animation sound design.",
+    "description": "A punchy, slapstick cartoon wood snapping and splintering sound effect for breaking barriers.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.95,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/wood_break_sfx_8a45644d-7b91-4b88-8317-7fbee95e5090.ogg",
+    "animation": null
+  },
+  "metal_clatter_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/metal_clatter_sfx_0218b0e9-5f0e-4e06-b5b1-5e56e2fb38d7.mp3",
+    "type": "audio",
+    "prompt": "A comedic, slapstick-style one-shot metal clatter sound effect. The sound of a metal folding chair falling over and hitting a hard concrete floor. Features a sharp initial metallic 'clang' followed by several exaggerated, bright rattles and bounces that quickly decay. Punchy, clean, no background music, no voice, non-realistic, suitable for frequent pitch-shifted game use to represent various metal objects.",
+    "description": "Comedic cartoonish metal clatter effect for chairs, signs, and trash cans hitting concrete.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.01,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/metal_clatter_sfx_0218b0e9-5f0e-4e06-b5b1-5e56e2fb38d7.ogg",
+    "animation": null
+  },
+  "trash_can_roll_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/trash_can_roll_sfx_175f3458-b772-4f97-9668-ff178bbf4f76.mp3",
+    "type": "audio",
+    "prompt": "Seamless looping sound effect of a hollow metal trash can rolling and tumbling across a concrete surface. Exaggerated cartoon style, steady rhythmic rumbling roll with light metallic rattling and resonance. Consistent volume throughout with no distinct start or end impacts to ensure a perfect loop. Clean, no background noise, no music, slapstick aesthetic to match existing cartoon assets.",
+    "description": "A seamless looping cartoon sound of a hollow metal trash can rolling and rattling on concrete.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/trash_can_roll_sfx_175f3458-b772-4f97-9668-ff178bbf4f76.ogg",
+    "animation": null
+  },
+  "chainsaw": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/chainsaw_ef5f32a2-f66f-4822-8be5-ad260bae8559.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon electric chainsaw weapon icon, side view, blade pointing right. Feature a bright orange plastic motor housing, black handles, a dark battery pack with a small glowing green LED, and a long silver guide bar with a dark serrated chain. Include a few small blue electric sparks near the motor. Bold dark outlines, flat colors, clean professional game asset style. Match the low-poly cartoon aesthetic and visual weight of the flamethrower and rocket_launcher icons. Transparent background, high resolution.",
+    "description": "Cartoon electric chainsaw weapon icon for HUD and weapon wheel",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1228,
+      519
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "chainsaw_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/chainsaw_sfx_97e53c4a-7a8a-449c-817b-c97e612c17ef.mp3",
+    "type": "audio",
+    "prompt": "Continuous, seamless loop of an electric chainsaw running at a steady high speed. High-pitched electric motor whine layered with the metallic buzzing rattle of a spinning chain. Clean, consistent mechanical texture without any startup, revving, or wind-down sounds. Cartoonish but mechanical, matching a slapstick game aesthetic. Clear, centered, and loop-ready.",
+    "description": "Seamless looping electric chainsaw motor whine and chain rattle for consistent engine feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.25,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/chainsaw_sfx_97e53c4a-7a8a-449c-817b-c97e612c17ef.ogg",
+    "animation": null
+  },
+  "juice_splat_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/juice_splat_sfx_c58e304e-0a42-49a2-94d8-377851749afc.mp3",
+    "type": "audio",
+    "prompt": "Short, comedic wet squelch and juicy splat sound effect. Imagine slicing a ripe, water-filled fruit. Includes a small liquid splash tail. Cartoonish, slapstick, clean, and non-gory. High-fidelity, snappy attack, under 1 second duration, suitable for a toy-themed physics game.",
+    "description": "Short comedic wet squelch and juicy splat for a toy ragdoll being sliced.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.22,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/juice_splat_sfx_c58e304e-0a42-49a2-94d8-377851749afc.ogg",
+    "animation": null
+  },
+  "acid_gun": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/acid_gun_56c67cbc-4619-44a5-abe9-eed54a350f03.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon sci-fi acid gun weapon icon for a HUD, side view pointing right. The design features a dark gunmetal body with yellow hazard stripes and a glowing transparent glass tank on top filled with bubbling toxic lime-green acid. A thin nozzle drips a bright green acid droplet. Stylized with bold outlines and vibrant colors to match the aesthetic of 'flamethrower' and 'gravity_gun'. Clean, professional game asset, readable at small sizes, transparent background.",
+    "description": "Cartoon sci-fi acid gun icon for the weapon wheel and HUD",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1252,
+      640
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "acid_shoot_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/acid_shoot_sfx_eed24262-cdf0-4672-8b8c-74b1bdb94099.mp3",
+    "type": "audio",
+    "prompt": "Short, punchy cartoonish gloopy squirt sound effect. A wet and slimy 'splorch' or 'blup' sound followed by a very brief pressurized air hiss. High-frequency liquid textures, non-realistic, comedic slapstick style. Sharp attack with a quick decay to allow for rapid firing without muddiness. Clear, clean, and juicy.",
+    "description": "Short cartoonish wet squirt sound for an acid gun firing, designed for rapid fire.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/acid_shoot_sfx_eed24262-cdf0-4672-8b8c-74b1bdb94099.ogg",
+    "animation": null
+  },
+  "acid_sizzle_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/acid_sizzle_sfx_6d6796fc-7995-4ede-b423-b2661d00520c.mp3",
+    "type": "audio",
+    "prompt": "Cartoonish acid sizzle and corrosive hiss sound effect. High-pitched liquid bubbling, fizzing pops, and a sharp chemical burning sound as if eating through fabric. Slapstick style, wet and textured, snappy attack with a short 2-second decay. Clean, non-realistic, bright and exaggerated to match a comedic ragdoll game aesthetic.",
+    "description": "A cartoonish, corrosive acid sizzle sound effect with bubbling and fizzing pops for ragdoll dissolution.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.24,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/acid_sizzle_sfx_6d6796fc-7995-4ede-b423-b2661d00520c.ogg",
+    "animation": null
+  },
+  "katana": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/katana_f080802c-acc3-4ac9-be48-cf27b83af8f8.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon-style katana weapon icon for a HUD weapon wheel. The katana is positioned diagonally from bottom-left to top-right. Features a polished curved steel blade with a visible wavy hamon line and a bright glint. Includes a black round tsuba guard with gold trim, a gold habaki, and a dark navy blue handle with a white diamond-wrap pattern and gold pommel. Use bold clean outlines and a vibrant, low-poly cartoon aesthetic to match the style of image 1 and image 2. High resolution, professional quality game asset, transparent background.",
+    "description": "Cartoon katana weapon icon for the weapon wheel and HUD",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1133,
+      817
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "katana_slash_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/katana_slash_sfx_f1e35a46-3a91-44c1-baf2-297a82a7caad.mp3",
+    "type": "audio",
+    "prompt": "Short, sharp katana sword swing sound effect. A fast, high-frequency airy 'swish' whoosh followed by a faint, subtle metallic ring or zing at the end. Crisp and punchy attack, minimal decay, no reverb tail. Designed for frequent, rapid-fire usage in a combo system. Clean and precise.",
+    "description": "Short, sharp katana sword swing sound for fast-paced combat feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.02,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/katana_slash_sfx_f1e35a46-3a91-44c1-baf2-297a82a7caad.ogg",
+    "animation": null
+  },
+  "katana_cut_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/katana_cut_sfx_99e0eaee-7566-452a-90b7-44f2a7fac041.mp3",
+    "type": "audio",
+    "prompt": "A sharp, comedic katana slice impact sound. It begins with a crisp metallic 'shing' followed immediately by a quick soft fabric or cloth tearing sound and a tiny, subtle wet squish. The style is slapstick and satisfying, designed for a toy ragdoll. No heavy gore, clean high-frequency transients, one-shot effect with a very short decay.",
+    "description": "Comedic katana impact sound featuring a metallic slice followed by a soft fabric tear and a subtle wet squelch.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.87,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/katana_cut_sfx_99e0eaee-7566-452a-90b7-44f2a7fac041.ogg",
+    "animation": null
+  },
+  "hammer": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/hammer_e732ae30-c652-48b3-ac05-4ab58cc42a31.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon sledgehammer weapon icon for a weapon wheel and HUD. The hammer features a chunky dark iron head with shiny steel striking faces and a distinct red stripe band, attached to a long light wooden handle with a black rubber grip. Shown at a diagonal angle (head top-right, handle bottom-left), featuring bold black outlines and bright saturated colors. Style must match the existing cartoonish weapon icons like the katana and flamethrower. High resolution, professional quality, transparent background, no text.",
+    "description": "Cartoon sledgehammer weapon icon for HUD and weapon wheel",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1162,
+      839
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hammer_swing_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hammer_swing_sfx_39e83c28-cac3-4e29-a4d9-0f4272dd1092.mp3",
+    "type": "audio",
+    "prompt": "Heavy, weighty sledgehammer swing whoosh sound effect. Deep, low-pitched air displacement, thick wind rush, one-shot. In the style of a punchy cartoonish combat game. No impact, just the powerful movement of a large blunt object through the air. Clean, high-quality, short decay.",
+    "description": "Heavy, low-pitched sledgehammer whoosh for weighted melee combat.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hammer_swing_sfx_39e83c28-cac3-4e29-a4d9-0f4272dd1092.ogg",
+    "animation": null
+  },
+  "hammer_smash_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hammer_smash_sfx_6dd608bc-7624-4012-baa8-bd12b0a7ac5a.mp3",
+    "type": "audio",
+    "prompt": "Comedic heavy sledgehammer impact sound effect. A deep, punchy 'BONK' and meaty 'THUD' followed by a subtle cartoonish wet squish and a short rumble of cracking concrete. Slapstick style, exaggerated weight, no gore or realistic bone breaks. High-quality one-shot for hitting toy ragdolls and the environment.",
+    "description": "A comedic and heavy sledgehammer impact sound featuring a meaty thud and cartoonish squish.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.18,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hammer_smash_sfx_6dd608bc-7624-4012-baa8-bd12b0a7ac5a.ogg",
+    "animation": null
+  },
+  "catapult": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/catapult_2f17abfb-b733-456d-a7fa-8ce0d8657963.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon-style icon of a small wooden mobile siege catapult on four wooden wheels with iron rims. The throwing arm is pulled back with a wooden bucket at the end. Use bold outlines, bright saturated colors, and slightly chunky toy-like proportions. 3/4 side view, 2D game asset, professional quality, transparent background, no text. Match the comedic low-poly cartoon aesthetic of existing weapon icons.",
+    "description": "Cartoon icon of a wooden mobile catapult for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1089,
+      762
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "catapult_launch_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/catapult_launch_sfx_c91742ec-6e56-42f4-8a54-2ee1c9503558.mp3",
+    "type": "audio",
+    "prompt": "Slapstick cartoon catapult launch sound effect. Starts with a short, dry wooden creak, followed immediately by a loud, exaggerated springy rope 'TWANG' and a fast, high-pitched rising air whoosh. Punchy, comedic timing, clean recording, no background music, fits a physics-based ragdoll game aesthetic.",
+    "description": "Comedic cartoon catapult launch with a wooden creak, springy twang, and rising whoosh.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.34,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/catapult_launch_sfx_c91742ec-6e56-42f4-8a54-2ee1c9503558.ogg",
+    "animation": null
+  },
+  "freeze_gun": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/freeze_gun_3b097580-b9d9-448d-b89b-1d36e1f74cae.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon sci-fi freeze gun weapon icon, side view, pointing right. The design features a chunky white and icy-cyan blaster body with a glowing light-blue glass coolant tank on top and frosty ring fins around the nozzle. Add small frost crystals and a puff of icy mist at the muzzle. Use bold dark outlines, bright saturated colors, and clean flat cartoon shading to match the style of the flamethrower and acid_gun. Professional game-ready asset, transparent background, no text.",
+    "description": "Cartoon sci-fi freeze gun icon for the weapon wheel and HUD",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1264,
+      644
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "freeze_spray_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/freeze_spray_sfx_dd1d4f14-9922-4c7d-8f3b-354d1a2dc19a.mp3",
+    "type": "audio",
+    "prompt": "Continuous cartoonish freeze ray sound effect. A steady, pressurized icy hiss combined with high-pitched crystalline shimmering and cold sparkles. Consistent energy level throughout, no sharp start or end transients to ensure a perfect seamless loop. Light, magical, and cold, matching a comedic slapstick aesthetic. No mechanical clicks or motor noises.",
+    "description": "Seamlessly looping cartoon cryo-spray sound with a pressurized hiss and shimmering icy textures.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/freeze_spray_sfx_dd1d4f14-9922-4c7d-8f3b-354d1a2dc19a.ogg",
+    "animation": null
+  },
+  "ice_freeze_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ice_freeze_sfx_07ef7397-80c4-498b-9941-deef918b2a83.mp3",
+    "type": "audio",
+    "prompt": "Short one-shot sound effect of an object instantly freezing solid. Features fast, high-pitched crackling and creaking ice forming rapidly, concluding with a crisp, bright crystalline 'ching' sound. Cartoonish and exaggerated style to match a slapstick aesthetic. Clean, sharp transients, approximately 1 second of main action with a short shimmering tail.",
+    "description": "Short, cartoonish sound effect of an object instantly freezing into a block of ice with a crystalline finish.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.62,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ice_freeze_sfx_07ef7397-80c4-498b-9941-deef918b2a83.ogg",
+    "animation": null
+  },
+  "ice_shatter_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ice_shatter_sfx_f8106605-864b-43cc-97d3-bf0b3f548e6b.mp3",
+    "type": "audio",
+    "prompt": "Punchy one-shot ice shatter sound effect for a cartoonish physics game. The sound begins with a sharp, high-pitched crystalline crack and a heavy smash, immediately followed by the rhythmic tinkling and scattering of small ice shards falling onto a hard pavement surface. The style is slapstick and exaggerated, similar to breaking a large glass sculpture but with a colder, denser tone. Clean, satisfying Foley, no background noise, 1.2 seconds of distinct action.",
+    "description": "A satisfying, cartoonish ice shattering sound effect with a sharp crack followed by tinkling shards.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ice_shatter_sfx_f8106605-864b-43cc-97d3-bf0b3f548e6b.ogg",
+    "animation": null
+  },
+  "road_roller": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/road_roller_59f09f9c-3e98-43de-bba6-15c322a7e628.webp",
+    "type": "image",
+    "prompt": "Generate a professional game-ready icon of a small hand-operated walk-behind road roller. The design features a bright yellow-orange boxy body, one large grey steel drum roller at the base, a black side cover, and a small black engine on top. A T-shaped push handle with black grips extends from the back. 3/4 side view, bold black outlines, flat cel-shaded cartoon style, high resolution, transparent background, no text. Match the visual style and perspective of the existing weapon icons like the flamethrower and gravity_gun.",
+    "description": "A cartoonish hand-operated road roller icon for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1083,
+      795
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "road_roller_engine_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/road_roller_engine_sfx_f11de8a6-29b6-48a2-a5f6-289de16d21ac.mp3",
+    "type": "audio",
+    "prompt": "Continuous looping sound of a small single-cylinder diesel engine for a cartoonish plate compactor. A steady, rhythmic 'putt-putt' chugging sound paired with a constant rattling vibration hum. The tone is mechanical yet stylized for a slapstick game aesthetic. Clean loop, no start or stop transients, consistent mechanical rhythm, medium-low frequency rumble.",
+    "description": "Seamless looping cartoonish diesel engine chug for a walk-behind road roller.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/road_roller_engine_sfx_f11de8a6-29b6-48a2-a5f6-289de16d21ac.ogg",
+    "animation": null
+  },
+  "road_roller_crush_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/road_roller_crush_sfx_2c115d0b-f429-4122-b991-76068ae0032a.mp3",
+    "type": "audio",
+    "prompt": "A comedic slapstick sound effect of a heavy steel road roller crushing a stuffed toy. The sound features a deep, crunchy metallic squish followed by a high-pitched fabric squeak and a soft cartoon 'flump' impact. Non-gory, whimsical, exaggerated textures, sharp attack with a quick decay. High-quality foley for a cartoon physics game.",
+    "description": "Short comedic slapstick crush sound of a heavy roller flattening a cloth toy.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/road_roller_crush_sfx_2c115d0b-f429-4122-b991-76068ae0032a.ogg",
+    "animation": null
+  },
+  "lawn_mower": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/lawn_mower_a526025d-ee27-4a15-b37c-48964dd0b953.webp",
+    "type": "image",
+    "prompt": "Generate a clean, professional cartoon icon of a red walk-behind push lawn mower. Features a black engine on top, a curved push handle, small black wheels, and a side discharge chute. 3/4 side view, bold outlines, bright saturated colors, high resolution. Match the flat, stylized cartoon aesthetic of image 1 and image 2. Transparent background.",
+    "description": "Cartoon icon of a red push lawn mower for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1006,
+      843
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "lawn_mower_engine_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/lawn_mower_engine_sfx_387456ca-bbfd-4039-8771-97e08c0946f9.mp3",
+    "type": "audio",
+    "prompt": "Continuous looping sound effect of a small two-stroke gas lawn mower engine. Features a steady, rhythmic 'putt-putt' rumble layered with a constant high-pitched whirring blade hum. The style is cartoonish and exaggerated, clean and mechanical without being overly realistic. Designed for a seamless loop without audible seams or clicks, suitable for a lawn mower vehicle in a slapstick game.",
+    "description": "Seamless looping cartoon gas lawn mower engine with a steady rumble and blade whir.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/lawn_mower_engine_sfx_387456ca-bbfd-4039-8771-97e08c0946f9.ogg",
+    "animation": null
+  },
+  "lawn_mower_shred_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/lawn_mower_shred_sfx_2c3bfda9-d805-4d39-9727-12e8aa8bd65c.mp3",
+    "type": "audio",
+    "prompt": "A short comedic slapstick sound effect of a lawn mower blade hitting a soft object. It features a quick engine bog-down sound, a mechanical grinding whirr, a distinct fabric shredding 'rip', and a wet juicy squelch, finishing with a sharp 'thwup' air sound. The style is exaggerated and cartoonish, not realistic or gory, designed to follow the lawn_mower_engine_sfx style.",
+    "description": "Comedic slapstick sound of a lawn mower shredding a stuffed toy with a bogging engine and fabric rip.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.55,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/lawn_mower_shred_sfx_2c3bfda9-d805-4d39-9727-12e8aa8bd65c.ogg",
+    "animation": null
+  },
+  "virus_syringe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/virus_syringe_b4d100a5-c19b-4a83-896a-d0a0654664e2.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon icon of a large medical syringe filled with glowing toxic green liquid. The barrel features a yellow biohazard symbol band, and several small, stylized green virus germs with little feelers float around it. Bold black outlines, vibrant saturated colors, diagonal 45-degree composition. Clean, polished game-ready asset for a comedic ragdoll sandbox game. Transparent background, high resolution, professional quality. Match the cartoonish aesthetic and lighting of the flamethrower and acid_gun icons.",
+    "description": "Cartoon icon of a virus syringe weapon for the HUD and weapon wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      873,
+      910
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "syringe_inject_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/syringe_inject_sfx_9dcabdac-d2c5-4fd8-b65d-fe496ba14826.mp3",
+    "type": "audio",
+    "prompt": "Short comedic cartoon syringe injection sound effect. Starts with a quick, sharp 'tsk' needle prick, immediately followed by a squishy, pressurized liquid squirt and a rubbery plunger push sound. High-pitched, punchy, and slapstick in style to match a toy-like aesthetic. Clean, isolated, one-shot for game feedback, no background noise.",
+    "description": "Comedic cartoon syringe sound featuring a sharp needle poke followed by a squishy liquid plunger push.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.49,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/syringe_inject_sfx_9dcabdac-d2c5-4fd8-b65d-fe496ba14826.ogg",
+    "animation": null
+  },
+  "sick_cough_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sick_cough_sfx_7d411fcc-9bee-4f96-aab7-855196921cc4.mp3",
+    "type": "audio",
+    "prompt": "Short cartoonish sick cough sound effect, one or two wet and raspy comedic coughs, exaggerated slapstick character voice, no background music, dry and clean for game feedback, high-pitched comedic wheeze.",
+    "description": "Short comedic cartoon sick cough for character feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.86,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/sick_cough_sfx_7d411fcc-9bee-4f96-aab7-855196921cc4.ogg",
+    "animation": null
+  },
+  "virus_death_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/virus_death_sfx_49ddeb05-93c6-4c73-9d23-47010dd2c782.mp3",
+    "type": "audio",
+    "prompt": "Comedic cartoon death sound effect for a sick toy ragdoll. It begins with a weak, pathetic dying groan that immediately deflates into a classic descending 'wah-wah-wahhh' brass-like slide, ending with a soft, muffled fabric thud. Slapstick style, lighthearted and not scary, high-quality foley, clear audio tail.",
+    "description": "Comedic cartoon death sound featuring a weak groan and a deflating 'wah-wah-wahhh' finish.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.48,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/virus_death_sfx_49ddeb05-93c6-4c73-9d23-47010dd2c782.ogg",
+    "animation": null
+  },
+  "dog_bark_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/dog_bark_sfx_86f07d5f-6ce2-4b04-810d-60f92522d71d.mp3",
+    "type": "audio",
+    "prompt": "A single, aggressive big-dog bark from a Rottweiler or guard dog. The sound should be punchy and very short, designed with a cartoonish and slightly exaggerated comedic flair to fit a physics-based slapstick game. Clear and isolated audio with no background noise, sharp attack, and a satisfyingly resonant 'woof' that feels impactful yet funny.",
+    "description": "A single loud, aggressive big-dog bark with a punchy, comedic cartoon style for physics-based gameplay.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.83,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/dog_bark_sfx_86f07d5f-6ce2-4b04-810d-60f92522d71d.ogg",
+    "animation": null
+  },
+  "dog_growl_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/dog_growl_sfx_91fd0e80-2711-4897-baec-83165a5c577e.mp3",
+    "type": "audio",
+    "prompt": "Deep, vicious guard dog growl and snarling sound effect. Features a rhythmic 'shaking' texture like a dog tugging and tearing at a fabric toy. The sound should be slightly comedic and exaggerated to match a slapstick cartoon aesthetic, similar to a Rottweiler or Pitbull. Sharp, aggressive, and clean with no background noise or environmental ambience. One-shot, high clarity.",
+    "description": "Vicious and deep cartoonish guard dog growl for combat or threat feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.14,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/dog_growl_sfx_91fd0e80-2711-4897-baec-83165a5c577e.ogg",
+    "animation": null
+  },
+  "attack_dog_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/attack_dog_icon_9632cfc8-59b2-42cc-91ac-4518cad9e730.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon-style UI icon of an angry, aggressive black-and-tan Rottweiler dog head. The dog should have bared fangs, furrowed brows, and be wearing a red spiked collar. Use bold black outlines and a clean, flat-shaded cartoon style consistent with a ragdoll game HUD. Professional quality game asset, centered composition, transparent background.",
+    "description": "A cartoon UI icon of an aggressive Rottweiler head for the summon button.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      858,
+      807
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bear_roar_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bear_roar_sfx_054af79c-c8ae-4d7d-b289-957a07598bcf.mp3",
+    "type": "audio",
+    "prompt": "A huge, furious grizzly bear ROAR sound effect. Deep, powerful, and threatening with a snarling, guttural rumble. Slightly exaggerated for a comedic slapstick physics sandbox game. The sound should have a punchy attack and a natural, clean fade at the end. High-fidelity, no music, no background ambience, clear and isolated.",
+    "description": "Deep, powerful grizzly bear roar with a comedic, exaggerated rumble for physics-based sandbox feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.9,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bear_roar_sfx_054af79c-c8ae-4d7d-b289-957a07598bcf.ogg",
+    "animation": null
+  },
+  "angry_bear_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/angry_bear_icon_5f30711d-ff30-4fe1-8ac7-85c8ddb15457.webp",
+    "type": "image",
+    "prompt": "Generate a professional cartoon UI icon of an angry brown grizzly bear head roaring. The mouth is wide open showing big white fangs, with glowing red angry eyes, furrowed brows, and round ears. Use a vibrant flat-shaded cartoon style with bold dark outlines to match the existing game icons. Front view, centered, square framing, transparent background. High resolution, clean game-ready asset.",
+    "description": "A cartoon UI icon of a roaring grizzly bear head for a summon button.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      901,
+      939
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "eagle_screech_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/eagle_screech_sfx_18d462ee-a9ce-47e1-8933-0968f37f70c9.mp3",
+    "type": "audio",
+    "prompt": "A single loud, piercing bald eagle screech, aggressive and dramatic. Style is slightly exaggerated and comedic, fitting a slapstick physics sandbox game. Sharp initial attack, clear hawk-like scream, clean start and end, no background noise or music. The sound should feel impactful and larger-than-life.",
+    "description": "A loud, aggressive, and comedic cartoonish eagle screech for a summoned predator attack.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/eagle_screech_sfx_18d462ee-a9ce-47e1-8933-0968f37f70c9.ogg",
+    "animation": null
+  },
+  "eagle_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/eagle_icon_c1d0946f-dba5-4fee-ac1e-054ece7de0c9.webp",
+    "type": "image",
+    "prompt": "Generate a square cartoon UI icon of an angry bald eagle head in profile. The eagle should have an open yellow beak in a screaming pose, white head feathers, a furrowed brow, and a fierce yellow eye. Use bold black outlines and vibrant colors. The style must match the cartoonish, flat-shaded aesthetic of the Rottweiler and grizzly bear icons in image 1 and image 2. Centered composition, transparent background, high resolution, professional game-ready asset.",
+    "description": "Cartoon UI icon of an angry bald eagle head for a summon button.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      932,
+      944
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "elephant_trumpet_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/elephant_trumpet_sfx_dd52a45e-9c3d-4216-bebb-e8e843c1f508.mp3",
+    "type": "audio",
+    "prompt": "Authentic African elephant trumpet call. Natural, breathy, and raspy vocalization with a resonant, slightly wavering high-pitched cry. Includes a deep, chesty organic rumble beneath the main trumpet. Organic onset and natural decay. No musical instruments, no synthetic horn sounds, no human elements, and no background noise. Realistic wildlife foley, high fidelity.",
+    "description": "Natural and resonant African elephant trumpet vocalization for a realistic animal summon.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.67,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/elephant_trumpet_sfx_dd52a45e-9c3d-4216-bebb-e8e843c1f508.ogg",
+    "animation": null
+  },
+  "elephant_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/elephant_icon_71c31dbb-13ff-49b3-9470-155fd90d2e7f.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of an angry gray elephant head, front view. The elephant has its trunk raised in a trumpet, sharp ivory tusks, furrowed angry brows, and flared ears. Use a flat color cartoon style with bold black outlines and a clean aesthetic. The design must match the visual style and composition of the existing icons for the Rottweiler, grizzly bear, and bald eagle. High resolution, professional quality, transparent background.",
+    "description": "Cartoon UI icon of an angry gray elephant head for a summon button.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1022,
+      1013
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "anaconda_hiss_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/anaconda_hiss_sfx_ef4ce646-63a1-4968-9752-a987ad36aae2.mp3",
+    "type": "audio",
+    "prompt": "Loud, menacing hiss from a giant anaconda snake. Features a sharp airy start and a sustained, exaggerated sibilant 'sss' sound. The style is slapstick and cartoonish, consistent with a comedic physics sandbox game. High-pressure air release, clean audio, no background noise, one-shot sound effect.",
+    "description": "A menacing, cartoonish giant snake hiss for comedic sandbox feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.97,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/anaconda_hiss_sfx_ef4ce646-63a1-4968-9752-a987ad36aae2.ogg",
+    "animation": null
+  },
+  "anaconda_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/anaconda_icon_71e71ea8-1156-40dd-8890-7d1afd2b1da3.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of an angry giant green anaconda head. The snake has black oval spots, yellow slit eyes, and its mouth is open showing fangs and a forked tongue, with its body coiled below the head. Bold black outlines, vibrant colors, flat shading, clean vector-like game asset style. Consistent with the animal head icons like `attack_dog_icon` and `angry_bear_icon`. Transparent background, high resolution, professional quality, square composition.",
+    "description": "Cartoon UI icon of an angry anaconda head for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      912,
+      893
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "gorilla_roar_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/gorilla_roar_sfx_ecef70be-400a-4738-bf6a-cfcc519920c1.mp3",
+    "type": "audio",
+    "prompt": "Exaggerated cartoonish gorilla roar, starts with deep chesty rhythmic grunts followed by a loud angry bellow, punchy and aggressive, comedic slapstick style, high quality, dry, no background noise, no music, suitable for a physics-based sandbox game.",
+    "description": "Aggressive and comedic silverback gorilla roar with chesty grunts for a physics sandbox.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.4,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/gorilla_roar_sfx_ecef70be-400a-4738-bf6a-cfcc519920c1.ogg",
+    "animation": null
+  },
+  "gorilla_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/gorilla_icon_65f8d76c-200e-4656-9b05-cfd94fc04d1c.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of an angry silverback gorilla head, front view, roaring with mouth open showing large fangs. Feature a heavy brow ridge, dark black fur with a silver-gray tint, and intense amber eyes. The style must have bold outlines and vibrant colors, matching the aesthetic of the existing summon icons like the rottweiler and grizzly bear. High resolution, professional game-ready asset, square composition, centered, transparent background.",
+    "description": "Cartoon UI icon of an angry silverback gorilla head for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      745,
+      1000
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "truck_engine_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/truck_engine_sfx_72ffb392-168f-456e-84b8-f8d9ba9c5495.mp3",
+    "type": "audio",
+    "prompt": "A steady, continuous loop of a V8 pickup truck engine running at mid-range RPMs. The sound features a deep, throaty rumble with a rhythmic exhaust burble. Stylized and punchy cartoon aesthetic, maintaining a perfectly consistent pitch without any gear shifts or acceleration changes. Clean, mechanical, and heavy, designed to be pitch-shifted by a game engine for speed simulation.",
+    "description": "Seamlessly looping V8 pickup truck engine with a punchy, cartoonish rumble for vehicle physics.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/truck_engine_sfx_72ffb392-168f-456e-84b8-f8d9ba9c5495.ogg",
+    "animation": null
+  },
+  "truck_horn_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/truck_horn_sfx_83b14f3f-a249-4696-9e5d-96b89a5ef438.mp3",
+    "type": "audio",
+    "prompt": "A comedic double-honk sound effect from a vintage pickup truck, 'HONK-HONK' rhythm. Brassy, slightly dissonant, and slapstick cartoon style. The sound should be punchy and clean, suitable for a physics-based sandbox game. Exaggerated mechanical horn texture, no background noise, one-shot delivery.",
+    "description": "A loud, comedic double-honk from a pickup truck horn, brassy and cartoony for a physics sandbox.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.44,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/truck_horn_sfx_83b14f3f-a249-4696-9e5d-96b89a5ef438.ogg",
+    "animation": null
+  },
+  "spiked_flail": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/spiked_flail_9472cc36-65bf-4686-b063-11f0ed511b12.webp",
+    "type": "image",
+    "prompt": "Generate a professional quality cartoon weapon icon of a medieval spiked flail (morning star) for a game HUD. The asset should feature a dark weathered wooden handle with a rusty iron collar, a short rusty iron chain, and a heavy dark rusty iron ball covered in sharp spikes. Use a bold, clean cartoon style with thick black outlines and a diagonal composition. Colors should include rusty brown and orange metal tones. High resolution, transparent background, no text, matching the visual style of existing weapon icons like chainsaw and hammer.",
+    "description": "Cartoon weapon icon of a medieval spiked flail for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1154,
+      833
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "flail_impact_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/flail_impact_sfx_054b8b80-468c-442d-a8c7-c1be1c05323d.mp3",
+    "type": "audio",
+    "prompt": "One-shot comedy sound effect: A heavy, deep 'thud' of a weighted metal ball hitting a soft fabric surface. Include a clear 'rip' or 'tear' sound of cloth puncturing. Ends with a short, high-quality metallic chain rattle and clink. Slapstick cartoon style, punchy and exaggerated, no realistic gore or squelch, crisp audio quality.",
+    "description": "A heavy, comedic impact of a spiked flail hitting a soft stuffed toy, followed by a chain rattle.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.83,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/flail_impact_sfx_054b8b80-468c-442d-a8c7-c1be1c05323d.ogg",
+    "animation": null
+  },
+  "ant_swarm_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ant_swarm_icon_2f48c7aa-0c5b-4b7f-b51e-760f7f76fdfc.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of an aggressive swarm of red fire ants. In the foreground, one large angry ant head with huge snapping mandibles, furrowed angry eyebrows, and glowing eyes. Smaller ants swarming in the background. Bold black outlines, vivid red and dark-brown color palette, flat shaded, matching the style of image 1 and image 2. High resolution, professional quality game asset, transparent background.",
+    "description": "A cartoon UI icon of an aggressive red fire ant swarm for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      967,
+      972
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "ant_swarm_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ant_swarm_sfx_7cbefbcf-bb46-4244-8c80-c6aedaa8c799.mp3",
+    "type": "audio",
+    "prompt": "A seamless looping sound effect of a massive swarm of insects or ants for a cartoon physics game. The texture is dense with high-pitched skittering on hard surfaces, rapid rhythmic clicking of mandibles, and a soft crawling rustle. The vibe is slightly creepy yet comedic and slapstick. Clean audio with no background music, designed for continuous playback while an ant swarm attacks a target.",
+    "description": "Seamlessly looping cartoonish sound of a dense ant swarm with skittering and clicking.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/ant_swarm_sfx_7cbefbcf-bb46-4244-8c80-c6aedaa8c799.ogg",
+    "animation": null
+  },
+  "tiger_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/tiger_icon_4f9ad757-b898-4458-9741-a3c34a5c9458.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a snarling, aggressive Bengal tiger head in a front 3/4 view. The tiger should have its mouth open showing fangs, vibrant orange fur with distinct black stripes, a white muzzle, and glowing amber eyes. Use bold black outlines and a clean, polished sticker-like aesthetic. The style must perfectly match the existing animal icons like the 'angry_bear_icon' and 'gorilla_icon'. High resolution, professional game asset, centered on a transparent background, square aspect ratio.",
+    "description": "Cartoon UI icon of an aggressive Bengal tiger head for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      932,
+      965
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tiger_roar_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/tiger_roar_sfx_d9d16a3a-e1aa-4a21-814d-43ddebb44886.mp3",
+    "type": "audio",
+    "prompt": "Realistic, deep and aggressive Bengal tiger roar and snarl. A low, guttural, throaty rumble leading into a powerful, resonant growling roar. Natural wild animal recording style, high fidelity, no music, no high-pitched tones, no cartoonish elements. The sound should convey raw power and predatory aggression, suitable for a physics-based summon attack.",
+    "description": "Realistic, deep, and aggressive Bengal tiger roar and snarl for a summoned attack.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.85,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/tiger_roar_sfx_d9d16a3a-e1aa-4a21-814d-43ddebb44886.ogg",
+    "animation": null
+  },
+  "thunder_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/thunder_sfx_a5ffc8a0-0748-4e93-bbcd-a46b3895adce.mp3",
+    "type": "audio",
+    "prompt": "High-impact lightning strike sound effect for a physics sandbox. Starts with an immediate, sharp, crackling electric CRACK followed by a deep, powerful booming thunder roll. The sound should have a realistic texture but with an exaggerated, punchy cartoon-style weight to match a slapstick ragdoll game. Deep sub-bass rumble that gradually fades out. No melodic elements, no whistles, no beeps. Clear and high-fidelity.",
+    "description": "Powerful close-range lightning strike with a sharp electric crack followed by a deep rumbling boom.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 4.06,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/thunder_sfx_a5ffc8a0-0748-4e93-bbcd-a46b3895adce.ogg",
+    "animation": null
+  },
+  "air_pump": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/air_pump_d8082ae8-fbc5-4ad8-a668-bd985849c091.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish weapon icon of a yellow handheld air pump gun with a red pressure gauge dial on top, a pump-action slide, and a green rubber hose coming out of the nozzle with a small pink balloon at the end. Use a clean, low-poly cartoon aesthetic with bold outlines and bright colors. Side view, right-facing, transparent background, professional quality game asset.",
+    "description": "Cartoon weapon icon of a yellow handheld air pump gun for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1136,
+      807
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "air_pump_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/air_pump_sfx_ff8c74d4-bfda-4789-9713-ec8aa4d4075b.mp3",
+    "type": "audio",
+    "prompt": "Single short stroke of a hand air pump. Quick mechanical piston push followed by a punchy 'pfff' air whoosh. Comedic, slapstick cartoon style, satisfying and crisp. No background music, no metallic whistle, high-pitched air release. Clean, non-realistic, designed for snappy physics-based gameplay feedback.",
+    "description": "A quick, cartoony hand air pump piston stroke with a punchy air whoosh.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.35,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/air_pump_sfx_ff8c74d4-bfda-4789-9713-ec8aa4d4075b.ogg",
+    "animation": null
+  },
+  "balloon_pop_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/balloon_pop_sfx_ed8154c0-0678-4826-98a8-b4a4759fdfdd.mp3",
+    "type": "audio",
+    "prompt": "Huge, loud cartoon balloon POP. A sharp, high-pitched rubber burst with an immediate, short airy blast and a very soft fabric flutter/vibration afterwards. Comedic and slapstick style, punchy attack, clean decay. No background noise, no music, suitable for a physics sandbox game.",
+    "description": "A comedic, punchy cartoon balloon pop sound effect for physics-based interactions.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/balloon_pop_sfx_ed8154c0-0678-4826-98a8-b4a4759fdfdd.ogg",
+    "animation": null
+  },
+  "balloon_deflate_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/balloon_deflate_sfx_a418aab0-dd5d-4717-93ff-95a736ae5e53.mp3",
+    "type": "audio",
+    "prompt": "Comedic slapstick sound of air escaping a rubber balloon, high-speed fluttering raspberry sputter, wet rubbery buzzing texture, air rushing out with a 'pfft-f-f-f-t' sound, cartoonish and funny, seamless loop, no musical tones or whistling, suitable for a physics-based sandbox game.",
+    "description": "A comedic looping sound of a rubber balloon deflating with a sputtering raspberry effect.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/balloon_deflate_sfx_a418aab0-dd5d-4717-93ff-95a736ae5e53.ogg",
+    "animation": null
+  },
+  "giant_scissors": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/giant_scissors_c97905f4-1918-4d4f-8d57-86d24310330a.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon weapon icon of a pair of GIANT steel scissors, slightly open. Features shiny chrome blades, bright red chunky handles, and a gold pivot screw. Bold black outlines, vibrant comedic style, high-quality game asset. Diagonal orientation, centered, front-view, transparent background. Matches the art style of the existing weapon icons.",
+    "description": "Cartoon UI icon of giant steel scissors for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1200,
+      784
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "scissors_snip_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/scissors_snip_sfx_b431b567-5304-487c-a0e9-c99c6e73d69b.mp3",
+    "type": "audio",
+    "prompt": "Short, punchy one-shot sound effect of giant metal scissors snapping shut. Features a sharp, exaggerated metallic 'SHHNK' blade scrape followed by a crisp, satisfying 'CLACK'. Comedic and cartoony style, high-definition, sharp attack, clean decay, no background noise, suitable for physics-based sandbox interactions.",
+    "description": "Exaggerated cartoon snip sound of giant metal scissors closing.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.49,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/scissors_snip_sfx_b431b567-5304-487c-a0e9-c99c6e73d69b.ogg",
+    "animation": null
+  },
+  "blender_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/blender_icon_d093e730-1eeb-4e5f-b309-f5272a54ec29.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a giant kitchen blender, professional game-ready asset. Shiny red base with three colored buttons, a tall clear glass jar with a black lid, steel blades at the bottom, jar half-filled with swirling bright yellow liquid. Bold black outlines, cel-shaded, comedic and punchy style, front 3/4 view, centered, transparent background, high resolution, detailed, matching the cartoon style of existing weapon icons.",
+    "description": "Cartoon UI icon of a giant kitchen blender weapon for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      813,
+      1435
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "blender_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/blender_sfx_5652acab-48c0-45c0-af4c-988ac7b3e0ba.mp3",
+    "type": "audio",
+    "prompt": "Seamless looping sound effect of a powerful kitchen blender motor running at high speed. High-pitched aggressive whirring whine mixed with chunky grinding, crunching, and thick liquid sloshing textures. Slapstick cartoon style, punchy and exaggerated. No fade-in, no fade-out, constant high-intensity blending noise suitable for a physics-based sandbox game.",
+    "description": "A seamless looping sound of a powerful cartoonish blender motor with chunky grinding textures.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/blender_sfx_5652acab-48c0-45c0-af4c-988ac7b3e0ba.ogg",
+    "animation": null
+  },
+  "shock_gun_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/shock_gun_icon_ce2571ea-9423-49b1-a914-c016dbeb7a62.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish sci-fi electric shock gun icon for a weapon wheel. The weapon features a yellow and black body, blue glowing tesla coils, and two metal prongs at the front with crackling blue electric lightning arcs between them. Side view, bold outlines, vibrant colors, clean vector-style game asset, high resolution, transparent background. Style matches the existing cartoonish weapon icons like the gravity_gun and freeze_gun.",
+    "description": "Cartoon UI icon for a sci-fi shock gun weapon with electric arcs and tesla coils.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1198,
+      675
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "electric_shock_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/electric_shock_sfx_51e753b5-3c22-4df2-a44a-067fb9378a1b.mp3",
+    "type": "audio",
+    "prompt": "Seamlessly looping electric current sound effect. Intense high-voltage buzzing hum with intermittent sharp crackling zaps and electrical sparks. Style is punchy and cartoonish, reminiscent of a Tesla coil or a sci-fi stun gun discharging continuously. High-frequency energy textures with a solid mid-range buzz. Clean loop points, no silence at start or end, suitable for sustained weapon fire.",
+    "description": "Seamlessly looping cartoonish high-voltage electric buzzing and crackling for a held weapon.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/electric_shock_sfx_51e753b5-3c22-4df2-a44a-067fb9378a1b.ogg",
+    "animation": null
+  },
+  "bbq_grill_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bbq_grill_icon_52f0a4ad-d30c-4577-a936-ab7b53b27f88.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish UI icon of a red barbecue grill cart with an open hood and glowing orange coals. Show flames licking through the chrome grate and a metal spatula leaning against it. Clean bold outlines, vibrant colors, flat-shaded low-poly cartoon style consistent with image 1. Center the object on a transparent background, high resolution, professional game asset quality, readable at small sizes.",
+    "description": "Cartoon UI icon of a red barbecue grill weapon for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      729,
+      894
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bbq_sizzle_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bbq_sizzle_sfx_a99cd039-6f38-4c6b-8916-725daa05ca7b.mp3",
+    "type": "audio",
+    "prompt": "A satisfying cartoonish barbecue grill sizzle. Features a steady, high-frequency wet crackling of grease hitting hot coals, intermittent small popping sounds, and a soft, low-end fire hum underneath. The texture should be thick and appetizing, reminiscent of a classic cooking game or slapstick sandbox. Clean, no background music or voices, engineered to loop seamlessly without a noticeable seam.",
+    "description": "Seamless looping sound of food sizzling on a hot barbecue grill for a cooking or physics interaction.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 10.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/bbq_sizzle_sfx_a99cd039-6f38-4c6b-8916-725daa05ca7b.ogg",
+    "animation": null
+  },
+  "shark_tank_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/shark_tank_icon_b034fc08-93d2-4dfb-99f0-709e86b2728b.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a portable glass aquarium shark tank sitting on a metal wheeled push cart. Inside the blue water is a grinning gray shark with sharp white teeth. Use a clean, low-poly cartoon aesthetic with bold outlines and vibrant colors to match the style of a comedic ragdoll sandbox game. Transparent background, square composition, game-ready icon.",
+    "description": "Cartoon UI icon of a portable shark tank weapon on a wheeled cart for the HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      910,
+      915
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "water_splash_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/water_splash_sfx_ebd550aa-fd8b-44a2-8cf5-11b25149aef5.mp3",
+    "type": "audio",
+    "prompt": "Short, punchy cartoon water splash sound effect. Features a clear 'bloop' or 'splat' attack followed by an exaggerated wet spray and bubbling droplets. Slapstick style, comedic and clean, similar to a heavy object being dropped into a small water tank. High-quality, one-shot, no background noise.",
+    "description": "Comedic cartoon water splash for an object falling into a tank.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/water_splash_sfx_ebd550aa-fd8b-44a2-8cf5-11b25149aef5.ogg",
+    "animation": null
+  },
+  "hornet_buzz_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hornet_buzz_sfx_cc69ee11-2db1-4ed1-8c2b-1358e8751e03.mp3",
+    "type": "audio",
+    "prompt": "Seamlessly looping sound effect of an angry swarm of giant hornets. Features a dense, aggressive, and low-pitched droning wing buzz with a slight rhythmic pitch wobble. The style is cartoonish yet menacing, evoking a sense of impending danger. High-density textures with no silence at the start or end to ensure a perfect technical loop. Suitable for background environmental audio in a physics-based sandbox game.",
+    "description": "Seamlessly looping aggressive swarm of giant hornets for environmental or enemy feedback.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 3.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/hornet_buzz_sfx_cc69ee11-2db1-4ed1-8c2b-1358e8751e03.ogg",
+    "animation": null
+  },
+  "killer_hornet_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/killer_hornet_icon_08b3ece9-70e7-44cc-b903-02b2439ae6dc.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of an angry giant killer hornet flying toward the viewer. Features include an orange head, yellow and black striped abdomen, prominent big stinger, translucent wings, and mean glaring eyes. Use bold black outlines, vibrant colors, and a clean flat-shaded cartoon style. The composition should be centered on a transparent background, matching the visual style of 'attack_dog_icon' and 'tiger_icon'. Professional quality, game-ready asset.",
+    "description": "Cartoon UI icon of an angry giant killer hornet for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      970,
+      958
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "rolling_boulder_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/rolling_boulder_icon_4dd2912d-1451-4449-837d-ddb3dbf0ee6d.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a giant spherical boulder rock with visible cracks and rugged fissures. Include dynamic motion lines to suggest tumbling. Style: clean vector-like flat-shaded cartoon with bold dark outlines, vibrant earthy gray and warm granite tones, and stylized highlights. Maintain style consistency with 'bomb' and 'hammer' assets. Centered composition, transparent background, high resolution, square aspect ratio.",
+    "description": "Cartoon UI icon of a massive, cracked rolling boulder for the weapon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      964,
+      888
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "boulder_roll_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/boulder_roll_sfx_e9dd0ab7-91f8-47fe-969d-307fb8806240.mp3",
+    "type": "audio",
+    "prompt": "Continuous looping sound effect of a massive, heavy stone boulder rolling over a concrete surface. Features deep, weighty bass vibrations, low-frequency stone-on-stone friction, and a rhythmic gritty crunch. Exaggerated slapstick cartoon physics weight, clear and punchy, no background music. The sound should be seamless for infinite playback, focusing on the mechanical rumble and texture of heavy rock movement.",
+    "description": "Continuous looping sound of a massive stone boulder rolling and rumbling over concrete with exaggerated cartoon physics weight.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 10.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/boulder_roll_sfx_e9dd0ab7-91f8-47fe-969d-307fb8806240.ogg",
+    "animation": null
+  },
+  "vampire_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/vampire_icon_749ab0df-0150-449d-a94b-b246c42ae2ee.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a menacing classic vampire head with pale skin, slicked-back black hair with a widow's peak, glowing red eyes, and white fangs. Features a high red-lined black cape collar. Bold outlines, vibrant colors, clean vector style, centered illustration on a transparent background. Comedic style matching a ragdoll physics game, high resolution, professional quality.",
+    "description": "A cartoon UI icon of a menacing vampire head for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      961,
+      896
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "devil_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/devil_icon_d83f8638-42f2-4ead-bfc9-5fe3a67f1486.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a grinning red devil head with black curved horns, glowing yellow eyes, and a pointy goatee. A pitchfork trident is positioned behind the head. The style must feature bold outlines, vibrant colors, and a clean, polished look matching a comedic ragdoll physics game. The head should be centered with a transparent background, suitable for a circular summon button.",
+    "description": "Cartoon UI icon of a grinning devil head for a summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      992,
+      934
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "vampire_hiss_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/vampire_hiss_sfx_fe94f399-bd78-4e33-b0c8-b3d71dac9a51.mp3",
+    "type": "audio",
+    "prompt": "A sharp, menacing vampire hiss followed by a low, breathy animalistic snarl. Exaggerated and slightly cartoonish to match a slapstick physics sandbox. High-pitched initial intake of air transitioning into a raspy, aggressive exhale. Clear, punchy, and dry recording suitable for frequent combat triggers.",
+    "description": "Short menacing vampire hiss and breathy snarl for a summoned unit attack.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.84,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/vampire_hiss_sfx_fe94f399-bd78-4e33-b0c8-b3d71dac9a51.ogg",
+    "animation": null
+  },
+  "devil_laugh_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/devil_laugh_sfx_6226598f-9ae6-4ffb-b872-d12d690ab58c.mp3",
+    "type": "audio",
+    "prompt": "A deep, menacing demonic 'muahaha' laugh. Short one-shot sound effect for a summoned devil. The voice should be guttural with a slight gravelly growl and a dark, supernatural resonance. Comedic but intimidating, matching a slapstick cartoon aesthetic. Clean audio, no background noise, centered in the mix.",
+    "description": "Short demonic 'muahaha' laugh for a summoned devil character, featuring a gravelly growl.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.83,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/devil_laugh_sfx_6226598f-9ae6-4ffb-b872-d12d690ab58c.ogg",
+    "animation": null
+  },
+  "zombie_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/zombie_icon_f0c797d1-4836-4898-8096-d8ba8078be97.webp",
+    "type": "image",
+    "prompt": "Generate a cartoonish UI icon of a menacing green zombie head, centered, front-facing. Features include rotting green skin, glowing yellow eyes, a gaping mouth with crooked teeth, messy dark hair, visible stitches, and a bite wound. Use bold outlines and vibrant colors to match the comedic 3D ragdoll sandbox style. Professional quality game asset, transparent background, matching the art style of image 1 and image 2.",
+    "description": "Cartoon UI icon of a menacing green zombie head for the summon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      752,
+      978
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "zombie_groan_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/zombie_groan_sfx_adf5f255-be56-4ae0-9f2b-6a3d60407b98.mp3",
+    "type": "audio",
+    "prompt": "A short, 1.5 second hungry zombie groan. Low, raspy, and guttural 'uuurrghh' moan. Exaggerated and slightly comedic cartoon style to match a slapstick physics sandbox. Dry, one-shot sound effect, no background music, clear vocalization of a clumsy undead creature.",
+    "description": "Short comedic hungry zombie groan for a summoned character.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.98,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/zombie_groan_sfx_adf5f255-be56-4ae0-9f2b-6a3d60407b98.ogg",
+    "animation": null
+  },
+  "burlap_sack_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/burlap_sack_icon_94b79799-e92c-47a8-9e0f-f898e853b6e3.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon-style UI icon of a lumpy brown burlap sack tied at the top with a thick rope. The sack should be bulging as if something is wriggling inside, with a small yellow stain on the fabric. Use bold black outlines and a bright, comedic art style that matches the aesthetic of existing game icons. Centered, full-view, transparent background, high resolution, professional game asset quality.",
+    "description": "Cartoon UI icon of a bulging, lumpy burlap sack for the weapon wheel and HUD.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      742,
+      871
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "power_drill_icon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/power_drill_icon_5f19b415-a9cf-4d7a-9ef2-b04ec3d2c644.webp",
+    "type": "image",
+    "prompt": "Generate a cartoon UI icon of a yellow and black cordless power drill with a long spiral steel drill bit, side view pointing right. Clean bold outlines, vibrant colors, polished game-ready asset, transparent background. High resolution, professional quality. Maintain the consistent cartoon art style seen in the chainsaw and hammer icons.",
+    "description": "A cartoon UI icon of a cordless power drill for the weapon selection wheel.",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1206,
+      752
+    ],
+    "compression_suggestion": "high",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "drill_sfx": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/drill_sfx_e48c548a-1ff9-4a18-bf55-f1e28fb618cc.mp3",
+    "type": "audio",
+    "prompt": "Continuous looping sound of a high-powered electric handheld drill. Features a high-pitched motor whine with a gritty gear-grinding texture. The sound is steady and mechanical, capturing the vibration and energy of a tool spinning at maximum RPM. Exaggerated cartoonish quality to match a slapstick sandbox aesthetic, clean and consistent without any start or stop clicks.",
+    "description": "Seamlessly looping sound of a powerful electric power drill spinning at full speed for a held weapon.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 5.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/drill_sfx_e48c548a-1ff9-4a18-bf55-f1e28fb618cc.ogg",
+    "animation": null
+  }
+}
