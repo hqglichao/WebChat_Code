@@ -1,0 +1,20 @@
+{
+  "player": {
+    "moveSpeed": 5,
+    "jumpPower": 8,
+    "gravity": 22,
+    "lookSensitivity": 1
+  },
+  "world": {
+    "fogDensity": 0.045,
+    "waterColor": "#0b2a4a"
+  },
+  "debug": {
+    "showNoise": false
+  },
+  "monster": {
+    "enabled": true,
+    "speed": 1,
+    "hearing": 1
+  }
+}

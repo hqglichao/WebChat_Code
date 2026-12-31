@@ -1,0 +1,20 @@
+{
+  "title": "Dress Up Showdown Kurumi Edition",
+  "character": {
+    "scale": 0.54,
+    "top": 86,
+    "offsetX": 0,
+    "startOutfit": [
+      "face_smile"
+    ]
+  },
+  "contest": {
+    "rounds": 3,
+    "judgeStrictness": 1,
+    "showHints": true
+  },
+  "audio": {
+    "music": true,
+    "sfx": true
+  }
+}

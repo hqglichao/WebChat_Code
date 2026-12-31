@@ -1,0 +1,41 @@
+{
+  "id": 10790264741,
+  "rootPlaceId": 109198498098714,
+  "name": "[🎄] Color Mix",
+  "description": "🎨 Welcome to Color Mix!\n\nYou get a target swatch, nine paints, and a palette knife. Pick your colors, swirl them together, and press Done to see how close you got.\n\n🌈 Chase a perfect 100% across 1000+ shades!\n⚡ See how many colors you can match in 60-Second Rush.\n⚔️ Go head-to-head in Duels and watch your rival mix live.\n📖 Track your best matches in your Swatch Book.\n\nThink one more drop will do it? Give it a stir and find out.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 773958691,
+    "name": "1000 CCU!",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 30570,
+  "visits": 9108195,
+  "maxPlayers": 10,
+  "created": "2026-12-19T01:17:47.749Z",
+  "updated": "2026-12-30T22:23:50.804Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Puzzle",
+  "genre_l2": "Match & Merge",
+  "untranslated_genre_l1": "puzzle",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 34966,
+  "canonicalUrlPath": "/games/109198498098714/Color-Mix",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

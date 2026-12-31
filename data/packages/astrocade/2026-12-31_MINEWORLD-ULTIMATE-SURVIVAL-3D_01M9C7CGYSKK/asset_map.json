@@ -1,0 +1,1867 @@
+{
+  "tex_grass_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/45c64db39c57489d8516d7c31303f602.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Grass block top texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down"
+  },
+  "tex_grass_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5047d54de8734c2b95b8190acf560c45.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Grass block side texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "tex_dirt": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/79612453fc07481d8962acf4743191b5.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Dirt block texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "tex_stone": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/13caf33e574540c2bf27c0c380741237.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Stone block texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "tex_bedrock": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/51759b6ed3a1495abe738817b74da721.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Bedrock block texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "tex_planks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5fbaf9a04cda44cc848252a8dce2849a.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Oak planks block texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view"
+  },
+  "icon_pickaxe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b8b3eae156bf4d5ba1cb6b1cac287f72.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Pickaxe icon for the Break button",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sky_sun": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c9714340ad764867935416d46c6b0aca.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Blocky sun in the sky",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_sand": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b4068767f5c64169914ef91f9dbb509b.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Sand block texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_gravel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2896463ebae54553bdf9ef129cbcaa68.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Gravel block texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_water": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/027f604873464333bfd043be81b95c5f.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Water texture (tileable, drawn translucent)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_log_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2d9e5bf5600443aa993d17077e837834.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Oak log bark (side) texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_log_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/322042d7ece944aa9817877b1c8a2e06.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Oak log cut end (top) texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_leaves": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/77573ab17c0941deaefb1ec00fe46a61.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Oak leaves texture (tileable)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_snow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/19aae080d9524bcfa05c57e8ebf0a5f0.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Snow block texture (mountain peaks)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_cactus_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d466c60748d5411c880e97564064ccb8.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cactus side texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_cactus_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7404e3791a044fe5b3c0acd76471d8b0.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cactus top texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_ore_coal": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5ed35184efc14ad1a2e9237c10789bf4.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Coal ore texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_ore_copper": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b908e798be5346d099b2670d210d68e1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Copper ore texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_ore_iron": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ac010f6138a8493d903f63ae4cd8baa4.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Iron ore texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_ore_gold": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/41db93121ed5492b96c4f9ff9921dfdb.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Gold ore texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_ore_diamond": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0263bcc2c6714868b3bf08830a5215f1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Diamond ore texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_camera": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9af66e110818430cbac3a4dbaf1323a2.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Camera button icon (1st/3rd person toggle)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_chest": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/58e2556617a94eddb9baefd15cb88d47.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Inventory button icon",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "player_face": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/61d44ad495b54916a79d7b4870b6e4b3.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Player character face (3rd person head front)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_bookshelf": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7ac4276b6dff4ddebcab73cb53acd9e5.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Bookshelf side texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_bricks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c059e921a1754cac8482022476408d9f.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Bricks texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_cobblestone": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/00df1467ac534fc1918278ad58d30476.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cobblestone texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_diamond_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e69dcc6f7d1e4ff491074c8942757c5c.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Diamond block texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_glass": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/59056562429b4b8da7077e9dd9b38c67.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glass texture (transparent center)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_gold_block": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1be62d429b1c414b83e0064e95157611.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Gold block texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_mossy_cobblestone": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/890b289eec5b4bc2b837269f15300a90.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Mossy cobblestone texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_quartz": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/54d21d8c3b67414eb705c547438ae53c.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Quartz block texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_sandstone_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/562912417c674e1ea14c0cab240a8044.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Sandstone side texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_sandstone_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/53d276df458f49489be4b85beb2341bd.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Sandstone top texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_stone_bricks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ebda9847c87546a3be04cccea468d28c.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Stone bricks texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_wool_blue": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7882ec58a7de4c18acd27a568011c940.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Blue wool texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_wool_lime": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0e603a6f38c04bb9938b428df3454dcd.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Lime wool texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_wool_red": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cd56e3a8cdc241a790344507204e9b46.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Red wool texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_wool_white": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2b659af7363342d8a7bf178c1db0b5bb.png",
+    "type": "image",
+    "prompt": null,
+    "description": "White wool texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_wool_yellow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2ff73babee4a4888a97fea47ec1d5e4a.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Yellow wool texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_cow": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b42c64e8f1c7454c805f5c4bc255d5f1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cow face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_sheep": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/652cdfb558cd456f950de9a14e81ced4.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Sheep face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_pig": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a3c1b1651a194b278bc6e19d995319e1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Pig face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_chicken": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/af83a9c0a5f14476b46415efe226dbd0.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Chicken face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_goat": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2bacd463bbf5455e963391dcb145dd93.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Goat face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_horse": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/24949567062e4ebdaeaf8ec49c494002.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Horse face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_villager": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ded65bba6e8343bf8af78b940c659edf.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Villager face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "face_golem": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6b37a18630a440aeba1ab0ff38098ed3.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Iron Golem face",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "mob_cow_hide": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cf0d0df3a0604164ba49dafd003fbd2d.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Cow body hide texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "mob_golem_body": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/61ae836012e9455bb984277513396cbe.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Iron Golem body texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_farmland": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/595f7438b2dc4c9baca057e4bff172a4.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Farmland top texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_wheat": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/55dbc03fcdce4da6a3825313dccc171e.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Wheat crop texture (transparent)",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sky_moon": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4aa20379afb047b1a31f395358301314.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Moon in the night sky",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "music_theme": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/bc851bfad19b456080969f056518f2e3.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Calm ambient piano background music",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 60.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/bc851bfad19b456080969f056518f2e3.ogg",
+    "animation": null
+  },
+  "sfx_dig": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/ac078fa2e8c443ebb11761e9cee7ae66.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Block break",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/ac078fa2e8c443ebb11761e9cee7ae66.ogg",
+    "animation": null
+  },
+  "sfx_place": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a9019eb927a6463e9d2b46bb4a1d2235.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Block place",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/a9019eb927a6463e9d2b46bb4a1d2235.ogg",
+    "animation": null
+  },
+  "sfx_pop": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/03a09e254a7f40baa37aeaa341da345e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Item pickup pop",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/03a09e254a7f40baa37aeaa341da345e.ogg",
+    "animation": null
+  },
+  "sfx_splash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/d177024c79bb4d34aa76a9df9341016f.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Water splash",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/d177024c79bb4d34aa76a9df9341016f.ogg",
+    "animation": null
+  },
+  "sfx_step": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f64bc2973a764e20851c16c044d969d2.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Footstep",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f64bc2973a764e20851c16c044d969d2.ogg",
+    "animation": null
+  },
+  "sfx_moo": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/bd2763f998a6440c8f3c83cba20f0ee3.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Cow moo",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/bd2763f998a6440c8f3c83cba20f0ee3.ogg",
+    "animation": null
+  },
+  "sfx_baa": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/cfbd168a14454521a3cb2b4bb6faae39.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sheep/goat baa",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/cfbd168a14454521a3cb2b4bb6faae39.ogg",
+    "animation": null
+  },
+  "sfx_oink": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8af3cb3ac9114383ba819d0490319c13.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Pig oink",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/8af3cb3ac9114383ba819d0490319c13.ogg",
+    "animation": null
+  },
+  "sfx_cluck": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6c0f6a4d0f76467f98ff66557ba31ebe.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Chicken cluck",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/6c0f6a4d0f76467f98ff66557ba31ebe.ogg",
+    "animation": null
+  },
+  "sfx_hmm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9b83532500e14b19a5aacb5ffd776db1.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Villager hmm",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/9b83532500e14b19a5aacb5ffd776db1.ogg",
+    "animation": null
+  },
+  "face_zombie": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2785a0352ce14dd49f4e4fccb6832b24.png",
+    "type": "image",
+    "prompt": null,
+    "description": "face zombie",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "fx_crack": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0193699e5c444ca69e2dbd28db5064ff.png",
+    "type": "image",
+    "prompt": null,
+    "description": "fx crack",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "icon_heart": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/41cfeea4bde441d8adf16cf944beeeb8.png",
+    "type": "image",
+    "prompt": null,
+    "description": "icon heart",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_coal": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6eecad64d9a14d3ebad3c18dfd7a581c.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: coal",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1bb4b27bb568466c941013f04e47a4da.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_axe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/fa4a5fa45d224422aa6b5bda98d708ab.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond axe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_boots": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5c7695e152dd4aa5a57c8c589c23fdf3.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond boots",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_chestplate": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4e611481febd4b519f63bb662ec8d900.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond chestplate",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_helmet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/34c77098af364ab8b0e687d7d56f9e21.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond helmet",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_leggings": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0a1f423ecb984a80a10a5bfa8bd12ad4.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond leggings",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_pickaxe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e1c4274f8e4447c8a1c1e1df2ce74493.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond pickaxe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_shovel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/214515e7d9784f118db6bf0dd51a11ce.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond shovel",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_diamond_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/496d5ea85e4f43e8bc3208424351d9ac.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: diamond sword",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_gold_ingot": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a5a275c02bf54d5f9f7efa152ba55251.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: gold ingot",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_axe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/5e6dbacf200a4397911d775634da8047.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron axe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_boots": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9092226b3d36473ca2a7f1076b225f3b.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron boots",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_chestplate": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f7e1c8ac39614cb6a20c02e79ec784b1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron chestplate",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_helmet": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/73e57391482c407a8fcd3b87fe9695c2.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron helmet",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_ingot": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/49e24c2b189c4e2da9cad95e9da30997.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron ingot",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_leggings": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3f40246600674aaaa49764d2eb2f0d34.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron leggings",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_pickaxe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ac23c0fccbf4444795846d5f7f1ed88e.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron pickaxe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_shovel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0286cb465de44b37ba773441ec563553.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron shovel",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_iron_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f58a608746ff4670a3cc0531e37ea35d.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: iron sword",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_stick": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3974d492774446fdb2a4c3efc668d5c0.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: stick",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_stone_axe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/380ef07ed8ce478491b7293be489f02b.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: stone axe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_stone_pickaxe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/03ea2e1e74e14e929fe48c4582d8312b.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: stone pickaxe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_stone_shovel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9b2b2b267e954d16a43ebf985ec1475d.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: stone shovel",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_stone_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/6b99b69ec036499ca03112b5df0629e6.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: stone sword",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_wooden_axe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c801746f6c0d410fa6a5c99c6aa943ab.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: wooden axe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_wooden_pickaxe": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/350614228882406cae90db77cb9dd68c.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: wooden pickaxe",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_wooden_shovel": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/54ce45e15d5b4584b354dc11cb96e7b1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: wooden shovel",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "item_wooden_sword": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/26219592189242e18933f15ac57153e1.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Item icon: wooden sword",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crafting_table_side": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d96f058099ef4691a8119fea99920a19.png",
+    "type": "image",
+    "prompt": null,
+    "description": "crafting table side",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crafting_table_top": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cffed2619e7144f4b9b3810548ee0f13.png",
+    "type": "image",
+    "prompt": null,
+    "description": "crafting table top",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_torch": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/712364fc964442959dba0d07af45e3bd.png",
+    "type": "image",
+    "prompt": null,
+    "description": "torch",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "sfx_hurt": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f90d2c892536470995a3fb3204bf1ed4.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Player hurt",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f90d2c892536470995a3fb3204bf1ed4.ogg",
+    "animation": null
+  },
+  "sfx_zombie": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f584464ac7c74062ab51f7a165464b9e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Zombie groan",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/f584464ac7c74062ab51f7a165464b9e.ogg",
+    "animation": null
+  },
+  "sfx_hit": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/006350ad5631440ab492c86ed1fcbd3c.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Sword hit",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/006350ad5631440ab492c86ed1fcbd3c.ogg",
+    "animation": null
+  },
+  "sfx_craft": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/7bcf9a2df5cb4216bfdf3f2084c97b72.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Item crafted",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2.0,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/7bcf9a2df5cb4216bfdf3f2084c97b72.ogg",
+    "animation": null
+  },
+  "tex_marble_white": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d5303fec68b843c6ab49a6e1978dccb8.png",
+    "type": "image",
+    "prompt": null,
+    "description": "White marble texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_marble_rose": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/46ce6031e6614ddda510c5bb99328670.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Rose marble texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_marble_jade": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/459051ac1b974b0d90fbb3d9931cb521.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Jade marble texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_marble_black": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/da1f6444439e4a6ab860aa5d1cf6c4bb.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Black marble texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_amethyst": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d819a508b5a449e99e9253ca20df64d7.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glowing amethyst crystal texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_ruby": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/077d9f8c06aa477297986b27ed8b1483.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glowing ruby crystal texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_sapphire": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b8e560cf9ec44e7fa64654223b55af58.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glowing sapphire crystal texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_emerald": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c432c073dae947daa2ffcc22da59384d.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glowing emerald crystal texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_topaz": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/eaf82c6df06a4e19a460ccc3ddbffe4e.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glowing topaz crystal texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_aqua": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/78b490ea51f14846b3ed28e8e4a0d27e.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Glowing aqua crystal texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_metal_iron": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1f0bfcc4378c440f95e19b8a4602812a.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Iron metal block texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_metal_copper": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/baf20c01443540dbb6c85b112819cfbe.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Copper metal block texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_metal_silver": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e3d168c5417442d8a9e02948b9718886.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Silver metal block texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_crystal_glass": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/53f791c0da1346cc9aa3736884ba18dd.png",
+    "type": "image",
+    "prompt": null,
+    "description": "Crystal-clear glass (transparent) texture",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tex_tinted_glass": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bd5e96cd5ca540d18af876cff95f600d.png",
+    "type": "image",
+    "prompt": null,
+    "description": "White see-through crystal glass texture, tinted into 48 colours in game",
+    "subtype": null,
+    "aspect_ratio": [
+      1,
+      1
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  }
+}

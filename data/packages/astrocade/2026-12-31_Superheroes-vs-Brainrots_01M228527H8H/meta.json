@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M228527H8H9499Z8DEFXTWG3",
+  "title": "Superheroes vs. Brainrots",
+  "url": "https://www.astrocade.com/games/superheroes-vs-brainrots/01M228527H8H9499Z8DEFXTWG3",
+  "rank": 2,
+  "creator": "VibeCreAI",
+  "category": "top_picks",
+  "description": "Train your superhero, hatch pets, and battle Brainrot crowds through 20 connected stages per world. Master unique bosses, unlock stronger heroes, and rebirth to grow faster.",
+  "metrics": {
+    "plays": 905024
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1792539926205_01M5DV97NXDZ7B00R5MHH12VF0.gif",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-31_Superheroes-vs-Brainrots_01M228527H8H/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 3248138
+  },
+  "errors": []
+}

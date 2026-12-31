@@ -1,0 +1,41 @@
+{
+  "id": 10785898290,
+  "rootPlaceId": 118491569200856,
+  "name": "One Armed Drivers [ALPHA]",
+  "description": "It's time for a joy ride, be careful! The road looks very dangerous today...\n\n🚗 Avoid the traffic and other obstacles\n⛽Keep an eye on your fuel and upcoming stations\n⭐Upgrade your car and climb the leaderboard\n🫶 This game is best experienced with friends!\n\nGame inspired by Enviro-Bear 2000",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 33879112,
+    "name": "QualifiedGames",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 17673,
+  "visits": 10186267,
+  "maxPlayers": 25,
+  "created": "2026-12-12T16:35:59.997Z",
+  "updated": "2026-12-30T16:14:51.273Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Simulation",
+  "genre_l2": "Vehicle Sim",
+  "untranslated_genre_l1": "simulation",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 153253,
+  "canonicalUrlPath": "/games/118491569200856/One-Armed-Drivers",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

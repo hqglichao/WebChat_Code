@@ -1,0 +1,41 @@
+{
+  "id": 10786884968,
+  "rootPlaceId": 98440368952605,
+  "name": "Phonk Chess[New Pieces!]",
+  "description": "HE SACRIFICES… THE ROOK! ♟️🔥\n\nEvery brilliant move deserves an edit.\n\nDrop a devastating fork, sacrifice your rook, or deliver a brutal checkmate as the beat drops and the board transforms into a cinematic phonk edit.\n\n⚡ Quick Play – Jump straight into the action.\n⚔️ Challenge Friends – Settle the rivalry on the board.\n🎵 Phonk Edits – Turn your smartest plays into viral-worthy moments.\n👑 Checkmate in Style – Make your opponent regret every move.\n\nThink ahead. Drop the beat. Become the edit.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 1783367185,
+    "name": "tonman111",
+    "type": "User",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 63092,
+  "visits": 15081308,
+  "maxPlayers": 50,
+  "created": "2026-12-13T16:31:59.923Z",
+  "updated": "2026-12-30T16:53:15.456Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Strategy",
+  "genre_l2": "Board & Card Games",
+  "untranslated_genre_l1": "strategy",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 43872,
+  "canonicalUrlPath": "/games/98440368952605/Phonk-Chess",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

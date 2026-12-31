@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9C7CGYSKKTZXT2758EB3F3D",
+  "title": "MINEWORLD – ULTIMATE SURVIVAL 3D",
+  "url": "https://www.astrocade.com/games/mineworld-ultimate-survival-3d/01M9C7CGYSKKTZXT2758EB3F3D",
+  "rank": 8,
+  "creator": "arvidube",
+  "category": "trending",
+  "description": "Explore an endless 3D block world, dig into the ground and build anything you imagine  all with smooth touch controls.",
+  "metrics": {
+    "plays": 247675
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/32cb7302cf454c2e92c08a457b738bd8.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-31_MINEWORLD-ULTIMATE-SURVIVAL-3D_01M9C7CGYSKK/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 994055
+  },
+  "errors": []
+}

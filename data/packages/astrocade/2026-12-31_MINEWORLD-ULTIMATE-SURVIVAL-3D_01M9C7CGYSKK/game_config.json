@@ -1,0 +1,20 @@
+{
+  "world": {
+    "seed": 1337,
+    "renderDistance": 4,
+    "dayLengthMinutes": 10,
+    "musicVolume": 0.35,
+    "caveBrightness": 0.75
+  },
+  "player": {
+    "walkSpeed": 4.3,
+    "sprintSpeed": 6.2,
+    "jumpHeight": 1.25,
+    "lookSensitivity": 1,
+    "autoJump": true
+  },
+  "building": {
+    "reach": 6,
+    "actionInterval": 0.25
+  }
+}

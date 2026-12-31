@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10790264741",
+  "title": "[🎄] Color Mix",
+  "url": "https://www.roblox.com/games/109198498098714",
+  "rank": 7,
+  "creator": "1000 CCU!",
+  "category": "All",
+  "description": "🎨 Welcome to Color Mix!\n\nYou get a target swatch, nine paints, and a palette knife. Pick your colors, swirl them together, and press Done to see how close you got.\n\n🌈 Chase a perfect 100% across 1000+ shades!\n⚡ See how many colors you can match in 60-Second Rush.\n⚔️ Go head-to-head in Duels and watch your rival mix live.\n📖 Track your best matches in your Swatch Book.\n\nThink one more drop will do it? Give it a stir and find out.",
+  "metrics": {
+    "playing": 30577,
+    "visits": 9108195,
+    "favorites": 34966,
+    "up_votes": 5970,
+    "down_votes": 696,
+    "like_ratio_pct": 89.6
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

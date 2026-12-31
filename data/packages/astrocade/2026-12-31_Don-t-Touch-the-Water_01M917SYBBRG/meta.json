@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M917SYBBRGR0FAHHNH2NJ5RQ",
+  "title": "Don't Touch the Water",
+  "url": "https://www.astrocade.com/games/don-t-touch-the-water/01M917SYBBRGR0FAHHNH2NJ5RQ",
+  "rank": 5,
+  "creator": "adamhussain07",
+  "category": "trending",
+  "description": "Leap across scattered platforms in a flooded indoor park. Bait the fast, glowing-eyed monster with stones—and don't make a splash.",
+  "metrics": {
+    "plays": 414738
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/4c1e027f0faa4659a891eed934b73461.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-31_Don-t-Touch-the-Water_01M917SYBBRG/bundle",
+    "downloaded_assets": 13,
+    "failed_assets": 0,
+    "total_bytes": 1547683
+  },
+  "errors": []
+}

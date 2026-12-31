@@ -1,0 +1,22 @@
+{
+  "sounds": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798579878863_01MB1VDYYF2VHY6RX0S1333HJX.mp3"
+  },
+  "city": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798579881032_01MB1VE128EJEZXA4VTSXMZ14Q.mp3"
+  },
+  "dodge": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798579882733_01MB1VE2QD45PV625DJBFXCTZ7.mp3"
+  },
+  "chase": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798579884981_01MB1VE4XN2AZS2RVTY8XTAV8C.mp3"
+  },
+  "boss": {
+    "type": "audio",
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108849442488753410605/1798579887984_01MB1VE7VGNKDKXWWKSV5FEMBC.mp3"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9ZYMPCXCXHQ0BKBQ0HQXRXJ",
+  "title": "Dragon Warriors Ascension",
+  "url": "https://www.astrocade.com/games/dragon-warriors-ascension/01M9ZYMPCXCXHQ0BKBQ0HQXRXJ",
+  "rank": 10,
+  "creator": "ShadowZ",
+  "category": "top_picks",
+  "description": "Become a Dragon Warrior Z. Fight an android in a ruined city and defend a village’s sacred ball. Fly, transform, and chain combos across 26 story missions, Boss Rush, and Versus.",
+  "metrics": {
+    "plays": 60758
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/18a18390-0041-70b3-a1c9-abad4b6ec064/1797760242755_01MA9DRN23B6XK3M1MX04AZDXN.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2026-12-31_Dragon-Warriors-Ascension_01M9ZYMPCXCX/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 9160940
+  },
+  "errors": []
+}

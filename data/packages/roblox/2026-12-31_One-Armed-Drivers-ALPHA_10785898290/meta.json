@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10785898290",
+  "title": "One Armed Drivers [ALPHA]",
+  "url": "https://www.roblox.com/games/118491569200856",
+  "rank": 8,
+  "creator": "QualifiedGames",
+  "category": "All",
+  "description": "It's time for a joy ride, be careful! The road looks very dangerous today...\n\n🚗 Avoid the traffic and other obstacles\n⛽Keep an eye on your fuel and upcoming stations\n⭐Upgrade your car and climb the leaderboard\n🫶 This game is best experienced with friends!\n\nGame inspired by Enviro-Bear 2000",
+  "metrics": {
+    "playing": 17677,
+    "visits": 10186267,
+    "favorites": 153253,
+    "up_votes": 28489,
+    "down_votes": 1327,
+    "like_ratio_pct": 95.5
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

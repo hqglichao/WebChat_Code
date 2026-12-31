@@ -1,0 +1,7 @@
+{
+  "walkSpeed": 17,
+  "spinSpeed": 1.6,
+  "ringRadius": 4.4,
+  "respawnTime": 5,
+  "cameraDistance": 22
+}
