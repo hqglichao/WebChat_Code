@@ -1,0 +1,22 @@
+{
+  "cover": {
+    "type": "image",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MAW9V823XN4E0D72GZ8YT06Q_de477859-650d-4fd6-8078-91b4dac612f8_46b90749-d07e-4573-ab86-1267130d87b9.webp",
+    "aspect_ratio": [
+      848,
+      1264
+    ],
+    "subtype": "background",
+    "description": "Portrait cover: loading screen and portrait half of the orientation picker"
+  },
+  "coverwide": {
+    "type": "image",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MAW9V7ETYFHG6P1GJYRAER1Q_993eb0a7-b631-4043-b699-5343644a6f02_ec574520-4bf3-4ba2-a34e-c17ac11a6ebd.webp",
+    "aspect_ratio": [
+      1376,
+      768
+    ],
+    "subtype": "background",
+    "description": "Wide cover: landscape loading screen and landscape half of the orientation picker"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 10791474046,
+  "rootPlaceId": 117954458043621,
+  "name": "Don't Get Kicked!",
+  "description": "🎓 Cause chaos in class... but DON'T GET KICKED!\n\n✈️ Throw paper planes, order a pizza or let a chicken loose\n👀 Stop when the teacher turns around\n🔥 Earn chaos and turn it into money\n😈 Unlock 30+ pranks\n🏆 Climb the MOST WANTED leaderboard\n\nSit closer to the teacher for more chaos... if you dare!\n\n🎁 Use code WELCOME for free money!",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 574542910,
+    "name": "2CCU ClassMates",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 23099,
+  "visits": 9395488,
+  "maxPlayers": 16,
+  "created": "2026-12-20T16:01:55.724Z",
+  "updated": "2027-01-01T00:37:32.188Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Party & Casual",
+  "genre_l2": "",
+  "untranslated_genre_l1": "party_and_casual",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 400565,
+  "canonicalUrlPath": "/games/117954458043621/Dont-Get-Kicked",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

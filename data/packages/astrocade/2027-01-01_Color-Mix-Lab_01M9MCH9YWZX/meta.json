@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9MCH9YWZX51N5N4GMG4N1RF",
+  "title": "Color Mix Lab",
+  "url": "https://www.astrocade.com/games/color-mix-lab/01M9MCH9YWZX51N5N4GMG4N1RF",
+  "rank": 2,
+  "creator": "CreatorAli",
+  "category": "trending",
+  "description": "Fill cute glass shapes with water and mix colors using a big syringe.",
+  "metrics": {
+    "plays": 692677
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f73ef6ca7b2c41e8a9f8ef1d9dd05b91.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-01_Color-Mix-Lab_01M9MCH9YWZX/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 164720
+  },
+  "errors": []
+}

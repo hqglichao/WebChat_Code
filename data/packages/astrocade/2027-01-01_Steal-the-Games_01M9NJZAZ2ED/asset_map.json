@@ -1,0 +1,159 @@
+{
+  "hud_icon_ranks": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9MZ559W7TBHYYGTWD6H2FRZ_339b31bb-e293-473a-9f19-f286ab300968_1c4100aa-e327-4c3f-907c-3a3e60379fae.webp",
+    "type": "image",
+    "prompt": "Glossy 3D rendered cartoon game UI icon of a gleaming golden trophy cup with a star emblem on the front and a dark slate pedestal with a gold number 1 plaque, chunky rounded voxel-cartoon style, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "description": "Glossy 3D rendered cartoon game UI icon of a gleaming golden trophy cup with a star emblem on the front and a dark slate pedestal with a gold number 1 plaque, chunky rounded voxel-cartoon style, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1125,
+      1221
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_index": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9MZ56HD0CCKS2C905TC1014_f0e0881b-3a3e-4c15-b0e3-fe2b13e1dd2d_2624ceff-b017-4aad-8a8a-1c2129d5b123.webp",
+    "type": "image",
+    "prompt": "Glossy 3D rendered cartoon game UI icon of a chunky tilted orange hardcover encyclopedia book with cream pages, a red notched bookmark ribbon sticking out the top, and a glossy blue magnifying glass resting on the cover, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "description": "Glossy 3D rendered cartoon game UI icon of a chunky tilted orange hardcover encyclopedia book with cream pages, a red notched bookmark ribbon sticking out the top, and a glossy blue magnifying glass resting on the cover, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1074,
+      1193
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_skins": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b0e83d749316457281ef622bdc4edc74.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-provided SKINS side-menu button art (icon + label banner), transparent background",
+    "subtype": "ui",
+    "aspect_ratio": [
+      196,
+      183
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_pets": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/41d606b0b35345aabd0a4a441a4a326c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-provided PETS side-menu button art (icon + label banner), transparent background",
+    "subtype": "ui",
+    "aspect_ratio": [
+      194,
+      182
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_library": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b97623e8bb1742019ca25dc1f761c6b9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-provided LIBRARY side-menu button art (icon + label banner), transparent background",
+    "subtype": "ui",
+    "aspect_ratio": [
+      196,
+      193
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_daily": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ac274faae1084402b99d7697643a9b3e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-provided DAILY side-menu button art (icon + label banner), transparent background",
+    "subtype": "ui",
+    "aspect_ratio": [
+      197,
+      196
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_playtime": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3bf4da04239344479bc4367f70a2e0b6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Creator-provided PLAYTIME side-menu button art (icon + label banner), transparent background",
+    "subtype": "ui",
+    "aspect_ratio": [
+      199,
+      195
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_cash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9MZKFR5W2011EG6AHMV86AV_dfe5b538-3adc-46f5-bf1e-000fcb9e689d_32712221-726f-424c-bc4c-1946782cf7cc.webp",
+    "type": "image",
+    "prompt": "Glossy 3D rendered cartoon game UI icon of a chunky stack of vibrant green dollar bills tied with a shiny golden yellow band and a gleaming gold coin emblem in front, stylized 3D mobile game icon aesthetic, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "description": "Glossy 3D rendered cartoon game UI icon of a chunky stack of vibrant green dollar bills tied with a shiny golden yellow band and a gleaming gold coin emblem in front, stylized 3D mobile game icon aesthetic, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1208,
+      1046
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "hud_icon_speed": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01M9MZKFSYXBS6ZEJQPV2200DS_59054a1c-ec19-4827-9b20-866f31c829d4_f59c4697-4d53-4bfd-9107-ba83d12b55be.webp",
+    "type": "image",
+    "prompt": "Glossy 3D rendered cartoon game UI icon of a chunky gleaming golden yellow lightning bolt angled dynamically with bright sky-blue speed streaks behind it, stylized 3D mobile game icon aesthetic, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "description": "Glossy 3D rendered cartoon game UI icon of a chunky gleaming golden yellow lightning bolt angled dynamically with bright sky-blue speed streaks behind it, stylized 3D mobile game icon aesthetic, vibrant sunlit studio lighting, crisp dark outline, centered, isolated on transparent background, no text, no neon",
+    "subtype": "ui",
+    "aspect_ratio": [
+      1121,
+      1175
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bgm_arcade_park": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/72281e7aae83426c9e653cdcd8721d2f.mp3",
+    "type": "audio",
+    "prompt": "Upbeat cheerful arcade gaming-park background music loop, bouncy chiptune-meets-modern pop, bright synth lead, punchy drums, playful bass, 128 BPM, seamless loop",
+    "description": "Upbeat cheerful arcade gaming-park background music loop",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 30,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/72281e7aae83426c9e653cdcd8721d2f.ogg",
+    "animation": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "bgm_horror_siren_head": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/21b08318c0fa4e2598ccd10775896927.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Looping Siren Head fog-city theme (distant wailing air-raid siren, low foggy drone, sparse eerie piano, wind)",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/21b08318c0fa4e2598ccd10775896927.ogg",
+    "animation": null
+  }
+}

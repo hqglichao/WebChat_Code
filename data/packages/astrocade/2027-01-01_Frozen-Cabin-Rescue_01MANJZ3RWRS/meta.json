@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MANJZ3RWRS4J5HYG6VCM4TA2",
+  "title": "Frozen Cabin Rescue",
+  "url": "https://www.astrocade.com/games/frozen-cabin-rescue/01MANJZ3RWRS4J5HYG6VCM4TA2",
+  "rank": 9,
+  "creator": "eightfeet",
+  "category": "top_picks",
+  "description": "Pick the right tool, escape the wolves, pull the pins for gold and fix up the frozen cabin!",
+  "metrics": {
+    "plays": 98835
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_30544eac-5383-4d58-a957-b6c9119aee6a.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-01_Frozen-Cabin-Rescue_01MANJZ3RWRS/bundle",
+    "downloaded_assets": 26,
+    "failed_assets": 0,
+    "total_bytes": 4090301
+  },
+  "errors": []
+}

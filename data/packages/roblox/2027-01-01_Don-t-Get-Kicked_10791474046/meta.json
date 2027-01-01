@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10791474046",
+  "title": "Don't Get Kicked!",
+  "url": "https://www.roblox.com/games/117954458043621",
+  "rank": 9,
+  "creator": "2CCU ClassMates",
+  "category": "All",
+  "description": "🎓 Cause chaos in class... but DON'T GET KICKED!\n\n✈️ Throw paper planes, order a pizza or let a chicken loose\n👀 Stop when the teacher turns around\n🔥 Earn chaos and turn it into money\n😈 Unlock 30+ pranks\n🏆 Climb the MOST WANTED leaderboard\n\nSit closer to the teacher for more chaos... if you dare!\n\n🎁 Use code WELCOME for free money!",
+  "metrics": {
+    "playing": 23162,
+    "visits": 9395488,
+    "favorites": 400565,
+    "up_votes": 27965,
+    "down_votes": 1461,
+    "like_ratio_pct": 95.0
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

@@ -1,0 +1,33 @@
+{
+  "monster": {
+    "moveSpeed": 10.5,
+    "grabRadius": 3,
+    "turnSensitivity": 0.007
+  },
+  "maze": {
+    "cols": 17,
+    "rows": 17,
+    "cellSize": 6.5,
+    "wallHeight": 7.5,
+    "wallColor": "#d9c86c",
+    "floorColor": "#5c4a32",
+    "ceilingColor": "#e6e2cc"
+  },
+  "bots": {
+    "count": 9,
+    "speed": 5,
+    "frozen": false,
+    "hunterCount": 2
+  },
+  "hunt": {
+    "durationSeconds": 120,
+    "spectateOnDeath": true
+  },
+  "controls": {
+    "joystickMode": true
+  },
+  "shop": {
+    "sawPrice": 200,
+    "hammerPrice": 150
+  }
+}

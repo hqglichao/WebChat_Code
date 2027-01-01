@@ -1,0 +1,106 @@
+{
+  "atlas": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_105747559945584285610/1798168349841_01MANJZ34H5P2AR6N6J648PDHB.webp",
+    "type": "image"
+  },
+  "intro": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHTEKT6FTGRBNQBWWM96B5_38f182fc-7685-4e0e-9233-14be86fbb7bd_c13943ea-1f77-4657-8137-fd0de95310ae.webp",
+    "type": "image"
+  },
+  "s1_before": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHNCKPG0HGX59CJK9HFBQW_fdba9267-7406-4ff8-b59a-4024b26387c5_d2eb7df9-4e1c-4ff6-84be-26e49252d5b4.webp",
+    "type": "image"
+  },
+  "s1_after": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHQJ7QEA9JYW5P2RS6YF2D_a9fe5497-87bd-472a-bcc0-2ea5431a3235_4ca7801e-022b-485f-929e-00be5bb9142b.webp",
+    "type": "image"
+  },
+  "s2_closed": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHREXPPDJZNKXKVRWG8XHQ_3ce24ade-01f7-4bad-a583-943aa482fb95_1cb00985-f854-43e7-8348-3026d8048ef7.webp",
+    "type": "image"
+  },
+  "s2_open": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHZGEECFC95RACD3D2TGME_b943cfad-12ef-42b3-915e-a5ea9716e367_f886dda7-2200-4728-8de8-6a6257b7c0c2.webp",
+    "type": "image"
+  },
+  "s3": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHTDYV8B5NMA5VHEPJGNXE_0d2813dd-4480-4f42-95b0-15d0e13f4416_6e764526-8a2a-4923-9133-db3f8925ffb3.webp",
+    "type": "image"
+  },
+  "s4": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHZH1DQMWGWKVEHRYT75CM_e79fad00-8c93-4336-b00e-27423988cf98_e900aa56-a840-40d5-9613-f4655a129a63.webp",
+    "type": "image"
+  },
+  "s5": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHZHPCXS6QK9G9DM82S8SC_0590a141-685b-4d82-b29c-cf2e7fcf605e_92cd4f6d-794b-4ead-a8a0-2ca311ea5bf0.webp",
+    "type": "image"
+  },
+  "s6": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHZJR4EYHSRJ368HMFRT8E_13bbf336-6cf4-42d6-a54e-b63642175511_576ee827-39ae-43df-8c08-5de39f6f26f6.webp",
+    "type": "image"
+  },
+  "s7": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ3YJ4FEPR62RR1AZAKE9T_f8049320-2ce0-4808-bf24-ac99f7dc0507_2f98acef-abcb-4ac8-a905-7561602cf0df.webp",
+    "type": "image"
+  },
+  "s8": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ3ZDRGGW63YC6TMVQ46S9_5fadb562-5315-4e96-8a44-3b821251d269_b72b2044-4533-47e7-aaf6-78b26143c675.webp",
+    "type": "image"
+  },
+  "s9": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ402ABKH7E5SJPMBVX42Y_b6f8026a-7dea-4fe8-bd72-fc2850eec27a_f5e5a7be-3933-45e5-b8ca-e1c42cf20bc6.webp",
+    "type": "image"
+  },
+  "cabin1_a": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHSXYBYQPSSJ60X7C1WWW6_5c76061d-f5f9-4a31-864b-0fcce1a7715c_63f6e755-5f79-4816-8a1d-88b381c5066a.webp",
+    "type": "image"
+  },
+  "cabin1_b": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANHZFTCCSW16XWAYHNN1H3H_16dd02f4-b2d1-4db9-abc2-3d3c44bcbf00_512dba9b-93bb-4b36-8bdf-ba9eab57ec59.webp",
+    "type": "image"
+  },
+  "cabin2_a": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ3VYJ9FQBJTPTCMZ2T06C_75554120-640f-4cca-87bb-e96d6a270cbc_7a92a85a-d0f8-48ff-912c-5c38d1c76084.webp",
+    "type": "image"
+  },
+  "cabin2_b": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ5TPRPSRM5V68S3ASH2YE_d6d1ca24-fb46-4834-bb55-dd2fb7d3bd24_ea6212a2-db54-4082-93fe-e01953ce6c54.webp",
+    "type": "image"
+  },
+  "cabin3_a": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ3XD8E5TK7CAE1922ZE7T_a2483dd9-2f0b-4d8b-9941-87945b55caff_ad88a9b1-3744-43c0-8460-645d88e68efd.webp",
+    "type": "image"
+  },
+  "cabin3_b": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/direct_asset_generation_01MANJ5VADE7B2A8MF77RBM7AP_dcd8307c-3fb0-41fa-83fa-f359e4716b0f_7c15f839-9f52-45bc-982d-4d5b65a99508.webp",
+    "type": "image"
+  },
+  "bgm_adv": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MANJ5WGP4S1P6RK1FEWPKYBQ_b23b9826-207f-44c3-93a1-5fba2bf4bf38_cfb0de1b-ae13-4e2c-af67-904faca73d68.mp3",
+    "type": "audio"
+  },
+  "bgm_home": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MANJ5X4JGRJ4KJ6XRPSRCFJJ_5ec1b25b-a782-4112-a266-b4a9e8c4009e_b948d161-bd45-4da3-9c57-d459d60c3580.mp3",
+    "type": "audio"
+  },
+  "sfx_wolf": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANJ5XPV3K3DHHQE4M4PHN7V_8039118f-8b2f-4d95-a268-219fc574800a_5d863244-78e2-4338-9008-152635bd1922.mp3",
+    "type": "audio"
+  },
+  "sfx_magic": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANJ5YA7KHFC8SMN74D653QT_04295852-6963-4238-8aae-a96be8494ad3_6e41e7e3-9133-4023-b683-1882c2fa325c.mp3",
+    "type": "audio"
+  },
+  "sfx_ice": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANJ8VQ8SXJ0HYKM5ZS2FH5F_50e8377e-f1c1-48f2-bab7-7699e571b210_aaabd6d8-21be-41c4-928c-f5c9b5495b28.mp3",
+    "type": "audio"
+  },
+  "sfx_scream": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANJ8WAA80BCHARAQHRSJKJP_955c582d-ae77-4c20-b9c1-c0f4d83eed5b_b534bb41-6ec4-4bb8-8024-fd6f38a7ff7e.mp3",
+    "type": "audio"
+  },
+  "sfx_bear": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANJ8WX9WY8Z0WF0M1QCZX46_3eaa03af-015b-437a-a682-7a858fda7fed_696e78cb-7201-4cf0-9c2a-be429b017cff.mp3",
+    "type": "audio"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAM98JSKN76N1JNNDN1G4NM4",
+  "title": "Gorilla Tag",
+  "url": "https://www.astrocade.com/games/gorilla-tag/01MAM98JSKN76N1JNNDN1G4NM4",
+  "rank": 6,
+  "creator": "Nuggets",
+  "category": "trending",
+  "description": "Spin the WHO IS IT wheel, race the roofless parkour obby, survive lava tag, or squad up 1v1–3v3 with fists, swords and blasters in the wild! 🦍🌋",
+  "metrics": {
+    "plays": 221557
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3a83d24d54c149009db2d04ef86d9eef.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-01_Gorilla-Tag_01MAM98JSKN7/bundle",
+    "downloaded_assets": 31,
+    "failed_assets": 0,
+    "total_bytes": 28950593
+  },
+  "errors": []
+}

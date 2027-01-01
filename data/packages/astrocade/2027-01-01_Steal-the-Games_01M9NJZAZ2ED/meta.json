@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M9NJZAZ2EDAZ30MS94EN90MP",
+  "title": "Steal the Games",
+  "url": "https://www.astrocade.com/games/steal-the-games/01M9NJZAZ2EDAZ30MS94EN90MP",
+  "rank": 10,
+  "creator": "Abdul_Buildz",
+  "category": "top_picks",
+  "description": "Train your PC speed, raid 15 wild gaming zones, steal rare game boxes past guardians, unbox 45 original CDs, unlock pets & skins, sell on the Black Market, and top the Streamers board!",
+  "metrics": {
+    "plays": 57748
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fe597c1d88741c684443b6802f5a167.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-01_Steal-the-Games_01M9NJZAZ2ED/bundle",
+    "downloaded_assets": 10,
+    "failed_assets": 0,
+    "total_bytes": 1424667
+  },
+  "errors": []
+}

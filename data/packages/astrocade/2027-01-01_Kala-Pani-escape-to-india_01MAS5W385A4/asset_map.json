@@ -1,0 +1,28 @@
+{
+  "reef": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MAS5X8QE4WFGT7DP24YR44E4_04fa22ec-926a-42b8-bdef-2d70d5d7d585_8266d49f-d5a3-4a2f-92a0-63206f81c3dd.mp3",
+    "type": "audio",
+    "prompt": "Seamless instrumental island jailbreak adventure soundtrack. Stealthy cinematic low string ostinato, dry snare taps and muted hand drums, an original short suspenseful bamboo flute motif over deep pulsing bass at 104 bpm, intermittent light metallic plucks. Controlled intensity leaving space for effects, no vocals, no siren.",
+    "description": "Seamless instrumental island jailbreak adventure soundtrack. Stealthy cinematic low string ostinato, dry snare taps and muted hand drums, an original short suspenseful bamboo flute motif over deep pulsing bass at 104 bpm, intermittent light metallic plucks. Controlled intensity leaving space for effects, no vocals, no siren.",
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 18.459854166666666,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MAS5X8QE4WFGT7DP24YR44E4_04fa22ec-926a-42b8-bdef-2d70d5d7d585_8266d49f-d5a3-4a2f-92a0-63206f81c3dd.ogg",
+    "animation": null
+  },
+  "ironShot": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MATPFTCFZWDX3XB3P3NR96Z5_6c76d836-eb81-4064-95bc-a0a0768bb300_62940dbf-405f-45eb-8856-02310de23329.mp3",
+    "type": "audio",
+    "prompt": "One isolated cinematic handgun shot for a realistic mobile action game, close perspective. A single instant sharp dry explosive crack at the very start with a solid mid-bass kick, followed by a subtle mechanical slide clack and a quick airy outdoor slap from distant stone walls. Punchy controlled sound on small speakers, clean transient, natural short decay to near silence by 0.6 seconds. Exactly one shot, silence afterward. No lead-in, no second gunshot, no background, no voice or music.",
+    "description": "One isolated cinematic handgun shot for a realistic mobile action game, close perspective. A single instant sharp dry explosive crack at the very start with a solid mid-bass kick, followed by a subtle mechanical slide clack and a quick airy outdoor slap from distant stone walls. Punchy controlled sound on small speakers, clean transient, natural short decay to near silence by 0.6 seconds. Exactly one shot, silence afterward. No lead-in, no second gunshot, no background, no voice or music.",
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 2,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MATPFTCFZWDX3XB3P3NR96Z5_6c76d836-eb81-4064-95bc-a0a0768bb300_62940dbf-405f-45eb-8856-02310de23329.ogg",
+    "animation": null
+  }
+}

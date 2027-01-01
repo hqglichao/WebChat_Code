@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MARNZNM8219KSAH0T097DJTM",
+  "title": "Bike Engine",
+  "url": "https://www.astrocade.com/games/bike-engine/01MARNZNM8219KSAH0T097DJTM",
+  "rank": 5,
+  "creator": "FrostReturn",
+  "category": "top_picks",
+  "description": "Wheelie, drift and dodge through traffic, then wreck your bike in over-the-top crashes. 27 bikes, 15 tools, police chases and three maps.",
+  "metrics": {
+    "plays": 233991
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_e9dc4f8d-3524-4391-ab28-d7e3fb93684c.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-01_Bike-Engine_01MARNZNM821/bundle",
+    "downloaded_assets": 2,
+    "failed_assets": 0,
+    "total_bytes": 1395413
+  },
+  "errors": []
+}

@@ -1,0 +1,12 @@
+{
+  "physics": {
+    "gravity": 14
+  },
+  "ride": {
+    "speed": 1,
+    "traffic": 24
+  },
+  "economy": {
+    "money": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAXDQHD5BXAXFW294A252EHD",
+  "title": "Siren Head 🍥: Fog City Chase",
+  "url": "https://www.astrocade.com/games/siren-head-fog-city-chase/01MAXDQHD5BXAXFW294A252EHD",
+  "rank": 8,
+  "creator": "cartix",
+  "category": "trending",
+  "description": "📡 Siren Head walks through a foggy city with Fog Crow on his shoulder! Swing on grapple cables, blast SCREAMS, claw thugs and face Mega Siren Head! 🍥",
+  "metrics": {
+    "plays": 102540
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/16e1ff113ca549daa465f899c86c6996.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-01_Siren-Head-Fog-City-Chase_01MAXDQHD5BX/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 547329
+  },
+  "errors": []
+}
