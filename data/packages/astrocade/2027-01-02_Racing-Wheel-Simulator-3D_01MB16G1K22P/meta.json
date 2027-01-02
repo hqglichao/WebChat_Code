@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MB16G1K22PG834TDAZ88M280",
+  "title": "Racing Wheel Simulator 3D",
+  "url": "https://www.astrocade.com/games/racing-wheel-simulator-3d/01MB16G1K22PG834TDAZ88M280",
+  "rank": 10,
+  "creator": "Killerdrone",
+  "category": "trending",
+  "description": "Grab the wheel! A full 3D racing wheel, pedals, shifter and handbrake with 10 driving games: race, drift, dodge traffic, outrun the police, jump the clouds or just drive free.",
+  "metrics": {
+    "plays": 114878
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_29aad562-8214-44b9-8cd3-34eba1ec8558.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Racing-Wheel-Simulator-3D_01MB16G1K22P/bundle",
+    "downloaded_assets": 35,
+    "failed_assets": 0,
+    "total_bytes": 6048096
+  },
+  "errors": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": 10774770538,
+  "rootPlaceId": 89701210885295,
+  "name": "CAT HEIST [Horror] [BETA]",
+  "description": "A group of hungry cats decides to raid the dogs' warehouse.\nSteal the canned food, avoid the monster, and escape alive!\n\nCo-op for up to 5 players.\nHeadphones recommended.\nPSX graphics are available on high-end devices with high graphics quality settings.",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 35048455,
+    "name": "SSAMPPONG GAMES",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 28718,
+  "visits": 4928636,
+  "maxPlayers": 40,
+  "created": "2026-11-05T07:27:27.17Z",
+  "updated": "2027-01-01T19:32:14.965Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR6",
+  "genre": "All",
+  "genre_l1": "Survival",
+  "genre_l2": "Escape",
+  "untranslated_genre_l1": "survival",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 96283,
+  "canonicalUrlPath": "/games/89701210885295/CAT-HEIST",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

@@ -1,0 +1,9 @@
+{
+  "baseMoveSpeed": 10,
+  "maxMoveSpeed": 500,
+  "jumpPower": 26,
+  "gravity": 70,
+  "rebirthBase": 10000,
+  "coinsPerStage": 25,
+  "botCount": 8
+}

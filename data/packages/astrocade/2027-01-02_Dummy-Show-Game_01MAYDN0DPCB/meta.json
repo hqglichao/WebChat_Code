@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAYDN0DPCB2C3E8ZBAY3Q8KR",
+  "title": "Dummy Show Game",
+  "url": "https://www.astrocade.com/games/dummy-show-game/01MAYDN0DPCB2C3E8ZBAY3Q8KR",
+  "rank": 7,
+  "creator": "Khan000",
+  "category": "trending",
+  "description": "Chain the red Dummy up, strap him into the electric chair, or whack him with a lathi while his girlfriend Basanti stands up for him in a crazy 3D lab!",
+  "metrics": {
+    "plays": 130834
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9d441c7b809d489faa6b33d9403fe3eb.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Dummy-Show-Game_01MAYDN0DPCB/bundle",
+    "downloaded_assets": 37,
+    "failed_assets": 0,
+    "total_bytes": 712857
+  },
+  "errors": []
+}

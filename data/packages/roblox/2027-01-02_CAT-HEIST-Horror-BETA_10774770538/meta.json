@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10774770538",
+  "title": "CAT HEIST [Horror] [BETA]",
+  "url": "https://www.roblox.com/games/89701210885295",
+  "rank": 10,
+  "creator": "SSAMPPONG GAMES",
+  "category": "All",
+  "description": "A group of hungry cats decides to raid the dogs' warehouse.\nSteal the canned food, avoid the monster, and escape alive!\n\nCo-op for up to 5 players.\nHeadphones recommended.\nPSX graphics are available on high-end devices with high graphics quality settings.",
+  "metrics": {
+    "playing": 28754,
+    "visits": 4928636,
+    "favorites": 96283,
+    "up_votes": 20215,
+    "down_votes": 1002,
+    "like_ratio_pct": 95.3
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

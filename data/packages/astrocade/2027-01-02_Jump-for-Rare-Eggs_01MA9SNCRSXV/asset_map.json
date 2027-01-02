@@ -1,0 +1,491 @@
+{
+  "pack_b00": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774137155_01MA9V0NT3YKYY7D46YS98C35V.glb",
+    "type": "model_3d"
+  },
+  "pack_b01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774188556_01MA9V280C6Y2KK7K7T888ET9M.glb",
+    "type": "model_3d"
+  },
+  "pack_b02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774191074_01MA9V2AF2P001KZHKFVK6GMTP.glb",
+    "type": "model_3d"
+  },
+  "pack_b03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774194380_01MA9V2DPCMHFRZ4RKV1Y0FDP5.glb",
+    "type": "model_3d"
+  },
+  "pack_b04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774194874_01MA9V2E5TERFW6QCTKVSMTXPR.glb",
+    "type": "model_3d"
+  },
+  "pack_b05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774204543_01MA9V2QKZRZN5XW12ES3C6AWT.glb",
+    "type": "model_3d"
+  },
+  "pack_b06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774205154_01MA9V2R729PNSXNAT6MP0KH3Y.glb",
+    "type": "model_3d"
+  },
+  "pack_b07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774205673_01MA9V2RQ9AH3P53YCDBDZ8SHF.glb",
+    "type": "model_3d"
+  },
+  "pack_b08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774206183_01MA9V2S77PGD2AZMXV5JT5JA6.glb",
+    "type": "model_3d"
+  },
+  "pack_b09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774236151_01MA9V3PFQVKBESB0SF9EJY9XX.glb",
+    "type": "model_3d"
+  },
+  "pack_b10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774237280_01MA9V3QK024F4FF8EYWC207WD.glb",
+    "type": "model_3d"
+  },
+  "pack_b11": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774237908_01MA9V3R6MT4C3YH8Y2WNA1GYP.glb",
+    "type": "model_3d"
+  },
+  "pack_b12": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774238382_01MA9V3RNEY0FEH5X92XAZP0TP.glb",
+    "type": "model_3d"
+  },
+  "pack_b13": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797860513608_01MACDCNT8285T0KVCA7Z0ZVVX.glb",
+    "type": "model_3d"
+  },
+  "pack_b14": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797862840110_01MACFKNSEARHRNT1YHZA09KE1.glb",
+    "type": "model_3d"
+  },
+  "pack_b15": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797864100495_01MACGT4MFXDHHJCB35S36W7G2.glb",
+    "type": "model_3d"
+  },
+  "pack_boot": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875909010_01MACW2GCJADVM2SNSDX31325Z.glb",
+    "type": "model_3d"
+  },
+  "hero_bacon": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875918958_01MACW2T3EG4YQR239FV72X67D.glb",
+    "type": "model_3d"
+  },
+  "hero_plaid": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774259487_01MA9V4D8Z7SPXH3XEE38HXP8J.glb",
+    "type": "model_3d"
+  },
+  "hero_orange": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774259949_01MA9V4DQD0KGXQ61GHZKR4XCN.glb",
+    "type": "model_3d"
+  },
+  "hero_shadow": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774271154_01MA9V4RNJHARYQ98F83D7G7MV.glb",
+    "type": "model_3d"
+  },
+  "hero_ranger": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774271651_01MA9V4S531D9P3EJ3A4E258AV.glb",
+    "type": "model_3d"
+  },
+  "hero_cat": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774272949_01MA9V4TDNK73H91DAZBHRA0J7.glb",
+    "type": "model_3d"
+  },
+  "hero_cowboy": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774274429_01MA9V4VVXVXFY8AQ1ZW5YB41D.glb",
+    "type": "model_3d"
+  },
+  "hero_agent": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774285209_01MA9V56CS12M1AY0XSHRSAY4R.glb",
+    "type": "model_3d"
+  },
+  "hero_denim": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774286809_01MA9V57YSFXETQGEPZ0VQTXHQ.glb",
+    "type": "model_3d"
+  },
+  "hero_sunflower": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774288271_01MA9V59CFDC0K19BNX23PPH6A.glb",
+    "type": "model_3d"
+  },
+  "hero_blue": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774289649_01MA9V5AQH3407JCR26C27JQRV.glb",
+    "type": "model_3d"
+  },
+  "hero_pink": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774298109_01MA9V5JZXKNT90K1E380523W1.glb",
+    "type": "model_3d"
+  },
+  "hero_violet": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774299020_01MA9V5KWCVSK2SAGBT0QAKVAT.glb",
+    "type": "model_3d"
+  },
+  "hero_rose": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774299698_01MA9V5MHJCNNC9NETH7JDWA05.glb",
+    "type": "model_3d"
+  },
+  "hero_noir": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774300269_01MA9V5N3D18BJXK391GSCF91B.glb",
+    "type": "model_3d"
+  },
+  "hero_starlight": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774322625_01MA9V6AY15CJ977WB0N92Z7ZB.glb",
+    "type": "model_3d"
+  },
+  "sfx_aura": {
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9SSG9ZE36S18HFF61PDKFD_d21946ed-22ea-4b23-9190-d501f6449e6a_765d2fcf-165e-4250-8f33-9543956c80a4.mp3"
+  },
+  "film_rest": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875923954_01MACW2YZJM4ZXYD0STT2NN2HX.glb",
+    "type": "model_3d"
+  },
+  "ui_heroes": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774323920_01MA9V6C6HPZ27T7YYXW1XAE8R.webp",
+    "type": "image"
+  },
+  "sfx_open": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774326664_01MA9V6EW8A1TSXR84AHYSWQDD.mp3",
+    "type": "audio"
+  },
+  "sfx_close": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774327169_01MA9V6FC1N5KSGTCWFCSKK278.mp3",
+    "type": "audio"
+  },
+  "sfx_tap": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774393381_01MA9V8G15XASZ2Z16911Y1VM3.mp3",
+    "type": "audio"
+  },
+  "sfx_deny": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774393918_01MA9V8GHY6KT1SK5GJMJX6YC5.mp3",
+    "type": "audio"
+  },
+  "sfx_coin": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774394372_01MA9V8H04Y3AX4832YK752K19.mp3",
+    "type": "audio"
+  },
+  "sfx_pen": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774394857_01MA9V8HF9E92P1A1GPF2VXKE2.mp3",
+    "type": "audio"
+  },
+  "sfx_egg_pickup": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774405874_01MA9V8W7JC049EXBT8PVQZ60F.mp3",
+    "type": "audio"
+  },
+  "sfx_crack": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774407787_01MA9V8Y3BN6W0J3P77RCNZW2D.mp3",
+    "type": "audio"
+  },
+  "sfx_dice": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774408340_01MA9V8YMMQRG46MSWEMSXWNJW.mp3",
+    "type": "audio"
+  },
+  "sfx_newspecies": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774408938_01MA9V8Z7AT44ZDMGTANMQXR01.mp3",
+    "type": "audio"
+  },
+  "sfx_rare": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797774444602_01MA9VA21TXYJS2RA9J5AEDNVY.mp3",
+    "type": "audio"
+  },
+  "jre_town": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Seamless 16 bar instrumental at 120 bpm in D major. Sunny canyon village theme, distinctive three note rising D F sharp A pizzicato motif with wood flute answering, warm upright bass, tiny shaker, delicate marimba, one relaxed hand clap every other bar. Lively upbeat childlike curiosity. Natural acoustic mix, no vocals, no lead-in or ending.",
+    "duration_secs": 27.9800625,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MA9TA90P4SP6Y61E7WY5MQFC_28298b81-6cb3-4e6d-a5e8-ee699c77bcbe_7529d42a-8ec1-4ce6-879e-71acd1af5379.ogg",
+    "prompt": "Seamless 16 bar instrumental at 120 bpm in D major. Sunny canyon village theme, distinctive three note rising D F sharp A pizzicato motif with wood flute answering, warm upright bass, tiny shaker, delicate marimba, one relaxed hand clap every other bar. Lively upbeat childlike curiosity. Natural acoustic mix, no vocals, no lead-in or ending.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MA9TA90P4SP6Y61E7WY5MQFC_28298b81-6cb3-4e6d-a5e8-ee699c77bcbe_7529d42a-8ec1-4ce6-879e-71acd1af5379.mp3"
+  },
+  "jre_climb": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "Instrumental 16 bar seamless loop, 120 bpm in D mixolydian. Adventurous daylight mountain ascent with plucky bright hammered dulcimer riff D F sharp A then C, punchy gentle frame drum, walking bass, syncopated tiny marimba and airy wood flute replies. Buoyant bouncy rhythm, soft transients, room for gameplay, no vocals, no fade.",
+    "duration_secs": 30.0001875,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MA9TA9J92RSX9AWDMEPS0D0A_ba477a62-77c6-46f0-b9e8-de6eba6b18b8_a6acbcc4-0e4d-4317-8a60-4b158c7ab33a.ogg",
+    "prompt": "Instrumental 16 bar seamless loop, 120 bpm in D mixolydian. Adventurous daylight mountain ascent with plucky bright hammered dulcimer riff D F sharp A then C, punchy gentle frame drum, walking bass, syncopated tiny marimba and airy wood flute replies. Buoyant bouncy rhythm, soft transients, room for gameplay, no vocals, no fade.",
+    "subtype": "music",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MA9TA9J92RSX9AWDMEPS0D0A_ba477a62-77c6-46f0-b9e8-de6eba6b18b8_a6acbcc4-0e4d-4317-8a60-4b158c7ab33a.mp3"
+  },
+  "jre_jump": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Instant short springy rising wooden boing with a tight swoosh tail, 0.32 seconds. No music, voice or ambience.",
+    "duration_secs": 1.07,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T5A0730M8JT5BFADB2FPC_17913b13-1b78-4e53-b5c1-e7a08510c6ab_daee00aa-bfa2-4617-8685-232611e42e46.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Instant short springy rising wooden boing with a tight swoosh tail, 0.32 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T5A0730M8JT5BFADB2FPC_17913b13-1b78-4e53-b5c1-e7a08510c6ab_daee00aa-bfa2-4617-8685-232611e42e46.mp3"
+  },
+  "jre_landing": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. A single muted double shoe tap, dusty soft gravel puff underfoot, 0.25 seconds. No music, voice or ambience.",
+    "duration_secs": 0.92,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6EA9XM5YNV1MCW32Z3P8_b72ff8c6-bfbb-4bff-bbd2-063519a30ff7_11f6a0a2-3649-42ea-b861-c7adac500322.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. A single muted double shoe tap, dusty soft gravel puff underfoot, 0.25 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6EA9XM5YNV1MCW32Z3P8_b72ff8c6-bfbb-4bff-bbd2-063519a30ff7_11f6a0a2-3649-42ea-b861-c7adac500322.mp3"
+  },
+  "jre_theft": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Instant three-note bright ascending plink and satisfying silky egg scoop, tiny crystal bell overtone. 0.55 seconds. No music, voice or ambience.",
+    "duration_secs": 1.06,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6ET3FKWDRA9CH045BQJB_f2bc9f63-cd9d-45a1-bba5-52648bd2c225_ba255741-889e-4cdc-b522-2fbe2d24ce1a.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Instant three-note bright ascending plink and satisfying silky egg scoop, tiny crystal bell overtone. 0.55 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6ET3FKWDRA9CH045BQJB_f2bc9f63-cd9d-45a1-bba5-52648bd2c225_ba255741-889e-4cdc-b522-2fbe2d24ce1a.mp3"
+  },
+  "jre_alert": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. One urgent two tone animal alarm chirrup, softly growling undercurrent. 0.6 seconds. No music, voice or ambience.",
+    "duration_secs": 0.25,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6FPYBRDMV0TVXEY1FJV6_e3ffe8c4-1755-468a-b11f-7bec214b0322_44f0add4-3c7e-433b-9778-fea215233333.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. One urgent two tone animal alarm chirrup, softly growling undercurrent. 0.6 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6FPYBRDMV0TVXEY1FJV6_e3ffe8c4-1755-468a-b11f-7bec214b0322_44f0add4-3c7e-433b-9778-fea215233333.mp3"
+  },
+  "jre_brake": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Rapid paw stop skidding in loose gravel with a little squeak at the end, 0.46 seconds. No music, voice or ambience.",
+    "duration_secs": 0.77,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6H76PCERX5QNQGB74E27_098016e9-7aac-46a1-856c-240c5b95054d_35c255ed-15b1-495d-87cf-1389225b675c.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Rapid paw stop skidding in loose gravel with a little squeak at the end, 0.46 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6H76PCERX5QNQGB74E27_098016e9-7aac-46a1-856c-240c5b95054d_35c255ed-15b1-495d-87cf-1389225b675c.mp3"
+  },
+  "jre_catch": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. A single emphatic cushioned grab with comical downward wooden glissando, 0.5 seconds. No music, voice or ambience.",
+    "duration_secs": 0.6,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6HZAFDPH5FSR269W98NB_0ad9ab26-8cd9-4826-937e-aee53c28d252_888718be-de01-4723-8ad4-ae03bf2dba52.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. A single emphatic cushioned grab with comical downward wooden glissando, 0.5 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T6HZAFDPH5FSR269W98NB_0ad9ab26-8cd9-4826-937e-aee53c28d252_888718be-de01-4723-8ad4-ae03bf2dba52.mp3"
+  },
+  "jre_bounce": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. One hollow rubbery squash boomp with tiny rattle tail, 0.24 seconds. No music, voice or ambience.",
+    "duration_secs": 1.18,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7T35EAKNXPMGPJ92XPNH_56d63a74-1b86-456c-9768-b16ebe06fc32_4750276e-f983-4e42-b331-59d0a16c8523.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. One hollow rubbery squash boomp with tiny rattle tail, 0.24 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7T35EAKNXPMGPJ92XPNH_56d63a74-1b86-456c-9768-b16ebe06fc32_4750276e-f983-4e42-b331-59d0a16c8523.mp3"
+  },
+  "jre_settle": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Bright ascending cascade of four glassy chimes blooming in a warm D major chord, 1.35 seconds. No music, voice or ambience.",
+    "duration_secs": 1.44,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7WP1CR9GBA8541GRRGS7_cdcdaaba-1307-412f-a5b7-b72c582bcb6b_c4a5646c-a7c1-4f1f-8e21-3b4fa0146dd3.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Bright ascending cascade of four glassy chimes blooming in a warm D major chord, 1.35 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7WP1CR9GBA8541GRRGS7_cdcdaaba-1307-412f-a5b7-b72c582bcb6b_c4a5646c-a7c1-4f1f-8e21-3b4fa0146dd3.mp3"
+  },
+  "jre_train": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. One pair of metal weight plates clinking together with a short low thunk, 0.35 seconds. No music, voice or ambience.",
+    "duration_secs": 0.58,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7XTCG7DWCCY5WQ1FTHNC_c70536f2-1f7f-48d9-abd2-e4d41b7396ac_3c70b320-9cb2-4599-9591-e0c62d32e691.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. One pair of metal weight plates clinking together with a short low thunk, 0.35 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7XTCG7DWCCY5WQ1FTHNC_c70536f2-1f7f-48d9-abd2-e4d41b7396ac_3c70b320-9cb2-4599-9591-e0c62d32e691.mp3"
+  },
+  "jre_level": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Short triumphant three-note D major brass and bell flourish, 0.82 seconds. No music, voice or ambience.",
+    "duration_secs": 0.72,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7Z6S2KDBT473NKWW3QCP_48516f5f-cb9f-43dd-9cc1-4c160b595b6e_860061ac-dbbe-4df6-8d9d-74a3d561a115.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Short triumphant three-note D major brass and bell flourish, 0.82 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7Z6S2KDBT473NKWW3QCP_48516f5f-cb9f-43dd-9cc1-4c160b595b6e_860061ac-dbbe-4df6-8d9d-74a3d561a115.mp3"
+  },
+  "jre_buy": {
+    "animation": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "description": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Single tiny gold coin clink resolving to a crisp high bell ding. 0.44 seconds. No music, voice or ambience.",
+    "duration_secs": 0.74,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7ZWTD19W6675XHA9M59A_69b3f901-bfaf-42ff-80a4-941a7178282f_8211b474-c553-45c6-ad1c-01e21fec66d9.ogg",
+    "prompt": "One isolated cute arcade game sound, onset at time zero, dry clean foreground, silence after tail. Single tiny gold coin clink resolving to a crisp high bell ding. 0.44 seconds. No music, voice or ambience.",
+    "subtype": "effect",
+    "type": "audio",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MA9T7ZWTD19W6675XHA9M59A_69b3f901-bfaf-42ff-80a4-941a7178282f_8211b474-c553-45c6-ad1c-01e21fec66d9.mp3"
+  },
+  "biome_01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875928524_01MACW33EC1FR14VGANYSW0Q13.glb",
+    "type": "model_3d"
+  },
+  "biome_02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776679672_01MA9XE8QR0943FSM8WWC7G9V2.glb",
+    "type": "model_3d"
+  },
+  "biome_03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776680738_01MA9XE9S2SXPJTNT251NJ9Z7G.glb",
+    "type": "model_3d"
+  },
+  "biome_04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776681242_01MA9XEA8T3RZBV1ER6XAF7P8G.glb",
+    "type": "model_3d"
+  },
+  "biome_05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776681746_01MA9XEARJEMQVCR9KQW3BG1Y3.glb",
+    "type": "model_3d"
+  },
+  "biome_06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777038225_01MA9XS6WH5CRJEW6RHZG2QCCA.glb",
+    "type": "model_3d"
+  },
+  "biome_07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777039115_01MA9XS7RBMMSAWP4WW1GQANEM.glb",
+    "type": "model_3d"
+  },
+  "biome_08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777040648_01MA9XS98899VA07JK7CYS16G3.glb",
+    "type": "model_3d"
+  },
+  "biome_09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777041953_01MA9XSAH1TG3N0VBGSH258SBC.glb",
+    "type": "model_3d"
+  },
+  "biome_10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777050474_01MA9XSJVA9M6M4T3DQHYV7SXP.glb",
+    "type": "model_3d"
+  },
+  "biome_11": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777051723_01MA9XSM2B754AKSPTE74D5J4E.glb",
+    "type": "model_3d"
+  },
+  "biome_12": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777052823_01MA9XSN4QB8VCE7ZHNAEG76RP.glb",
+    "type": "model_3d"
+  },
+  "biome_13": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777053356_01MA9XSNNCZD157X7GFKDFT2KN.glb",
+    "type": "model_3d"
+  },
+  "guardian_01": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875937405_01MACW3C3X5D51SSPCRSM2QY9E.glb",
+    "type": "model_3d"
+  },
+  "guardian_02": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797775637822_01MA9WEF9YKNH552EPZXYER4MJ.glb",
+    "type": "model_3d"
+  },
+  "guardian_03": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776238009_01MA9X0SDSJ9J63SA9D9DRKTKN.glb",
+    "type": "model_3d"
+  },
+  "guardian_04": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776238670_01MA9X0T2E8QEG55GWKC9GX59K.glb",
+    "type": "model_3d"
+  },
+  "guardian_05": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776239226_01MA9X0TKTGKKSS3NS8KXVEDSW.glb",
+    "type": "model_3d"
+  },
+  "guardian_06": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776382570_01MA9X56KA96JGH48JFJJ9W77C.glb",
+    "type": "model_3d"
+  },
+  "guardian_07": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797777057914_01MA9XST3TJMGAKR5QXT33TN65.glb",
+    "type": "model_3d"
+  },
+  "guardian_08": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776383217_01MA9X577HWEX4YSVAG4AKVPFR.glb",
+    "type": "model_3d"
+  },
+  "guardian_09": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776384325_01MA9X58A5ZSNSHVRK6XQ4515F.glb",
+    "type": "model_3d"
+  },
+  "guardian_10": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776392556_01MA9X5GBC719DTESKH5BFCPB4.glb",
+    "type": "model_3d"
+  },
+  "guardian_11": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776393995_01MA9X5HRBSP3G97HVRVS3Q4MP.glb",
+    "type": "model_3d"
+  },
+  "guardian_12": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797776395179_01MA9X5JXBVZ9GY8VPEPA3T894.glb",
+    "type": "model_3d"
+  },
+  "guardian_13": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875941437_01MACW3G1XN1BDHYANY371RG6F.glb",
+    "type": "model_3d"
+  },
+  "guardian_14": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797860518028_01MACDCT4CPTEAA3YJ31MK3WCE.glb",
+    "type": "model_3d"
+  },
+  "biome_14": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797860521567_01MACDCXJZ7DJ4YHYSTJWJ86YF.glb",
+    "type": "model_3d"
+  },
+  "guardian_15": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797862842722_01MACFKRB215E78R4Z61G5YZYN.glb",
+    "type": "model_3d"
+  },
+  "biome_15": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797862845206_01MACFKTRPYJ1KHAJYB6V3CDTX.glb",
+    "type": "model_3d"
+  },
+  "guardian_16": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797864103027_01MACGT73K9QJ29GGX836C053E.glb",
+    "type": "model_3d"
+  },
+  "biome_16": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797864105425_01MACGT9EHDSYE9FK8BXZM7E56.glb",
+    "type": "model_3d"
+  },
+  "film_cast": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797875945700_01MACW3M7425WY9SY76WV1YRK2.glb",
+    "type": "model_3d"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "atlas": {
+    "url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_105747559945584285610/1798173696885_01MANR28VNSSYVTZT1X6YA8SZ7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "texture sheet 2x2: raw salmon steak, grilled steak, sushi roll, fish soup",
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bgm": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MANQ8WDAYJD8164NG12ABX3W_0df08ac5-2dd9-4018-a901-4dc60211196e_f208c9f5-9550-4567-b0c8-1c616f9d507e.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": "music",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 40.7,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MANQ8WDAYJD8164NG12ABX3W_0df08ac5-2dd9-4018-a901-4dc60211196e_f208c9f5-9550-4567-b0c8-1c616f9d507e.ogg",
+    "animation": null
+  },
+  "splash": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANQ8X33ZJJQKC6BWMA8A6F7_c237f5d2-51d1-40bb-94d5-75e669921a64_01c3b2a3-80a7-4907-a8ae-ec74b5dbb896.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.76,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANQ8X33ZJJQKC6BWMA8A6F7_c237f5d2-51d1-40bb-94d5-75e669921a64_01c3b2a3-80a7-4907-a8ae-ec74b5dbb896.ogg",
+    "animation": null
+  },
+  "sizzle": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANQ8XSVKZ7P48ND7DEZE2YA_2c93aba6-de9a-4bcd-9334-e4fcc607bcf2_69f2d691-3f22-408c-b32c-0560b5f373c0.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 6.0,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANQ8XSVKZ7P48ND7DEZE2YA_2c93aba6-de9a-4bcd-9334-e4fcc607bcf2_69f2d691-3f22-408c-b32c-0560b5f373c0.ogg",
+    "animation": null
+  },
+  "snip": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANQ8YD37Y66JX4ZCD4P25SG_59ddf2b5-c856-4f1d-8582-e3569d952c9f_0839e435-0646-4fa8-b6eb-81d5638fdf48.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": null,
+    "subtype": "effect",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": 1.86,
+    "loop": false,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/effect/direct_asset_generation_01MANQ8YD37Y66JX4ZCD4P25SG_59ddf2b5-c856-4f1d-8582-e3569d952c9f_0839e435-0646-4fa8-b6eb-81d5638fdf48.ogg",
+    "animation": null
+  }
+}

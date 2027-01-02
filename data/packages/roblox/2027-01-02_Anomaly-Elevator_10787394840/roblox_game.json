@@ -1,0 +1,41 @@
+{
+  "id": 10787394840,
+  "rootPlaceId": 133967258170017,
+  "name": "Anomaly Elevator",
+  "description": "Only let the humans in.\n\nRide the elevator with up to 4 friends, inspect everyone waiting outside, and close the doors before an anomaly gets in.\n\nClose the doors too late... and it comes for you.\n\n⚠️ Contains flashing lights and loud jumpscares.\n🛗 Reach the final floor to escape\n👁️ Discover 40+ terrifying anomalies\n🤝 Protect your friends and save everyone\n🚪 Let the humans in, keep the anomalies out\n\n👍 Like and favorite for new anomalies every update!",
+  "sourceName": null,
+  "sourceDescription": null,
+  "creator": {
+    "id": 158900134,
+    "name": "EX10 Horror",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+  },
+  "price": null,
+  "allowedGearGenres": [
+    "All"
+  ],
+  "allowedGearCategories": [],
+  "isGenreEnforced": false,
+  "copyingAllowed": false,
+  "playing": 27954,
+  "visits": 11555984,
+  "maxPlayers": 20,
+  "created": "2026-12-14T03:56:08.757Z",
+  "updated": "2027-01-01T05:32:08.023Z",
+  "studioAccessToApisAllowed": false,
+  "createVipServersAllowed": false,
+  "universeAvatarType": "MorphToR15",
+  "genre": "All",
+  "genre_l1": "Survival",
+  "genre_l2": "Escape",
+  "untranslated_genre_l1": "survival",
+  "isAllGenre": true,
+  "isFavoritedByUser": false,
+  "favoritedCount": 56000,
+  "canonicalUrlPath": "/games/133967258170017/Anomaly-Elevator",
+  "isContentRestricted": false,
+  "isOfficiallyLicensed": false,
+  "isCommunityLicensed": false
+}

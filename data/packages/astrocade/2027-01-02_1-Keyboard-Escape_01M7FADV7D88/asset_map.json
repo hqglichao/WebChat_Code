@@ -1,0 +1,15 @@
+{
+  "music_main": {
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/338631f4ffcf4874abab209274e4203f.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Upbeat chiptune-pop background music loop",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": true,
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/uploaded/338631f4ffcf4874abab209274e4203f.ogg",
+    "animation": null
+  }
+}

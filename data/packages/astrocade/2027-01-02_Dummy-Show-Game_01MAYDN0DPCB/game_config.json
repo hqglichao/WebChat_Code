@@ -1,0 +1,16 @@
+{
+  "player": {
+    "moveSpeed": 4,
+    "lookSensitivity": 0.005,
+    "skinColor": "#e8b48f"
+  },
+  "dummy": {
+    "color": "#d32f2f",
+    "distance": 3.5,
+    "tearDistance": 1.15,
+    "autoRefill": true
+  },
+  "world": {
+    "groundColor": "#ffffff"
+  }
+}

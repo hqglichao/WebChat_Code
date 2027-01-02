@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MANY6DR82CXRNQGT66ZWJZDF",
+  "title": "Spike Fish Grill",
+  "url": "https://www.astrocade.com/games/spike-fish-grill/01MANY6DR82CXRNQGT66ZWJZDF",
+  "rank": 8,
+  "creator": "3extra",
+  "category": "top_picks",
+  "description": "",
+  "metrics": {
+    "plays": 124569
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/20e2a747b7b340cfaf0c8e6d2fc406cf.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Spike-Fish-Grill_01MANY6DR82C/bundle",
+    "downloaded_assets": 5,
+    "failed_assets": 0,
+    "total_bytes": 699013
+  },
+  "errors": []
+}

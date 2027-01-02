@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MAQRCNCAMP2VMZZ96GTQED2F",
+  "title": "Axe Storm Camp",
+  "url": "https://www.astrocade.com/games/axe-storm-camp/01MAQRCNCAMP2VMZZ96GTQED2F",
+  "rank": 5,
+  "creator": "eightfeet",
+  "category": "top_picks",
+  "description": "Spin your axes, clear the forest, feed the queue and grow a snowy camp!",
+  "metrics": {
+    "plays": 222528
+  },
+  "thumbnail_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_97ee5a0a-35e2-4b40-bb6d-9e8cbeaa3bb5.webp",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Axe-Storm-Camp_01MAQRCNCAMP/bundle",
+    "downloaded_assets": 1,
+    "failed_assets": 0,
+    "total_bytes": 336529
+  },
+  "errors": []
+}

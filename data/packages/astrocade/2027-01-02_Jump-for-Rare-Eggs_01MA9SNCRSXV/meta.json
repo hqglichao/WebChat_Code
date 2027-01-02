@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MA9SNCRSXVBC2ECG74FB7HWK",
+  "title": "Jump for Rare Eggs",
+  "url": "https://www.astrocade.com/games/jump-for-rare-eggs/01MA9SNCRSXVBC2ECG74FB7HWK",
+  "rank": 6,
+  "creator": "VibeCreAI",
+  "category": "top_picks",
+  "description": "Created with Astrocade!",
+  "metrics": {
+    "plays": 140506
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797866198629_01MACJT5K5T4RD454HSW73WQ6G.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Jump-for-Rare-Eggs_01MA9SNCRSXV/bundle",
+    "downloaded_assets": 80,
+    "failed_assets": 0,
+    "total_bytes": 13508334
+  },
+  "errors": []
+}

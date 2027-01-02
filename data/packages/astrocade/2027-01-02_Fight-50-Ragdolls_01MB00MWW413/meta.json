@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01MB00MWW413DASM7EK70ADTMK",
+  "title": "Fight 50 Ragdolls",
+  "url": "https://www.astrocade.com/games/fight-50-ragdolls/01MB00MWW413DASM7EK70ADTMK",
+  "rank": 9,
+  "creator": "ersin353",
+  "category": "trending",
+  "description": "Throw the first punch and the whole place goes wild! Fight 50 ragdolls with fists, kicks, bats and anything you can grab, in a diner, a prison and a boxing gym.",
+  "metrics": {
+    "plays": 122607
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/Google_117835564333650442776/1798574583459_01MB1PCBN3T38SQVWVDK0A7J3X.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Fight-50-Ragdolls_01MB00MWW413/bundle",
+    "downloaded_assets": 17,
+    "failed_assets": 0,
+    "total_bytes": 1566476
+  },
+  "errors": []
+}

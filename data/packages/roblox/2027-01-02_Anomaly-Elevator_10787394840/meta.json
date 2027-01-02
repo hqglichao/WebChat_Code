@@ -1,0 +1,25 @@
+{
+  "platform": "roblox",
+  "platform_label": "Roblox (Top Trending)",
+  "game_id": "10787394840",
+  "title": "Anomaly Elevator",
+  "url": "https://www.roblox.com/games/133967258170017",
+  "rank": 9,
+  "creator": "EX10 Horror",
+  "category": "All",
+  "description": "Only let the humans in.\n\nRide the elevator with up to 4 friends, inspect everyone waiting outside, and close the doors before an anomaly gets in.\n\nClose the doors too late... and it comes for you.\n\n⚠️ Contains flashing lights and loud jumpscares.\n🛗 Reach the final floor to escape\n👁️ Discover 40+ terrifying anomalies\n🤝 Protect your friends and save everyone\n🚪 Let the humans in, keep the anomalies out\n\n👍 Like and favorite for new anomalies every update!",
+  "metrics": {
+    "playing": 28003,
+    "visits": 11555984,
+    "favorites": 56000,
+    "up_votes": 11175,
+    "down_votes": 1033,
+    "like_ratio_pct": 91.5
+  },
+  "thumbnail_url": "",
+  "artifacts": [
+    "roblox_game.json"
+  ],
+  "local_bundle": null,
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "astrocade",
+  "platform_label": "Astrocade (Trending)",
+  "game_id": "01M7Q0CFM6BKXYJCX0MPK8H5RH",
+  "title": "Pillar Wars!",
+  "url": "https://www.astrocade.com/games/pillar-wars/01M7Q0CFM6BKXYJCX0MPK8H5RH",
+  "rank": 1,
+  "creator": "Voxels",
+  "category": "top_picks",
+  "description": "You and 7 players on bedrock pillars over the void. Every 5 seconds a random item! Bridge over, fight, knock everyone off and be the last one standing.",
+  "metrics": {
+    "plays": 831099
+  },
+  "thumbnail_url": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1794994759588_01M7Q0CSX49AB9NJDKQEA1CFKW.png",
+  "artifacts": [
+    "game_config.json",
+    "asset_map.json",
+    "game_metadata.json"
+  ],
+  "local_bundle": {
+    "bundle_dir": "/home/agentbridge/WeChat/Code/data/packages/astrocade/2027-01-02_Pillar-Wars_01M7Q0CFM6BK/bundle",
+    "downloaded_assets": 58,
+    "failed_assets": 0,
+    "total_bytes": 3608426
+  },
+  "errors": []
+}

@@ -100,7 +100,7 @@
       "title": "THE BLEAK",
       "url": "https://www.roblox.com/games/127962920034579",
       "first_seen": "2026-12-23",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 1,
       "package_dir": "data/packages/roblox/2026-12-23_THE-BLEAK_10781882949"
     },
@@ -172,7 +172,7 @@
       "title": "Bee Swarm Simulator",
       "url": "https://www.roblox.com/games/1537690962",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 3,
       "package_dir": "data/packages/roblox/2026-12-27_Bee-Swarm-Simulator_601130232"
     },
@@ -180,7 +180,7 @@
       "title": "Last Warzone",
       "url": "https://www.roblox.com/games/93424865142343",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 2,
       "package_dir": "data/packages/roblox/2026-12-27_Last-Warzone_10787602997"
     },
@@ -220,8 +220,8 @@
       "title": "CALAMITY [RELEASE] ",
       "url": "https://www.roblox.com/games/113191753203169",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
-      "best_rank": 4,
+      "last_seen": "2027-01-02",
+      "best_rank": 1,
       "package_dir": "data/packages/roblox/2026-12-29_CALAMITY-RELEASE_10771959469"
     },
     "10779111683": {
@@ -236,15 +236,15 @@
       "title": "Phonk Chess[New Pieces!]",
       "url": "https://www.roblox.com/games/98440368952605",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "best_rank": 3,
+      "last_seen": "2027-01-02",
+      "best_rank": 2,
       "package_dir": "data/packages/roblox/2026-12-31_Phonk-Chess-New-Pieces_10786884968"
     },
     "10790264741": {
       "title": "[🎄] Color Mix",
       "url": "https://www.roblox.com/games/109198498098714",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 7,
       "package_dir": "data/packages/roblox/2026-12-31_Color-Mix_10790264741"
     },
@@ -252,17 +252,33 @@
       "title": "One Armed Drivers [ALPHA]",
       "url": "https://www.roblox.com/games/118491569200856",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "best_rank": 7,
+      "last_seen": "2027-01-02",
+      "best_rank": 5,
       "package_dir": "data/packages/roblox/2026-12-31_One-Armed-Drivers-ALPHA_10785898290"
     },
     "10791474046": {
       "title": "Don't Get Kicked!",
       "url": "https://www.roblox.com/games/117954458043621",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "best_rank": 9,
+      "last_seen": "2027-01-02",
+      "best_rank": 7,
       "package_dir": "data/packages/roblox/2027-01-01_Don-t-Get-Kicked_10791474046"
+    },
+    "10787394840": {
+      "title": "Anomaly Elevator",
+      "url": "https://www.roblox.com/games/133967258170017",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 9,
+      "package_dir": "data/packages/roblox/2027-01-02_Anomaly-Elevator_10787394840"
+    },
+    "10774770538": {
+      "title": "CAT HEIST [Horror] [BETA]",
+      "url": "https://www.roblox.com/games/89701210885295",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 10,
+      "package_dir": "data/packages/roblox/2027-01-02_CAT-HEIST-Horror-BETA_10774770538"
     }
   },
   "google_playground": {},
@@ -272,7 +288,7 @@
       "title": "Six Midnight Shifts - Skinwalker Horror!",
       "url": "https://rosebud.ai/play/six-midnight-shifts-skinwalker-horror",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 1,
       "package_dir": "data/packages/rosebud/2026-12-21_Six-Midnight-Shifts---Skinwalker-Horror_1a37a20e-baf"
     },
@@ -280,7 +296,7 @@
       "title": "Pocket Pong",
       "url": "https://rosebud.ai/play/ping-pong",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 2,
       "package_dir": "data/packages/rosebud/2026-12-21_Pocket-Pong_72470804-518"
     },
@@ -288,7 +304,7 @@
       "title": "Too Hot To Handle Romance Game",
       "url": "https://rosebud.ai/play/too-hot-to-handle-romance-game",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 3,
       "package_dir": "data/packages/rosebud/2026-12-21_Too-Hot-To-Handle-Romance-Game_b449a55a-fa6"
     },
@@ -296,7 +312,7 @@
       "title": "Adjacency Boggle",
       "url": "https://rosebud.ai/play/adjacency-boggle",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 4,
       "package_dir": "data/packages/rosebud/2026-12-21_Adjacency-Boggle_7027d6e3-451"
     },
@@ -304,7 +320,7 @@
       "title": "Bridgerton - Realistic Full Game with Gems (payment bypass fix)",
       "url": "https://rosebud.ai/play/bridgerton-realistic-full-game-with-gems-3",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 5,
       "package_dir": "data/packages/rosebud/2026-12-21_Bridgerton---Realistic-Full-Game-with-Gems-payment-bypass-fix_dc521012-68a"
     },
@@ -312,7 +328,7 @@
       "title": "The Summer I Turned Pretty - Full Game with Gems",
       "url": "https://rosebud.ai/play/1554f896-7302-4a50-89e9-dae8f244cadf",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 6,
       "package_dir": "data/packages/rosebud/2026-12-21_The-Summer-I-Turned-Pretty---Full-Game-with-Gems_1554f896-730"
     },
@@ -320,7 +336,7 @@
       "title": "Love Island 2026",
       "url": "https://rosebud.ai/play/love-island-2026",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 6,
       "package_dir": "data/packages/rosebud/2026-12-21_Love-Island-2026_111aeb10-c1b"
     },
@@ -328,7 +344,7 @@
       "title": "Camo Chameleon",
       "url": "https://rosebud.ai/play/camo-chameleon-1",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 7,
       "package_dir": "data/packages/rosebud/2026-12-21_Camo-Chameleon_c5fa1ce2-c18"
     },
@@ -336,7 +352,7 @@
       "title": "The Last Free Man",
       "url": "https://rosebud.ai/play/5a1200ac-06b5-4ec0-aff0-891da85cd012",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 9,
       "package_dir": "data/packages/rosebud/2026-12-21_The-Last-Free-Man_5a1200ac-06b"
     },
@@ -344,7 +360,7 @@
       "title": "Backrooms: Stay Alive",
       "url": "https://rosebud.ai/play/backrooms-break-in",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 10,
       "package_dir": "data/packages/rosebud/2026-12-21_Backrooms-Stay-Alive_8ee4b881-356"
     }
@@ -490,7 +506,7 @@
       "title": "Exam Sneak 3D",
       "url": "https://loopit.me/play/game/exam-sneak-3d",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 1,
       "package_dir": "data/packages/loopit/2026-12-26_Exam-Sneak-3D_01a2ada6-afb"
     },
@@ -498,7 +514,7 @@
       "title": "Color Roll 3D",
       "url": "https://loopit.me/play/game/color-roll-overlap",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 2,
       "package_dir": "data/packages/loopit/2026-12-26_Color-Roll-3D_01a27fc3-9ee"
     },
@@ -506,7 +522,7 @@
       "title": "Case Craft Studio",
       "url": "https://loopit.me/play/game/case-craft-studio",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 3,
       "package_dir": "data/packages/loopit/2026-12-26_Case-Craft-Studio_01a2adab-da2"
     },
@@ -514,7 +530,7 @@
       "title": "Sketch & Smash",
       "url": "https://loopit.me/play/game/sketch-smash",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 4,
       "package_dir": "data/packages/loopit/2026-12-26_Sketch-Smash_01a2adab-7ac"
     },
@@ -522,7 +538,7 @@
       "title": "X-Ray Sleuth",
       "url": "https://loopit.me/play/game/x-ray-sleuth",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 5,
       "package_dir": "data/packages/loopit/2026-12-26_X-Ray-Sleuth_01a2adab-efa"
     },
@@ -530,7 +546,7 @@
       "title": "Fashion Sticker Studio",
       "url": "https://loopit.me/play/game/fashion-sticker-studio-fed8",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 6,
       "package_dir": "data/packages/loopit/2026-12-26_Fashion-Sticker-Studio_01a2adab-d71"
     },
@@ -538,7 +554,7 @@
       "title": "Alphabet Pin Rescue",
       "url": "https://loopit.me/play/game/alphabet-pin-rescue",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 7,
       "package_dir": "data/packages/loopit/2026-12-26_Alphabet-Pin-Rescue_01a2adab-848"
     },
@@ -546,7 +562,7 @@
       "title": "Glam Makeup Studio",
       "url": "https://loopit.me/play/game/glam-makeup-studio",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 8,
       "package_dir": "data/packages/loopit/2026-12-26_Glam-Makeup-Studio_01a2adab-97a"
     },
@@ -554,7 +570,7 @@
       "title": "Blade Merge Hero",
       "url": "https://loopit.me/play/game/blade-merge-hero",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 9,
       "package_dir": "data/packages/loopit/2026-12-26_Blade-Merge-Hero_01a2adac-0b6"
     },
@@ -562,7 +578,7 @@
       "title": "Gulp City",
       "url": "https://loopit.me/play/game/gulp-city-67cf",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "best_rank": 10,
       "package_dir": "data/packages/loopit/2026-12-26_Gulp-City_01a2adab-fe0"
     }
@@ -628,8 +644,8 @@
       "title": "Tame a Dragon",
       "url": "https://www.astrocade.com/games/tame-a-dragon/01M778X10HPA0GP6PGZ3ZG8TR9",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "best_rank": 8,
+      "last_seen": "2027-01-02",
+      "best_rank": 3,
       "package_dir": "data/packages/astrocade/2026-12-21_Tame-a-Dragon_01M778X10HPA"
     },
     "01M97FBDAY61EBPMQ4HD0RT8QZ": {
@@ -1180,8 +1196,8 @@
       "title": "PORTALS",
       "url": "https://www.astrocade.com/games/portals/01MAQZZYWRMHWSKG3NCXY1GV38",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "best_rank": 7,
+      "last_seen": "2027-01-02",
+      "best_rank": 2,
       "package_dir": "data/packages/astrocade/2026-12-29_PORTALS_01MAQZZYWRMH"
     },
     "01MA7RR0KJ63W1RJ6HYA7326J1": {
@@ -1391,6 +1407,70 @@
       "last_seen": "2027-01-01",
       "best_rank": 10,
       "package_dir": "data/packages/astrocade/2027-01-01_Steal-the-Games_01M9NJZAZ2ED"
+    },
+    "01M7Q0CFM6BKXYJCX0MPK8H5RH": {
+      "title": "Pillar Wars!",
+      "url": "https://www.astrocade.com/games/pillar-wars/01M7Q0CFM6BKXYJCX0MPK8H5RH",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 1,
+      "package_dir": "data/packages/astrocade/2027-01-02_Pillar-Wars_01M7Q0CFM6BK"
+    },
+    "01M7FADV7D88ZBJM973FY89068": {
+      "title": "+1 Keyboard Escape",
+      "url": "https://www.astrocade.com/games/1-keyboard-escape/01M7FADV7D88ZBJM973FY89068",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 4,
+      "package_dir": "data/packages/astrocade/2027-01-02_1-Keyboard-Escape_01M7FADV7D88"
+    },
+    "01MAQRCNCAMP2VMZZ96GTQED2F": {
+      "title": "Axe Storm Camp",
+      "url": "https://www.astrocade.com/games/axe-storm-camp/01MAQRCNCAMP2VMZZ96GTQED2F",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 5,
+      "package_dir": "data/packages/astrocade/2027-01-02_Axe-Storm-Camp_01MAQRCNCAMP"
+    },
+    "01MA9SNCRSXVBC2ECG74FB7HWK": {
+      "title": "Jump for Rare Eggs",
+      "url": "https://www.astrocade.com/games/jump-for-rare-eggs/01MA9SNCRSXVBC2ECG74FB7HWK",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 6,
+      "package_dir": "data/packages/astrocade/2027-01-02_Jump-for-Rare-Eggs_01MA9SNCRSXV"
+    },
+    "01MAYDN0DPCB2C3E8ZBAY3Q8KR": {
+      "title": "Dummy Show Game",
+      "url": "https://www.astrocade.com/games/dummy-show-game/01MAYDN0DPCB2C3E8ZBAY3Q8KR",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 7,
+      "package_dir": "data/packages/astrocade/2027-01-02_Dummy-Show-Game_01MAYDN0DPCB"
+    },
+    "01MANY6DR82CXRNQGT66ZWJZDF": {
+      "title": "Spike Fish Grill",
+      "url": "https://www.astrocade.com/games/spike-fish-grill/01MANY6DR82CXRNQGT66ZWJZDF",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 8,
+      "package_dir": "data/packages/astrocade/2027-01-02_Spike-Fish-Grill_01MANY6DR82C"
+    },
+    "01MB00MWW413DASM7EK70ADTMK": {
+      "title": "Fight 50 Ragdolls",
+      "url": "https://www.astrocade.com/games/fight-50-ragdolls/01MB00MWW413DASM7EK70ADTMK",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 9,
+      "package_dir": "data/packages/astrocade/2027-01-02_Fight-50-Ragdolls_01MB00MWW413"
+    },
+    "01MB16G1K22PG834TDAZ88M280": {
+      "title": "Racing Wheel Simulator 3D",
+      "url": "https://www.astrocade.com/games/racing-wheel-simulator-3d/01MB16G1K22PG834TDAZ88M280",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "best_rank": 10,
+      "package_dir": "data/packages/astrocade/2027-01-02_Racing-Wheel-Simulator-3D_01MB16G1K22P"
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "bgm": {
+    "type": "audio",
+    "subtype": "music",
+    "loop": true,
+    "duration_secs": 26.447520833333332,
+    "description": "Snowy lumber camp tune, original",
+    "url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MAQQPXRB2N8H3KVC9QF4NXM7_3319bb58-02eb-497e-b86c-7a26e18df342_0bff4195-b985-41d4-bccd-e71d2e0f5d41.mp3",
+    "opus_url": "https://d2oir5eh8rty2e.cloudfront.net/assets/sounds/music/direct_asset_generation_01MAQQPXRB2N8H3KVC9QF4NXM7_3319bb58-02eb-497e-b86c-7a26e18df342_0bff4195-b985-41d4-bccd-e71d2e0f5d41.ogg",
+    "compression_suggestion": "original",
+    "animation": null,
+    "aspect_ratio": null
+  }
+}
